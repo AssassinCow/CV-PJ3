@@ -1,0 +1,11 @@
+{
+  "initial_weights_sha256": "61db949ff0a58d39047854fc49465aaa539f32ae22322c35930b7123f9372789",
+  "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+  "torch": "2.14.0+cu132",
+  "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "workers": 4,
+  "prefetch_factor": 2,
+  "microbatch": 8,
+  "gradient_accumulations": 4,
+  "ordinary_only": true
+}

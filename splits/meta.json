@@ -1,0 +1,109 @@
+{
+  "protocol_version": "pj3-split-v1",
+  "seed": 20261119,
+  "training_manifest_sha256": "aae0d61fefc0ba55bc1264d1d3dc4ab7d4148aa849e370715059f6839a55e012",
+  "training_files_fingerprint_sha256": "eca1e84d07c7846bbcf1593ac4c4f6b08b86105d3e53ce0660252a6a3764386f",
+  "manifest_sha256": "d3a03e022ce043356a29785d25a2d470e1736f15f9711ba3bfcc418aa29f3c87",
+  "source_scope": "Only train_labels.csv paths rooted beneath data/dataset/train were opened; no official test image was read.",
+  "total_images": 8000,
+  "group_count": 8000,
+  "groups_with_multiple_images": 0,
+  "hash_candidate_count": 166,
+  "pair_decisions": {
+    "hash_candidate_rejected_by_pixels": 166
+  },
+  "deduplication": {
+    "candidate_rule": "64-bit dHash Hamming <=4 OR 63-AC-bit pHash Hamming <=6; no learned image model",
+    "pixel_verification": "64x64 LANCZOS RGB thumbnail; grayscale Gaussian-window SSIM sigma=1.5, constants 0.01^2 and 0.03^2, interior crop5; normalized RGB MAE",
+    "confirmed_rule": "same label and SSIM>=0.985 and RGB MAE<=0.025 and abs(log(aspect_ratio_1/aspect_ratio_2))<=0.05, or byte identity",
+    "uncertain_rule": "same label and SSIM>=0.94 and RGB MAE<=0.06 and aspect log gap<=0.10; grouped conservatively only for leakage control, not asserted duplicate",
+    "cross_label_rule": "satisfying confirmed or uncertain similarity pauses split generation for review; labels never changed",
+    "limitations": "Approximate near-duplicate audit may miss heavy crops, flips, edits or visually similar semantics. Conservative uncertain grouping can merge nonidentical images."
+  },
+  "allocation": "Fixed class targets 600 per class in audit and dev; size-stratum quotas based on complete training-manifest counts; whole-group deterministic selection; train remainder. Audit excluded all known historically explored IDs and every connected group containing one.",
+  "historically_explored_ids": 1242,
+  "historically_explored_groups": 1242,
+  "history_sources": [
+    {
+      "path": "C:\\Users\\LZX\\Documents\\ChatGPT\\learn&review\\work\\cv_pj_analysis_20261119\\pixels\\features.csv",
+      "sha256": "9f8f199926752480870ccfce1feacde9e169854c76c39e634dbff4ad444fb830"
+    },
+    {
+      "path": "C:\\Users\\LZX\\Documents\\ChatGPT\\learn&review\\work\\cv_pj_analysis_20261119\\visual\\sampled_images.json",
+      "sha256": "8c37d9e4a0e1700806ffad31399aa1ebf17bffdae640e63e397bf272c9509dba"
+    }
+  ],
+  "historical_exposure_note": "All 8000 training files were previously used for metadata audit. Audit is newly withheld from subsequent model development, not a wholly unseen external dataset. Known probe and visual-exploration images and their near-duplicate groups are excluded from audit.",
+  "splits": {
+    "train": {
+      "images": 5600,
+      "labels": {
+        "1": 2800,
+        "0": 2800
+      },
+      "groups": 5600,
+      "small_images": 72,
+      "previously_explored_images": 1039,
+      "size_strata_by_label": {
+        "0": {
+          "256_to_511": 2355,
+          "512_plus": 157,
+          "129_to_255": 213,
+          "below_128": 72,
+          "exact_128_short_side": 3
+        },
+        "1": {
+          "256_to_511": 1050,
+          "exact_128_short_side": 350,
+          "512_plus": 1400
+        }
+      }
+    },
+    "dev": {
+      "images": 1200,
+      "labels": {
+        "1": 600,
+        "0": 600
+      },
+      "groups": 1200,
+      "small_images": 16,
+      "previously_explored_images": 203,
+      "size_strata_by_label": {
+        "0": {
+          "256_to_511": 504,
+          "512_plus": 34,
+          "below_128": 16,
+          "129_to_255": 46
+        },
+        "1": {
+          "256_to_511": 225,
+          "exact_128_short_side": 75,
+          "512_plus": 300
+        }
+      }
+    },
+    "audit": {
+      "images": 1200,
+      "labels": {
+        "1": 600,
+        "0": 600
+      },
+      "groups": 1200,
+      "small_images": 16,
+      "previously_explored_images": 0,
+      "size_strata_by_label": {
+        "0": {
+          "below_128": 16,
+          "256_to_511": 504,
+          "129_to_255": 46,
+          "512_plus": 34
+        },
+        "1": {
+          "256_to_511": 225,
+          "exact_128_short_side": 75,
+          "512_plus": 300
+        }
+      }
+    }
+  }
+}

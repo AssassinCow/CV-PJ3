@@ -1,0 +1,26 @@
+{
+  "stage": "A",
+  "plan_sha256": "554f8b389ba4030ba4bebf0ef40f67cfc42ffd409f8a45452260d93994b7c2d9",
+  "source_hashes": {
+    "scripts\\domain_v15\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "scripts\\domain_v15\\common.py": "5c7d2b459ef11a699aeee02b19d0618a0bfeae258c0d35bfc5f249ca8aca82d0",
+    "scripts\\domain_v15\\models.py": "d9446c226c727f97151b6058def60535384d3141759098f750e6d2d063c4b051",
+    "scripts\\domain_v15\\diagnostics.py": "aeecbbcbd15aa1a764b388e827094eb6d1f68242f88f9ace581d1892ef4f562c",
+    "scripts\\domain_v15\\entry.py": "ea2c7f59190b08fe62a18b6427482fa305cb969f7d315ae3fc42bccc7872219e",
+    "实验规划\\PJ3_v15_处理机制优化与异构表征探索_分阶段完整方案_20261202.md": "554f8b389ba4030ba4bebf0ef40f67cfc42ffd409f8a45452260d93994b7c2d9",
+    "research\\domain_v15_20261202\\roles\\cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271",
+    "research\\domain_v15_20261202\\roles\\cal_check300.csv": "3d0f0332161bd6328335c081fc34b025c2a80e76a39dafa36ed99a22ff66d2f9",
+    "research\\domain_v15_20261202\\roles\\cal_fit300.csv": "496b6c8dc56cde65e91d910db797a3e16c9c626b33bc65f31306629d96a73905",
+    "research\\domain_v15_20261202\\roles\\dev1200.csv": "5af96fe9d6ea99fc4d3b58aaafc557e8c59fe167046d4c167ee76da1ab605a04",
+    "research\\domain_v15_20261202\\roles\\fit5946.csv": "d1ce850c45e9ed6181473db29d25fffdf59783dff8e5677e58ebf03a90c12f52",
+    "research\\domain_v15_20261202\\roles\\fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research\\domain_v15_20261202\\roles\\select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research\\domain_v15_20261202\\roles\\select_panel256.csv": "370117b4d55761d7e03961fb809475ffca07ca9a5631d58117aaad1c904aec9c",
+    "research\\domain_v15_20261202\\roles\\target627.csv": "22888755e31990913732d9a4ea31b01ce785d9ad926e543f3642917b991144ad",
+    "research\\domain_v15_20261202\\roles\\target_panel256.csv": "c75ce8d98ffe85ad1c7c4b04efea352030ecdda9c281c04a1d03d2bbd71d5a68"
+  },
+  "user_authorized_execution": true,
+  "seed": 17,
+  "EMA": false,
+  "test_training": false
+}

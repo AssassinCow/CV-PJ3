@@ -1,0 +1,55 @@
+{
+  "run_id": "AM1_MR_mambaout_femto_native512_J0_s17",
+  "method": "MR",
+  "seed": 17,
+  "epochs": 40,
+  "batch_size": 32,
+  "microbatch": 32,
+  "input": "native_full_RGB512",
+  "processing": "J0",
+  "learning_rate": 0.0003,
+  "minimum_learning_rate": 1e-06,
+  "weight_decay": 0.05,
+  "warmup_epochs": 5,
+  "schedule": "40epoch_cosine",
+  "gradient_clip": 1.0,
+  "optimizer": "AdamW",
+  "Adam_betas": [
+    0.9,
+    0.999
+  ],
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "pretrained": false,
+  "amp": "BF16",
+  "evaluation": "strict_FP32",
+  "timm": "1.0.31",
+  "selection": "Two-boundarymeanBCE_at10registeredpoints;rawBCE_thenearlier",
+  "source_hashes": {
+    "scripts\\architecture_methods_v1.py": "17bf943240eed82d3207f3ba9a75b05aec865af5dfc203bec05be02d4c509692",
+    "scripts\\architecture_methods_models_v1.py": "340b6ea3000c0850cfd4043d16a11068bbfe6763abed167accb060daa72c93a2",
+    "scripts\\processing_bridge_v2.py": "4d856f96534b71b44090b275b6f05b6207c179f48189a290f4b15dc7cc03bc16",
+    "scripts\\full_image_v1.py": "8114b5083f5629290dc27cae8056cc7bf481c11647141754655a74fc85f0f684",
+    "scripts\\history_control_v1.py": "ebf557ae62210e8a094bacbc29da4c1c53d1624adc15d44a5b3a1687497b2f35",
+    "splits\\ai_detection_20261125\\manifest.csv": "31ae256062d73f7a397377ca2f3ecdbfd1b796039cfe37ec13e269b55534a095",
+    "research\\architecture_methods_v1_20261126\\contract.json": "4372e631494d0ad495726227fc45097453b8e7c5992c5dced9cd5194c4ba36ef",
+    "research\\history_control_v1\\panels.json": "64fc3862a8dda667679131512efabc08aea7db016a4999349b03922f9e5e4acf",
+    "src\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\data.py": "2ae932c969abc6019741edc1a14ac7f0e841c9d5133d0b0a11a1619b204657b5",
+    "src\\matching.py": "b35e672817c5e732157e942715afaa1df7cdc9f1e18e21e19bbf0c1155baaf7a",
+    "src\\models\\__init__.py": "5f636ca91941562b2d07304aee00ae9cfb7ef1c02178d9fc0614f88c8e9832a0",
+    "src\\models\\freqnet.py": "85e9a151e6bff84a67de75980863419b2f50c3d2ef72781dd2ad238537ea4ad8",
+    "src\\models\\npr.py": "7f371a72d201353ed736b8c58fae9972f736ea73e870f15e9656ceddd7ef2d59",
+    "src\\models\\residual.py": "991988cf175515b4bddaf62d286c3287e82786bacec1193d12b6606edbbdf28c",
+    "src\\models\\verify_models.py": "b31d0f5c9773569e2d139040086e70b8e25a9d9780e033855471a6546210a803",
+    "src\\train.py": "9faf6fe0450a9de870dec5cc8f4788305ef77021d3c3805383cc0c22cf5c3a00"
+  }
+}

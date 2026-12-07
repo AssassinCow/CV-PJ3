@@ -1,0 +1,8 @@
+{
+  "completed": true,
+  "evaluation_blocks": 40,
+  "global_step": 7000,
+  "unique_training_pool": 6800,
+  "data_passes_by_exposure": 32.94117647058823,
+  "competition_accuracy": null
+}

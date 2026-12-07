@@ -1,0 +1,8 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "initial_hash": "cd40f05ed7088d42662ea804cf7349cc9c6d2d29076f11990261b545f20e5222",
+  "parameters": 1437761,
+  "pretrained": null,
+  "time": "2026-11-24T12:06:30.232179+00:00",
+  "train_images": 3490
+}

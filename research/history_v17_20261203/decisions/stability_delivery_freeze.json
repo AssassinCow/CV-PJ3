@@ -1,0 +1,8 @@
+{
+  "name": "END_LOW_s17",
+  "block": 50,
+  "checkpoint_sha256": "43833a230c3ca5b3686dd840f6410ba0e51967fb8f8245401c2887ceb0f01d2b",
+  "role": "Fixed50 ordinary-weight stability diagnostic; processing tradeoff disclosed",
+  "test_predictions_accessed": false,
+  "at": "2026-12-04T02:28:56.709725+08:00"
+}

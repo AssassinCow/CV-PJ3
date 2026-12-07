@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "variant": "G2",
+  "updates": 7000,
+  "fit_images": 6800,
+  "original_exposures": 224000,
+  "minimum_exposures": 32,
+  "maximum_exposures": 36,
+  "EMA": false,
+  "test_each_block": false,
+  "at": "2026-12-03T09:57:20.231297+08:00"
+}

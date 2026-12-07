@@ -1,0 +1,16 @@
+{
+  "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+  "torch": "2.14.0+cu132",
+  "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "initial_weights_sha256": "5f6a4f6288a6866f2c423da5f0b53edaaf6949860ba5455de181843a9a923b6f",
+  "initial_fit_scale": {
+    "mode": "angle",
+    "feature_radius": 29.066408157348633,
+    "weight_radius": 0.5695374608039856,
+    "fit_probe_images": 256,
+    "fit_probe_ID_sha256": "685e4e8cfcbb11085913578abbea3e0f9f0917f2ebfb4d26476fb3b6d8a17d24",
+    "uses_development_or_test": false,
+    "initial_scale_is_frozen": true
+  },
+  "configuration_sha256": "55f275eca7b2e5b9e7b696498961de447953c09f5c4d04747ac30bb4adea511e"
+}

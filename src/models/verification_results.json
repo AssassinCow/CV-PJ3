@@ -1,0 +1,96 @@
+{
+  "device": "cpu",
+  "torch": "2.14.0+cu132",
+  "smoke": [
+    {
+      "model": "npr",
+      "parameters": 1437761,
+      "input_shape": [
+        2,
+        3,
+        128,
+        128
+      ],
+      "output_shape": [
+        2,
+        1
+      ],
+      "loss": 0.7501798868179321,
+      "all_gradients_finite": true
+    },
+    {
+      "model": "freqnet",
+      "parameters": 1850433,
+      "input_shape": [
+        2,
+        3,
+        128,
+        128
+      ],
+      "output_shape": [
+        2,
+        1
+      ],
+      "loss": 0.7903333902359009,
+      "all_gradients_finite": true
+    },
+    {
+      "model": "convnext_tiny",
+      "parameters": 27820897,
+      "input_shape": [
+        2,
+        3,
+        256,
+        256
+      ],
+      "output_shape": [
+        2,
+        1
+      ],
+      "loss": 0.9681445360183716,
+      "all_gradients_finite": true
+    },
+    {
+      "model": "swin_t",
+      "parameters": 27520123,
+      "input_shape": [
+        2,
+        3,
+        256,
+        256
+      ],
+      "output_shape": [
+        2,
+        1
+      ],
+      "loss": 0.7260363101959229,
+      "all_gradients_finite": true
+    }
+  ],
+  "parity": [
+    {
+      "model": "npr",
+      "strict_state_dict_match": true,
+      "maximum_logit_difference": {
+        "eval": 0.0,
+        "train": 0.0
+      },
+      "maximum_gradient_difference": 0.0,
+      "snapshot_sha256": "96a5d80e84557216c3ccec95a623014d335cf9d29eacaae090fb41a5faf1534e",
+      "rtol": 1e-05,
+      "atol": 1e-06
+    },
+    {
+      "model": "freqnet",
+      "strict_state_dict_match": true,
+      "maximum_logit_difference": {
+        "eval": 0.0,
+        "train": 0.0
+      },
+      "maximum_gradient_difference": 0.0,
+      "snapshot_sha256": "1f4141a5a3edafd335551f5db3ed97277e8fc319ccb98a9481c0ad7bba4d8e9d",
+      "rtol": 1e-05,
+      "atol": 1e-06
+    }
+  ]
+}

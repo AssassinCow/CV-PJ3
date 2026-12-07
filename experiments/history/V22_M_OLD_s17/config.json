@@ -1,0 +1,40 @@
+{
+  "family": "Ferret-S MaskMedian3 BN",
+  "parameters": 126289,
+  "views": "single",
+  "input": "native512RGB with original normalization",
+  "updates_per_path": 7000,
+  "blocks": 40,
+  "updates_per_block": 175,
+  "batch_size": 32,
+  "microbatch": 8,
+  "gradient_accumulations": 4,
+  "each_microbatch_real_AI": [
+    4,
+    4
+  ],
+  "optimizer": "AdamW; exact original F_S parameter groups",
+  "peak_learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 10,
+  "label_smoothing": 0.0,
+  "training_precision": "BF16",
+  "evaluation_precision": "FP32",
+  "TF32": false,
+  "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "name": "V22_M_OLD_s17",
+  "recipe": "M",
+  "schedule": "OLD",
+  "seed": 17,
+  "parent": null,
+  "plan_sha256": "0ccf40154c4bc1073e3f40afb04699d19d4c6a93909800202bc91d66f2739b2b",
+  "queue_sha256": "251f444ad434ba59476de9647d9a64e11a56a79ac194efdf8e1ac4a45338dd74",
+  "EMA": false,
+  "threshold": 0.5,
+  "normalization": "original",
+  "tail": false
+}

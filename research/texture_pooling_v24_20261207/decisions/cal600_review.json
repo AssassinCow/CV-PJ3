@@ -1,0 +1,8 @@
+{
+  "local_replicated_candidate": false,
+  "frozen_signal": null,
+  "cal_reports": [],
+  "can_only_retain_or_downgrade": true,
+  "no_training_triggered": true,
+  "not_independent_external_validation": true
+}

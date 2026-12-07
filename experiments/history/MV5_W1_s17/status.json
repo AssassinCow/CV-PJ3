@@ -1,0 +1,75 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 40,
+  "global_step": 7000,
+  "raw": {
+    "dev": {
+      "accuracy": 0.8716666666666667,
+      "bce": 0.313531817020781,
+      "real_recall": 0.845,
+      "fake_recall": 0.8983333333333333,
+      "auc": 0.9361972222222222
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.87109375,
+        "bce": 0.33511150421302915,
+        "real_recall": 0.8203125,
+        "fake_recall": 0.921875,
+        "auc": 0.92645263671875
+      },
+      "JPEG85": {
+        "accuracy": 0.72265625,
+        "bce": 0.5029221033358949,
+        "real_recall": 0.765625,
+        "fake_recall": 0.6796875,
+        "auc": 0.8507080078125
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.53125,
+        "bce": 1.0682636931249738,
+        "real_recall": 0.125,
+        "fake_recall": 0.9375,
+        "auc": 0.70648193359375
+      }
+    },
+    "boundary_bce": 0.7855928982304343,
+    "model_state_sha256": "52a589b861e8101f9d3c444b7294727ab463ab813ab1ba0996e03f7e6acb694d",
+    "checkpoint_sha256": "5956df24b35c7e7968dfbdbfe6e474f6e4b8601048f0fe9ad8865198270914dc"
+  },
+  "EMA": {
+    "dev": {
+      "accuracy": 0.8858333333333334,
+      "bce": 0.28878438855272603,
+      "real_recall": 0.8366666666666667,
+      "fake_recall": 0.935,
+      "auc": 0.9433305555555556
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.8828125,
+        "bce": 0.3247029704880127,
+        "real_recall": 0.8046875,
+        "fake_recall": 0.9609375,
+        "auc": 0.92547607421875
+      },
+      "JPEG85": {
+        "accuracy": 0.7578125,
+        "bce": 0.44415820826012326,
+        "real_recall": 0.8046875,
+        "fake_recall": 0.7109375,
+        "auc": 0.868408203125
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.52734375,
+        "bce": 1.0125276481274323,
+        "real_recall": 0.140625,
+        "fake_recall": 0.9140625,
+        "auc": 0.68896484375
+      }
+    },
+    "boundary_bce": 0.7283429281937778,
+    "model_state_sha256": "991c8dfcc1031dbca9395d1077a7628e8359c96e96d384fe2b092aa0ee17db55",
+    "checkpoint_sha256": "293dd2266a93aee653fe8fb3c461bbbad7275142d2e1c55d449554cf97c4ec7c"
+  }
+}

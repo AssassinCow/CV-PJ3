@@ -1,0 +1,5 @@
+﻿candidate,parent,verdict,mechanism_supported,system_supported,native_mean_BA_change,processing_mean_AUC_change,system_mean_processing_BA_change,both_bootstrap_intervals_above_zero,engineering_gate_not_confirmatory_inference
+F_B,F_S,保留并隔离复核,True,False,-0.0008333333333333526,0.011199951171875,0.016927083333333332,False,True
+G1,B1,本轮舍弃扩展,False,False,-0.009166666666666712,-0.0006815592447916666,0.00390625,False,True
+G2,G1,本轮舍弃扩展,False,False,-0.00666666666666671,-0.022562662760416664,-0.034505208333333336,False,True
+N_D1,B1,本轮舍弃扩展,False,False,-0.012500000000000067,0.028971354166666664,0.016927083333333336,True,True

@@ -1,0 +1,75 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 40,
+  "global_step": 7000,
+  "raw": {
+    "dev": {
+      "accuracy": 0.9633333333333334,
+      "bce": 0.11593593983593233,
+      "real_recall": 0.9516666666666667,
+      "fake_recall": 0.975,
+      "auc": 0.9945
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.96484375,
+        "bce": 0.15062284456362346,
+        "real_recall": 0.953125,
+        "fake_recall": 0.9765625,
+        "auc": 0.99298095703125
+      },
+      "JPEG85": {
+        "accuracy": 0.94140625,
+        "bce": 0.18283365955452505,
+        "real_recall": 0.9296875,
+        "fake_recall": 0.953125,
+        "auc": 0.98944091796875
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.85546875,
+        "bce": 0.5040617300992555,
+        "real_recall": 0.8125,
+        "fake_recall": 0.8984375,
+        "auc": 0.9332275390625
+      }
+    },
+    "boundary_bce": 0.34344769482689025,
+    "model_state_sha256": "f7d9711a393b18bdd9818d0f95123ebccbdff172815aa15aca5635f394880ca9",
+    "checkpoint_sha256": "410f8611944e2ae8b45d990a62e0d9d9dec6dd80e5c30dd1274b78c68775c903"
+  },
+  "EMA": {
+    "dev": {
+      "accuracy": 0.9625,
+      "bce": 0.10914399109445748,
+      "real_recall": 0.9683333333333334,
+      "fake_recall": 0.9566666666666667,
+      "auc": 0.9943166666666666
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.96875,
+        "bce": 0.14211439772357906,
+        "real_recall": 0.96875,
+        "fake_recall": 0.96875,
+        "auc": 0.99249267578125
+      },
+      "JPEG85": {
+        "accuracy": 0.94921875,
+        "bce": 0.16168261096189135,
+        "real_recall": 0.9453125,
+        "fake_recall": 0.953125,
+        "auc": 0.98974609375
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.8671875,
+        "bce": 0.4345602083733452,
+        "real_recall": 0.875,
+        "fake_recall": 0.859375,
+        "auc": 0.9359130859375
+      }
+    },
+    "boundary_bce": 0.29812140966761824,
+    "model_state_sha256": "e31d79675194deec11da79ec6e75b38089fe3030cf9125fef4965216173a52c7",
+    "checkpoint_sha256": "20afe82d091ae43da1f3a603458e790f3fc7f59069950c716cdeba5645185a63"
+  }
+}

@@ -1,0 +1,27 @@
+﻿model_id,category,comparison_parent,interpretation_limit
+FS40,reference,Self,Ordinary b40; historical selected best is not a population optimum
+B0_40,heterogeneous_reference,FS40,"Backbone, residual, normalization and processing all differ"
+P3_34,different_checkpoint_and_head,B0 b34 needed for isolation,Query head and block34; not a matched capacity ablation
+P00_40,paired_view_protocol,FS40,Two views double view exposure and change BN momentum/loss weighting
+AE_E40,matched_normalization_protocol,P00_40,Encoded branch deployment; training checkpoint retains two BN parameter sets
+SN40,normalization_factor,FS40,Specific SplitNorm implementation; single seed external result
+COV40,head_bundle,FS40; C_GAP32 local control,"Projection, statistic and head differ; C_GAP32 has no recorded external score here"
+NM40,matched_operator,FS40,Same Ferret-S/M/b40; residual replacement implementation only
+HMIX40,head_bundle,FS40; COV40,Projection and pooled representation change; not pure covariance attribution
+B1_39,different_checkpoint_and_processing,B0 b39 needed for isolation,B1 b39 vs B0 b40 is not a fixed-endpoint external comparison
+FR18,historical_milestone,FS40,5600 vs6800 plus J0/M and training duration differences
+P10_38,different_checkpoint_and_protocol,P00 b38 needed for isolation,"Relative to FS b40 changes views, BN protocol, loss and endpoint"
+GN40,normalization_factor,FS40,Specific GN configuration; endpoint proxies must be reported separately
+NR40,matched_processing_factor,V22_M_OLD_s17 b40,6 raw become direct JPEG; direct/pre/mid changes 4/3/3 to10/3/3
+TC40,exact_tail_fork,V22_M_OLD_s17 same b35,Last875 steps only; minimumLR1e-6; inherited6125 step prefix
+GE40,matched_processing_factor,V22_M_OLD_s17 b40,Specific rectangle export and center-square geometry recipe
+FS_full8000_s17,full_data_refit,FS40,8000 training images and fixed7000 updates; no independent dev metric
+C_DUP_s17,matched_parameterization_control,FS40,Duplicate residual channels add432 parameters and alter effective optimization
+C_COMP_s17,matched_same_parameter_control,C_DUP_s17; FS40,"Specific concatenated residual implementation, not all dual residual models"
+RP_RAND_s17,same_support_random_control,FS40,Random grouping uses the same2048 extreme texture positions
+RP_CONTRAST_s17,matched_same_parameter_control,RP_RAND_s17; FS40,"Single seed; same support controls grouping, not arbitrary spatial sampling"
+HC1,historical_milestone,NEW1_e132,Processing differs but epoch/selection differs; whole-system external comparison
+FI1_e31,historical_milestone,HC1,Field of view and feedback-selected endpoint differ
+FS40_B0_equal,two_model_system,FS40; B0_40,"Reported+1.8pp is single observed system gain, not single-model contribution"
+NEW1_e132,diagnostic_baseline,HC1,99.83dev and99.33confirmation are different sets;0.531 is conditional ceiling
+ALL_REAL,constant_reference,Self,A constant reference is not a mathematical lower bound for all classifiers

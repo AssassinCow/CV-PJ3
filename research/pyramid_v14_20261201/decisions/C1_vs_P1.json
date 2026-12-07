@@ -1,0 +1,52 @@
+{
+  "candidate": "C1",
+  "parent": "P1",
+  "mechanism_supported": false,
+  "system_supported": true,
+  "continue": true,
+  "processing_mean_AUC_gain": -0.017313639322916668,
+  "system_processing_mean_BA_gain": 0.022135416666666664,
+  "native_mean_BA_change": 0.005833333333333357,
+  "states": [
+    {
+      "kind": "raw",
+      "block": 35,
+      "processing_average_AUC_change": -0.015248616536458334,
+      "native_BA_change": 0.006666666666666599,
+      "processing_AUC_image_bootstrap": {
+        "lower95": -0.05272827148437503,
+        "upper95": 0.023756917317708383,
+        "iterations": 2000
+      },
+      "system_native_BA_change": 0.010000000000000009,
+      "system_processing_BA_change": 0.033854166666666664,
+      "system_difficult_AI_and_real_recall_changes": [
+        0.15384615384615385,
+        0.0
+      ]
+    },
+    {
+      "kind": "raw",
+      "block": 40,
+      "processing_average_AUC_change": -0.019378662109375,
+      "native_BA_change": 0.0050000000000001155,
+      "processing_AUC_image_bootstrap": {
+        "lower95": -0.056287638346354134,
+        "upper95": 0.017539723714192733,
+        "iterations": 2000
+      },
+      "system_native_BA_change": 0.01333333333333342,
+      "system_processing_BA_change": 0.010416666666666666,
+      "system_difficult_AI_and_real_recall_changes": [
+        0.1282051282051282,
+        0.0
+      ]
+    }
+  ],
+  "test_or_calibration_used_for_gate": false,
+  "single_seed_correlated_states": true,
+  "evaluated_weight_kinds": [
+    "raw"
+  ],
+  "required_positive_states": 2
+}

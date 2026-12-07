@@ -1,0 +1,21 @@
+{
+  "schema": "pj3-native512-full-image-v1-runtime-repair1",
+  "scientific_contract": "research/full_image_v1/contract.json",
+  "candidate": "FI1R1_npr_full512_history_s17",
+  "supersedes_partial_attempt": "FI1_npr_full512_history_s17",
+  "partial_attempt_receipt": "research/full_image_v1/infrastructure_stop.json",
+  "runtime_only_change": "One loader worker and prefetch_factor1 for training and evaluation instead of six train workers / four final evaluation workers and prefetch_factor2.",
+  "seed": 17,
+  "full_batch": 32,
+  "normalization_batch": 32,
+  "gradient_accumulation": 1,
+  "epochs": 150,
+  "optimizer_updates": 26250,
+  "same_initialization_original_orders_histories_pixels_optimizer": true,
+  "initialization": "Random from seed17; never the discarded partial attempt or a pretrained checkpoint",
+  "user_resource_choice": "Keep Battlefield 2042 running; accept slower training",
+  "monitor_seconds": 1200,
+  "automatic_upload": false,
+  "B1_remains_paused": true,
+  "no_extra_seeds_or_candidate_queue": true
+}

@@ -1,0 +1,20 @@
+{
+  "supported": true,
+  "native_only_preliminary": true,
+  "states": {
+    "END_OLD_s17": {
+      "mean_adjacent_flips": 11.88888888888889,
+      "common_shift_std": 0.8890442361896017,
+      "last5_AUC": 0.9947000000000001,
+      "last5_BA": 0.9603333333333334
+    },
+    "END_LOW_s17": {
+      "mean_adjacent_flips": 7.111111111111111,
+      "common_shift_std": 0.5013788963257476,
+      "last5_AUC": 0.995108888888889,
+      "last5_BA": 0.9650000000000001
+    }
+  },
+  "test_distribution_not_used": true,
+  "correlated_blocks_not_repeats": true
+}

@@ -1,0 +1,556 @@
+{
+  "version": "V19.1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "status": "plan_only_not_implemented",
+  "execution_authorized": false,
+  "objective": "以单模型可归因改进为主，检验配对训练、一致性、AuxBN与混合统计；重构代理留出评价，不承诺比赛涨分",
+  "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "ordinary_only": true,
+  "test_training": false,
+  "main_evaluation_samples": 600,
+  "main_evaluation_per_class": 300,
+  "folds": {
+    "F0": {
+      "fit": 6800,
+      "development": 1200,
+      "selection": 600,
+      "review": 600
+    },
+    "F1024": {
+      "fit": 5946,
+      "excluded_AI_group": "1024x1024",
+      "excluded_AI": 427,
+      "excluded_real": 427,
+      "main_holdout": 600,
+      "full_holdout": 854,
+      "real_pool": "existing fit6800 minus fit5946 real IDs"
+    },
+    "F128": {
+      "fit": 5946,
+      "excluded_AI_group": "128x128",
+      "excluded_AI": 427,
+      "excluded_real": 427,
+      "main_holdout": 600,
+      "full_holdout": 854,
+      "real_pool": "same427 real IDs as F1024"
+    }
+  },
+  "budget": {
+    "updates_per_run": 7000,
+    "blocks_per_run": 40,
+    "originals_per_step": 32,
+    "core_runs": 16,
+    "second_proxy_confirmation_runs": 3,
+    "base_maximum_runs": 19,
+    "base_maximum_updates": 133000,
+    "conditional_exploration_runs": 3,
+    "conditional_integration_runs": 4,
+    "conditional_seed_replication_runs": 4,
+    "maximum_total_runs": 30,
+    "maximum_total_updates": 210000,
+    "preflight_updates_separate": true,
+    "failed_formal_updates_count_toward_budget": true
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "warmup_updates": 875,
+    "cosine_horizon": 26250,
+    "quarter_lr_step": 5250,
+    "gradient_clip": 10,
+    "microbatch": 8,
+    "train_precision": "BF16",
+    "evaluation_precision": "FP32",
+    "TF32": false,
+    "threshold": 0.5,
+    "seed": 17
+  },
+  "paired": {
+    "classification_weights": {
+      "native": 0.375,
+      "encoded": 0.625
+    },
+    "encoded_chain_ratio": {
+      "direct": 0.4,
+      "pre": 0.3,
+      "mid": 0.3
+    },
+    "quality_ratio": {
+      "JPEG95": 0.2,
+      "JPEG75": 0.8
+    },
+    "consistency_maximum_weight": 0.2,
+    "consistency_warmup_updates": 875,
+    "consistency_ramp_end_updates": 1750,
+    "alignment_feature": "128-d pooled feature before dropout",
+    "auxiliary_BN_inference_branch": "native_protocol_primary; freeze one deployment branch from F0 before opening that candidate's F1024 results",
+    "consistency_weight_status": "pending_training_only_scale_check_before_first_formal_run",
+    "consistency_weight_calibration": {
+      "default": 0.2,
+      "candidates": [
+        0.05,
+        0.1,
+        0.2,
+        0.4
+      ],
+      "diagnostic_originals": 256,
+      "per_class": 128,
+      "anchor_blocks": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "fit_pool": "intersection of F0, F1024, F128 training IDs",
+      "parameter_scope": "shared backbone; exclude classifier",
+      "weighted_gradient_ratio": "lambda * norm(g_consistency) / (norm(g_classification) + 1e-12)",
+      "retain_default_median_ratio_interval": [
+        0.1,
+        0.5
+      ],
+      "otherwise_target_median_ratio": 0.25,
+      "distance": "abs(log(median_weighted_gradient_ratio / 0.25))",
+      "tie_break": "smaller lambda",
+      "selection_uses_validation_or_test": false,
+      "freeze_before": "first formal V19 run",
+      "optimizer_steps": 0
+    },
+    "auxiliary_BN_evaluation_branches": [
+      "native",
+      "encoded"
+    ],
+    "BN_protocol": {
+      "microbatch_composition": "8 images of one view; 4 real + 4 AI",
+      "shared_momentum": 0.05131670194948623,
+      "auxiliary_per_branch_momentum": 0.1,
+      "single_view_momentum": 0.1,
+      "shared_forwards_per_optimizer_step": 8,
+      "auxiliary_forwards_per_branch_per_optimizer_step": 4,
+      "old_buffer_retention_per_optimizer_step": 0.6561,
+      "view_order": "native first iff (zero_based_optimizer_step + zero_based_microbatch_index) % 2 == 0",
+      "train_eval_distribution_gap_is_resolved": false
+    }
+  },
+  "primary_comparisons": [
+    {
+      "candidate": "F1024_P10",
+      "parent": "F1024_P00",
+      "metric": "unseen_condition_macro_AUC"
+    },
+    {
+      "candidate": "F1024_H_MIX",
+      "parent": "F1024_H_MS",
+      "metric": "unseen_condition_macro_AUC"
+    }
+  ],
+  "core_queue": [
+    {
+      "id": "A01",
+      "name": "F1024_A_NM",
+      "fold": "F1024",
+      "operator": "nearest",
+      "pooling": "original",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "补齐紧凑NPR残差的代理迁移",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 1
+    },
+    {
+      "id": "A02",
+      "name": "F1024_C_GAP32",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "gap32",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "协方差匹配一阶迁移控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 2
+    },
+    {
+      "id": "A03",
+      "name": "F1024_C_COV32",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "cov32_ns5",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "补齐纯协方差代理迁移",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 3
+    },
+    {
+      "id": "C01",
+      "name": "H_MS",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "mean_std32",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "低成本混合统计控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 4
+    },
+    {
+      "id": "C02",
+      "name": "H_MIX",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "mean_cov32_ns5",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "一阶二阶混合汇聚",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 5
+    },
+    {
+      "id": "D05",
+      "name": "F1024_H_MS",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "mean_std32",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "均值标准差迁移控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 6
+    },
+    {
+      "id": "D06",
+      "name": "F1024_H_MIX",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "mean_cov32_ns5",
+      "views": "single",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "混合协方差迁移检验",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 7
+    },
+    {
+      "id": "B01",
+      "name": "P00",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "双视图纯BCE控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 8
+    },
+    {
+      "id": "B02",
+      "name": "P10",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "shared",
+      "consistency": "asymmetric",
+      "purpose": "特征一致性主比较",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 9
+    },
+    {
+      "id": "B03",
+      "name": "P01",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "auxiliary",
+      "consistency": "none",
+      "purpose": "AuxBN独立控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 10
+    },
+    {
+      "id": "B04",
+      "name": "P11",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "auxiliary",
+      "consistency": "asymmetric",
+      "purpose": "一致性与AuxBN交互",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 11
+    },
+    {
+      "id": "B05",
+      "name": "P_SYM",
+      "fold": "F0",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "shared",
+      "consistency": "symmetric",
+      "purpose": "非对称性必要性控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 12
+    },
+    {
+      "id": "D01",
+      "name": "F1024_P00",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "shared",
+      "consistency": "none",
+      "purpose": "主一致性迁移控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 13
+    },
+    {
+      "id": "D02",
+      "name": "F1024_P10",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "shared",
+      "consistency": "asymmetric",
+      "purpose": "主一致性迁移检验",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 14
+    },
+    {
+      "id": "D03",
+      "name": "F1024_P01",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "auxiliary",
+      "consistency": "none",
+      "purpose": "AuxBN迁移控制",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 15,
+      "required": true,
+      "performance_gate": "none; retain proxy comparison despite F0 branch tradeoffs"
+    },
+    {
+      "id": "D04",
+      "name": "F1024_P11",
+      "fold": "F1024",
+      "operator": "median",
+      "pooling": "original",
+      "views": "paired",
+      "normalization": "auxiliary",
+      "consistency": "asymmetric",
+      "purpose": "AuxBN一致性迁移检验",
+      "status": "planned",
+      "seed": 17,
+      "updates": 7000,
+      "EMA": false,
+      "pretrained": false,
+      "execution_index": 16,
+      "required": true,
+      "performance_gate": "none; retain proxy comparison despite F0 branch tradeoffs"
+    }
+  ],
+  "conditional_buckets": [
+    {
+      "name": "X",
+      "maximum_runs": 3,
+      "description": "在K3、非对称性／错配靶子／跨架构、双残差或X4统计对齐中仅选一条路线，最多3条，不累加",
+      "routes": [
+        "X1",
+        "X2",
+        "X3",
+        "X4"
+      ],
+      "routes_mutually_exclusive": true
+    },
+    {
+      "name": "I",
+      "maximum_runs": 4,
+      "description": "保留128维GAP对齐，成套比较一致性×混合汇聚；统计对齐另占X4预算"
+    },
+    {
+      "name": "V",
+      "maximum_runs": 3,
+      "description": "F128普通F_S父模型、冻结主候选及最直接匹配控制；重复角色合并"
+    },
+    {
+      "name": "R",
+      "maximum_runs": 4,
+      "description": "最终方法及匹配控制分别补seed29和seed43；不融合种子"
+    }
+  ],
+  "monitoring": {
+    "assistant_active_until_completion": true,
+    "interval_minutes": 20,
+    "background_monitor_is_supplementary": true,
+    "automations_for_job_tracking": false
+  },
+  "paper_main_system": "one ordinary checkpoint, one predeclared BN branch, one native view; no ensemble or TTA",
+  "source_plan": "C:/Users/LZX/Desktop/University/Grade3/计算机视觉/PJ3_AI生成图像识别/实验规划/PJ3_v19_单模型稳健表征与验证重构_完整实验方案_20261204.md",
+  "revision": {
+    "source": "Gemini review supplied by user on 2026-12-04",
+    "previous_plan_sha256": "2acf0b6761f13e8f0320558cced49550891b04caa4e4740b0f1a22b48544b6dc",
+    "previous_queue_sha256": "ef17e42b5993cfe78e0cbff71c3b209b97ffcad3aff5c85399934d6fe9eee66d",
+    "scope": "plan and queue only; no new model preflight or training"
+  },
+  "statistics": {
+    "autocast": false,
+    "precision": "FP32",
+    "std": "sqrt(clamp_min(centered_var_ddof1, 0) + 1e-6)",
+    "classifier_block_scaling": "preserve raw amplitude; measure norms, no per-image block normalization",
+    "scale_preflight_uses_validation_or_test": false,
+    "covariance_root": "NS5 with existing trace normalization and exactly one post-compensation"
+  },
+  "integration_alignment": {
+    "I1": "128-d GAP before dropout, unchanged from stage B",
+    "optional_X4": "0.5*cosine_sg(mean32) + 0.5*cosine_sg(cov32_ns5)",
+    "optional_X4_runs": [
+      "I_STAT",
+      "F1024_I_STAT"
+    ],
+    "optional_X4_budget_bucket": "X",
+    "optional_X4_compare_to": [
+      "I0",
+      "I1"
+    ],
+    "optional_X4_no_additional_budget": true
+  },
+  "evaluation": {
+    "primary_unseen_conditions": [
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6"
+    ],
+    "diagnostics_outside_primary_macro": {
+      "G1": "Lanczos 512->300; JPEG80 420 at300; Lanczos ->512",
+      "G2": "crop box(38,38,473,473); bilinear ->512; JPEG80 420",
+      "historical_geometry": [
+        "R_raw",
+        "R_pre",
+        "R_mid"
+      ]
+    },
+    "auxiliary_BN_all_panel_branches": [
+      "native",
+      "encoded"
+    ],
+    "branchwise_comparisons": "P11-P01 within the same branch; do not cherry-pick per cell",
+    "deployment_branch_freeze_uses_test": false
+  },
+  "execution_order": {
+    "core_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "C01",
+      "C02",
+      "D05",
+      "D06",
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "D01",
+      "D02",
+      "D03",
+      "D04"
+    ],
+    "first_single_view_runs": 7,
+    "after_core": "X1-X3 if selected -> I if supported -> V -> R if supported -> audit",
+    "if_X4_selected": "I -> X4 -> V -> R -> audit; X1-X3 skipped"
+  },
+  "external_feedback": [
+    {
+      "date": "2026-12-04",
+      "name": "V18_C_COV32_s17",
+      "block": 40,
+      "system": "single",
+      "reported_accuracy": 0.74,
+      "submission_sha256": "61c5f349abaef759f4570dc74800e2846eeeb042cba75ca3b5e915345cc3f945",
+      "source": "research/competition_feedback_20261204/V18_C_COV32_block040_single/competition_feedback.json",
+      "implication": "no observed gain for this pure covariance checkpoint; retain matched controls; do not repeat submission",
+      "protocol_or_budget_changed": false
+    }
+  ]
+}

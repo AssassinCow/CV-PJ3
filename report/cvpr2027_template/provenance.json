@@ -1,0 +1,34 @@
+{
+  "official_author_guidelines": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+  "checked_local_date": "2026-11-21",
+  "source": "https://media.eventhosts.cc/Conferences/CVPR2027/author-kit-CVPR2027-v1-latex.zip",
+  "archive_sha256": "da1ec5db9b73531ea82a87723e4aedb631083331fe655d1972279b48a7bdb2fe",
+  "files": [
+    {
+      "name": "cvpr.sty",
+      "sha256": "1cd7f434b13d41c475df4a1901a5d82d9ca8b80b8cf6205dc4602a5c164286b4"
+    },
+    {
+      "name": "ieeenat_fullname.bst",
+      "sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc"
+    },
+    {
+      "name": "README.md",
+      "sha256": "82154abbe11cdbc336bfb9ecc7e6cf9f2be823c4ff18de16235f2cca2561101a"
+    },
+    {
+      "name": "main.tex",
+      "sha256": "9f6d8ef0ffaeac9494283f563d2666b125af5951f8d9604f7f805dca87460bfe"
+    },
+    {
+      "name": "preamble.tex",
+      "sha256": "f666a85903f49929395951e7afb620e96d4e208334623f23135298b4d7f06228",
+      "local_sha256": "f8778c5a05042170384609c58e1323f466d339fa9e75c3d08e12eaf3cb1eb8eb",
+      "local_normalization": "one terminal LF added by text patch; no content or layout change"
+    }
+  ],
+  "course_body_page_limit": 8,
+  "official_body_page_limit": 8,
+  "style_files_changed": false,
+  "note": "Official linked2027 archive. Template files retained as source scaffolds; paper content is written only from actual experiment results. GitHubAPI returned403ratelimit; official download succeeded."
+}

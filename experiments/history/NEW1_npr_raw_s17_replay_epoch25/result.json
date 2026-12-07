@@ -1,0 +1,28 @@
+{
+  "state": "completed_epoch25_replay",
+  "epoch": 25,
+  "global_step": 4375,
+  "checkpoint_sha256": "9c29093a5008143db9c5bb28652011c410fbf7b2fba6a7a6862daff90bc88404",
+  "checkpoint": "runs\\NEW1_npr_raw_s17_replay_epoch25\\epoch25.pt",
+  "development_metrics": {
+    "accuracy": 0.9825,
+    "bce": 0.0693896234452426,
+    "real_recall": 0.97,
+    "fake_recall": 0.995,
+    "auc": 0.9977277777777778,
+    "images": 1200
+  },
+  "threshold": 0.5,
+  "reconstructed_checkpoint": true,
+  "per_epoch_trace_verified": true,
+  "chosen_epoch": "User requested epoch25 before observing its test predictions or competition feedback",
+  "inference": "FP32 native128 center plus four corners; mean logits; no forced JPEG, resizing, or JS",
+  "test_replay_max_logit_difference": 9.5367431640625e-07,
+  "submission": "research\\competition_update_20261125\\epoch25_reference\\submission_new_competition_npr_raw_s17_epoch25.csv",
+  "submission_sha256": "a3a2752e3061329fd361fec26d947d71e2686a3d672a74bd9c6ac51f9a34e663",
+  "prediction_disagreements_vs_epoch132": 10,
+  "competition": "https://www.kaggle.com/competitions/ai-generated-image-detection",
+  "competition_accuracy": null,
+  "automatically_uploaded": false,
+  "parent_artifacts_preserved": true
+}

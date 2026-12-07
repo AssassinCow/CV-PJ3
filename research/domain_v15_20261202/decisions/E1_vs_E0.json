@@ -1,0 +1,69 @@
+{
+  "candidate": "E1",
+  "parent": "E0",
+  "mechanism_supported": false,
+  "system_supported": true,
+  "continue": true,
+  "processing_mean_AUC_change": 0.007425944010416667,
+  "native_mean_BA_change": -5.551115123125783e-17,
+  "native_worst_class_mean_recall_change": 0.018333333333333313,
+  "states": [
+    {
+      "block": 35,
+      "processing_AUC_change": 0.01300048828125,
+      "native_BA_change": -0.0033333333333334103,
+      "native_worst_class_recall_change": 0.020000000000000018,
+      "image_paired_bootstrap": {
+        "lower95": -0.007368977864583404,
+        "upper95": 0.034978739420572884,
+        "iterations": 2000
+      },
+      "system_native_BA_change": -0.00666666666666671,
+      "system_processing_BA_change": 0.01953125,
+      "system_difficult_groups": [
+        {
+          "label": 0,
+          "group": "short_gt600",
+          "images": 12,
+          "recall_change": -0.08333333333333337
+        },
+        {
+          "label": 1,
+          "group": "1024x1024",
+          "images": 39,
+          "recall_change": 0.0
+        }
+      ]
+    },
+    {
+      "block": 40,
+      "processing_AUC_change": 0.0018513997395833333,
+      "native_BA_change": 0.0033333333333332993,
+      "native_worst_class_recall_change": 0.016666666666666607,
+      "image_paired_bootstrap": {
+        "lower95": -0.022259521484374965,
+        "upper95": 0.025452677408854162,
+        "iterations": 2000
+      },
+      "system_native_BA_change": 0.0,
+      "system_processing_BA_change": 0.0234375,
+      "system_difficult_groups": [
+        {
+          "label": 0,
+          "group": "short_gt600",
+          "images": 12,
+          "recall_change": 0.16666666666666663
+        },
+        {
+          "label": 1,
+          "group": "1024x1024",
+          "images": 39,
+          "recall_change": -0.05128205128205132
+        }
+      ]
+    }
+  ],
+  "engineering_resource_gate_not_significance": true,
+  "test_cal_target_used": false,
+  "single_seed_correlated_states": true
+}

@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-11-19T04:49:06.591310+00:00",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.0+cu132",
+  "torchvision": "0.29.0+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "parameters": 1437761,
+  "initial_weights_sha256": "1c0551f5120f9eaea7950603fc46e4fc389046bf9c5a6ed25b2e7a0d0d7595ce",
+  "split_sha256": "d3a03e022ce043356a29785d25a2d470e1736f15f9711ba3bfcc418aa29f3c87",
+  "config_sha256": "5c6f60c5ab6bb5ba4820f1980942edbf2607e0ed57496d6d335c1aa9f951bf11",
+  "train_images": 128,
+  "dev_images": 32,
+  "pretrained_weights": null,
+  "epoch_exposures": 128,
+  "class_imbalance_omissions_per_epoch": 0,
+  "source_hashes": {
+    "src\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\data.py": "2ae932c969abc6019741edc1a14ac7f0e841c9d5133d0b0a11a1619b204657b5",
+    "src\\matching.py": "b35e672817c5e732157e942715afaa1df7cdc9f1e18e21e19bbf0c1155baaf7a",
+    "src\\models\\__init__.py": "5f636ca91941562b2d07304aee00ae9cfb7ef1c02178d9fc0614f88c8e9832a0",
+    "src\\models\\freqnet.py": "85e9a151e6bff84a67de75980863419b2f50c3d2ef72781dd2ad238537ea4ad8",
+    "src\\models\\npr.py": "7f371a72d201353ed736b8c58fae9972f736ea73e870f15e9656ceddd7ef2d59",
+    "src\\models\\residual.py": "991988cf175515b4bddaf62d286c3287e82786bacec1193d12b6606edbbdf28c",
+    "src\\models\\verify_models.py": "b31d0f5c9773569e2d139040086e70b8e25a9d9780e033855471a6546210a803",
+    "src\\train.py": "9faf6fe0450a9de870dec5cc8f4788305ef77021d3c3805383cc0c22cf5c3a00"
+  }
+}

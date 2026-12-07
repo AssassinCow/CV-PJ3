@@ -1,0 +1,10 @@
+﻿asset,condition,images,both_correct,both_wrong,reference_wrong_expert_correct,reference_correct_expert_wrong,reference,error_complementarity_does_not_prove_fusion_gain
+F1,A_raw,256,238,2,7,9,S784 fixed probability mean,True
+F1,A_pre420,256,183,11,26,36,S784 fixed probability mean,True
+F1,A_mid420,256,174,21,24,37,S784 fixed probability mean,True
+FRB26,A_raw,256,247,5,4,0,S784 fixed probability mean,True
+FRB26,A_pre420,256,158,13,24,61,S784 fixed probability mean,True
+FRB26,A_mid420,256,145,27,18,66,S784 fixed probability mean,True
+V13_R2_39,A_raw,256,241,6,3,6,S784 fixed probability mean,True
+V13_R2_39,A_pre420,256,151,31,6,68,S784 fixed probability mean,True
+V13_R2_39,A_mid420,256,163,28,17,48,S784 fixed probability mean,True

@@ -1,0 +1,12 @@
+{
+  "initial_weights_sha256": "c8696b14b54a1b444ef1cf4623a3b3f24d8b9f128d8cfa1f0f2a66718aa98ee7",
+  "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+  "torch": "2.14.0+cu132",
+  "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "workers": 4,
+  "microbatch": 8,
+  "gradient_accumulations": 4,
+  "ordinary_only": true,
+  "EMA": false,
+  "parameters": 126721
+}

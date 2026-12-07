@@ -1,0 +1,10 @@
+{
+  "completed": true,
+  "updates": 7000,
+  "training_images": 5946,
+  "original_exposures": 224000,
+  "minimum_exposures": 37,
+  "maximum_exposures": 39,
+  "elapsed_seconds": 6575.352376499995,
+  "competition_accuracy": null
+}

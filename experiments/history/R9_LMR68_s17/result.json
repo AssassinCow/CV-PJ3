@@ -1,0 +1,8 @@
+{
+  "completed": true,
+  "updates": 7000,
+  "evaluation_blocks": 40,
+  "training_pool": 6800,
+  "new_full_detector_trainings": 1,
+  "competition_accuracy": null
+}

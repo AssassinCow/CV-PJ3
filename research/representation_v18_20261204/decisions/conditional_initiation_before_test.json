@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-04T17:15:36.3257290+08:00",
+  "phase": "conditional_resolution_pair",
+  "primary": null,
+  "selected_runs": [
+    "D_256_s17",
+    "D_NEAR_s17"
+  ],
+  "reason": "All eight basic trajectories have class or subgroup regression warnings; no candidate passes the registered deployment continuation rule. The fixed256 versus255/257 pair directly tests the completed D1 diagnosis.",
+  "formal_updates_completed": 56000,
+  "maximum_updates": 98000,
+  "test_predictions_used": false,
+  "source": "Live assistant inspection of frozen analysis and active run"
+}

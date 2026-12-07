@@ -1,0 +1,26 @@
+{
+  "state": "completed",
+  "variant": "R0",
+  "epochs": 40,
+  "global_step": 7000,
+  "at": "2026-11-26T14:46:39.753647+08:00",
+  "best_native": {
+    "epoch": 38,
+    "key": [
+      0.01807801393461039,
+      38
+    ]
+  },
+  "best_boundary": {
+    "epoch": 5,
+    "key": [
+      0.6069492199889426,
+      0.15637138199439743,
+      5
+    ]
+  },
+  "configuration_sha256": "04274c03faca8510777b3b06a1978eb6134aefcb62fa6155b0425eca8660207c",
+  "training_seconds_including_evaluation": 2177.1148668999667,
+  "test_inference_performed": false,
+  "competition_accuracy": null
+}

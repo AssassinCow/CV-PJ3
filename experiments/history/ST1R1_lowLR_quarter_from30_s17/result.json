@@ -1,0 +1,8 @@
+{
+  "state": "completed10epoch_lowLR_branch",
+  "new_epochs": 10,
+  "new_updates": 1750,
+  "new_training_wall_seconds": 884.241864599986,
+  "total_updates": 7000,
+  "checkpoint_retention": "checkpoints/retention.json"
+}

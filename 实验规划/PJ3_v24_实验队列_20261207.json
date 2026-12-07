@@ -1,0 +1,37 @@
+{
+  "protocol": "PJ3-V24.1",
+  "status": "authorized_implementation",
+  "authorization": "user: 实施",
+  "state": "research/texture_pooling_v24_20261207",
+  "plan": "实验规划/PJ3_v24_纹理条件池化终轮探索_实施合同_20261207.md",
+  "data": {"roles_source": "research/history_control_v22_20261206/roles", "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df"},
+  "models": {"F_S": 126289, "RP_RAND": 126417, "RP_CONTRAST": 126417},
+  "texture": {"block": 8, "channels": "RGB_[0,1]", "score": "horizontal+vertical+two_diagonal_L1 / 630", "fraction": 0.25, "group_size": 1024, "support_size": 2048, "tie_salt": "V24-spatial-ties", "random_salt": "V24-pixel-group", "random_seed_source": "SHA256 of salt and 8x8x3 raw byte subsample every64 pixels", "same_support_random_control": true, "flat_epsilon": 1e-8, "flat_difference": 0},
+  "diagnostics": {"role": "select600", "conditions": ["P0_RAW", "P1_J75", "U1", "U2"], "minimum_fraction_each_group_with_raw_texture_gap_above_1e5": 0.90, "raw_texture_gap_minimum": 1e-5, "maximum_median_boundary_tie_fraction": 0.10, "minimum_median_Jaccard": {"P1_J75": 0.35, "U2": 0.35, "U1": 0.30}, "gate_frozen_before_diagnostics": true, "if_failed": "stop_without_formal_training"},
+  "training": {"from_scratch": true, "pretrained": false, "ordinary_weights_only": true, "EMA": false, "SWA": false, "parameter_average": false, "updates": 7000, "blocks": 40, "updates_per_block": 175, "batch_size": 32, "microbatch": 8, "accumulation_steps": 4, "learning_rate": 0.0003, "weight_decay": 0.0001, "betas": [0.9, 0.999], "gradient_clip": 10, "warmup_updates": 875, "cosine_horizon": 26250, "quarter_LR_step": 5250, "loss": "hard_BCE_sum/32", "label_smoothing": 0, "AMP": "BF16", "evaluation_precision": "FP32", "TF32": false, "recipe": "M", "schedule": "OLD", "test_training": false, "threshold": 0.5, "new_branch_Dropout": false},
+  "runs": [
+    {"id": "V24_RP_RAND_s17", "model": "RP_RAND", "role": "fit6800", "select_role": "select600", "seed": 17, "tier": "core", "updates": 7000},
+    {"id": "V24_RP_CONTRAST_s17", "model": "RP_CONTRAST", "role": "fit6800", "select_role": "select600", "seed": 17, "tier": "core", "updates": 7000},
+    {"id": "V24_RP_RAND_s29", "model": "RP_RAND", "role": "fit6800", "select_role": "select600", "seed": 29, "tier": "conditional_pair", "updates": 7000},
+    {"id": "V24_RP_CONTRAST_s29", "model": "RP_CONTRAST", "role": "fit6800", "select_role": "select600", "seed": 29, "tier": "conditional_pair", "updates": 7000}
+  ],
+  "gates": {
+    "purpose": "confirmation budget only, not a validated leaderboard selector",
+    "inclusive_comparison_tolerance_pp": 1e-9,
+    "minimum_delta_pp": {"raw_BA": -0.5, "raw_real_recall": -1.5, "raw_AUC": -0.2, "core_BA": -0.5, "core_AUC": -0.25, "U_BA": -1.0, "U_AUC": -0.5, "R_mid_BA": -2.0, "R_mid_AUC": -1.0},
+    "b40_each_condition_guards_pp": {"each_U_BA": -3.0, "each_U_AUC": -2.0, "each_historical_AI_group_raw_recall": -10.0},
+    "signals_priority_order": [
+      {"id": "raw_correction", "primary": "raw_BA", "minimum_b40_delta_pp": {"raw_BA": 0.5, "raw_AUC": 0}, "minimum_mean_delta_pp": {"raw_BA": 0, "raw_AUC": 0}},
+      {"id": "unseen_processing_ranking", "primary": "U_AUC", "minimum_b40_delta_pp": {"U_AUC": 0.5, "U_BA": 0}, "minimum_mean_delta_pp": {"U_AUC": 0, "U_BA": 0}},
+      {"id": "geometry_ranking", "primary": "R_mid_AUC", "minimum_b40_delta_pp": {"R_mid_AUC": 1.0, "R_mid_BA": 0, "U_AUC": 0}, "minimum_mean_delta_pp": {"R_mid_AUC": 0, "R_mid_BA": 0, "U_AUC": 0}},
+      {"id": "core_processing", "primary": "core_BA", "minimum_b40_delta_pp": {"core_BA": 0.8, "core_AUC": 0.25}, "minimum_mean_delta_pp": {"core_BA": 0, "core_AUC": 0}}
+    ],
+    "seed29": {"minimum_two_seed_mean_primary_gain_pp_by_signal": {"raw_correction": 0.25, "unseen_processing_ranking": 0.25, "geometry_ranking": 0.5, "core_processing": 0.4}, "both_or_neither": true},
+    "cal600": {"after_confirmation_only": true, "retain_or_downgrade_only": true}
+  },
+  "evaluation": {"full_panel_blocks": [35, 40], "raw_blocks": "1..40", "bootstrap_repeats": 2000, "fixed_deployment_seed": 17, "fixed_deployment_block": 40, "test_after_final_freeze": true},
+  "budget": {"core_updates": 14000, "conditional_updates": 14000, "maximum_formal_updates": 28000, "maximum_engineering_updates": 64},
+  "delivery": {"fixed_candidates": ["V24_RP_RAND_s17", "V24_RP_CONTRAST_s17"], "export_even_if_local_diagnostic_only": true, "automatic_upload": false, "test_count_selection": false, "EMA": false, "TTA": false, "ensemble": false, "existing_full8000_file_read_only": "research/complementary_residual_v23_20261207/official_submissions/submission_V23_FS_full8000_s17_b40_single_full_data_refit.csv"},
+  "monitoring": {"interval_minutes": 20, "current_chat_stays_active": true, "stop": "queue complete or user pause", "background_is_supplemental": true},
+  "end_rule": "No automatic ASAM, new processing, full data architecture refit, or V25"
+}

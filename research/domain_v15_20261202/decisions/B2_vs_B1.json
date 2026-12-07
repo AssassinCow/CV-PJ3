@@ -1,0 +1,37 @@
+{
+  "candidate": "B2",
+  "parent": "B1",
+  "mechanism_supported": false,
+  "system_supported": false,
+  "continue": false,
+  "processing_mean_AUC_change": 0.0003255208333333333,
+  "native_mean_BA_change": -0.00833333333333336,
+  "native_worst_class_mean_recall_change": -0.003333333333333355,
+  "states": [
+    {
+      "block": 35,
+      "processing_AUC_change": -0.0008138020833333334,
+      "native_BA_change": -0.006666666666666599,
+      "native_worst_class_recall_change": 0.00666666666666671,
+      "image_paired_bootstrap": {
+        "lower95": -0.01774393717447913,
+        "upper95": 0.01637878417968742,
+        "iterations": 2000
+      }
+    },
+    {
+      "block": 40,
+      "processing_AUC_change": 0.00146484375,
+      "native_BA_change": -0.01000000000000012,
+      "native_worst_class_recall_change": -0.01333333333333342,
+      "image_paired_bootstrap": {
+        "lower95": -0.014934285481770795,
+        "upper95": 0.02044779459635416,
+        "iterations": 2000
+      }
+    }
+  ],
+  "engineering_resource_gate_not_significance": true,
+  "test_cal_target_used": false,
+  "single_seed_correlated_states": true
+}

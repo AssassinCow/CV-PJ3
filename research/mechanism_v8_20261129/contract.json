@@ -1,0 +1,57 @@
+{
+  "authorized": true,
+  "seed": 17,
+  "core": [
+    "FRB68",
+    "FN68",
+    "AN68"
+  ],
+  "conditional": [
+    "FGN_FN",
+    "FGN_AN"
+  ],
+  "source_hashes": {
+    "scripts\\mechanism_v8.py": "9a95a4f136ba7735a85701bd5fd6781ccd1e77c109e129aca24a811e4bddf566",
+    "scripts\\mechanism_v8_models.py": "6a20bcfa81a75b30a4c70d9f88024f0b44891c8cf91255615ed5496120adb12b",
+    "scripts\\mechanism_v8_diagnose.py": "f9170874345775c4f0cf39d670093d3d8d52c5ebe64f3a88fc3342218cdf87f1",
+    "scripts\\mechanism_v8_post.py": "6a06962e8679323451865f0b49f896840cb0ed6fee8f64b3cdf6e33bb39c0a3a",
+    "research\\mechanism_v8_20261129\\6-8小时实验方案.md": "99008ffca5ce75777c9f05dd0f95901ac8dfeab35fe2a89277a3c4b9c9f0566c",
+    "splits\\ai_detection_pool6800_20261128\\manifest.csv": "34b71f4694c4ed1e26e0483b6e7a8025dc5ba5c1a620f76cc5ac15e8c89df070",
+    "scripts\\training_pool_v7.py": "9f435b805d11670802967a752e3bafc378ff948de2bab5a44047be6846b892d3",
+    "scripts\\training_pool_v7_report.py": "67e383a098c5de2724b39732b4620c57cd451619739b4fcf89851f77e376c65b",
+    "scripts\\exploration_v6.py": "33c48d7a88f6594667bb45497c6089c1d5dac0d7fbcac87c4af21cda50c6db31",
+    "scripts\\exploration_v6_models.py": "03e767fd50651dce2350125401d903359e5f96a730705794d86750a766edfd2c",
+    "scripts\\methods_v5.py": "7155a70a19fd12a29dd14ad87b92f044d2383db27d870c4bb02f7635fd4d3f91",
+    "scripts\\optimization_v4.py": "168c05b1785d29de523d40b486534ba48a2dedf12ae726eddad5fe39ebcbe8e7",
+    "scripts\\next_round_v3.py": "979acc39dee40312d30bb9778d8966267e511f03bafeeb6462d2b67983afc1b8",
+    "scripts\\processing_bridge_v2.py": "4d856f96534b71b44090b275b6f05b6207c179f48189a290f4b15dc7cc03bc16",
+    "scripts\\history_control_v1.py": "ebf557ae62210e8a094bacbc29da4c1c53d1624adc15d44a5b3a1687497b2f35",
+    "scripts\\updated_competition.py": "40859aaba0898cbe4d84ac4976ca497dc2c0b04145ed46a1ceda007c014b4141",
+    "research\\training_pool_v7_20261128\\数据利用修订方案.md": "ad0fb30aa41b6ce843d6dd5a7a6c4d1ec19fa11ddd2ec72112a9a3bf38dcb331",
+    "src\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\data.py": "2ae932c969abc6019741edc1a14ac7f0e841c9d5133d0b0a11a1619b204657b5",
+    "src\\matching.py": "b35e672817c5e732157e942715afaa1df7cdc9f1e18e21e19bbf0c1155baaf7a",
+    "src\\models\\__init__.py": "5f636ca91941562b2d07304aee00ae9cfb7ef1c02178d9fc0614f88c8e9832a0",
+    "src\\models\\freqnet.py": "85e9a151e6bff84a67de75980863419b2f50c3d2ef72781dd2ad238537ea4ad8",
+    "src\\models\\npr.py": "7f371a72d201353ed736b8c58fae9972f736ea73e870f15e9656ceddd7ef2d59",
+    "src\\models\\residual.py": "991988cf175515b4bddaf62d286c3287e82786bacec1193d12b6606edbbdf28c",
+    "src\\models\\verify_models.py": "b31d0f5c9773569e2d139040086e70b8e25a9d9780e033855471a6546210a803",
+    "src\\train.py": "9faf6fe0450a9de870dec5cc8f4788305ef77021d3c3805383cc0c22cf5c3a00"
+  },
+  "training_pool": 6800,
+  "development": 1200,
+  "updates_per_model": 7000,
+  "threshold": 0.5,
+  "no_test_training": true,
+  "automatic_upload": false,
+  "BN_calibration_images": 512,
+  "budget": {
+    "start_UTC": "2026-11-28T16:40:03+00:00",
+    "deadline_UTC": "2026-11-29T00:40:03+00:00",
+    "start_local": "2026-11-29T00:40:03+08:00",
+    "deadline_local": "2026-11-29T08:40:03+08:00",
+    "maximum_wall_hours": 8,
+    "final_verification_reserve_seconds": 3600,
+    "includes_implementation_diagnostics_preflight_and_training": true
+  }
+}

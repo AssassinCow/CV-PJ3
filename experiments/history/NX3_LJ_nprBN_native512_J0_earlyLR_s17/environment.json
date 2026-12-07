@@ -1,0 +1,9 @@
+{
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.14.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "initial_weights_sha256": "1c0551f5120f9eaea7950603fc46e4fc389046bf9c5a6ed25b2e7a0d0d7595ce",
+  "parameters": 1437761,
+  "pretrained": false,
+  "configuration_sha256": "b1634d7cc6a47b146ce32cf5df8967fc13cad2570f911233eaa5a9c5a3184ed5"
+}

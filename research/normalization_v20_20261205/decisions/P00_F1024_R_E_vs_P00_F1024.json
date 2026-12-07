@@ -1,0 +1,69 @@
+{
+  "name": "P00_F1024_R_E",
+  "parent": "P00_F1024",
+  "fold": "F1024",
+  "records": [
+    {
+      "block": 40,
+      "candidate": {
+        "name": "P00_F1024_R_E",
+        "fold": "F1024",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.5833333333333334,
+        "raw_real_recall": 0.93,
+        "raw_AI_recall": 0.23666666666666666,
+        "raw_BCE": 2.1109390455201718,
+        "raw_AUC": 0.7871666666666667,
+        "U_AUC": 0.737961111111111,
+        "U_BA": 0.5577777777777777,
+        "U_real_recall": 0.9116666666666667,
+        "U_AI_recall": 0.2038888888888889
+      },
+      "parent": {
+        "name": "P00_F1024",
+        "fold": "F1024",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.5616666666666666,
+        "raw_real_recall": 0.9733333333333334,
+        "raw_AI_recall": 0.15,
+        "raw_BCE": 2.7743514543558776,
+        "raw_AUC": 0.7920666666666667,
+        "U_AUC": 0.7417314814814815,
+        "U_BA": 0.5316666666666667,
+        "U_real_recall": 0.9544444444444444,
+        "U_AI_recall": 0.10888888888888891
+      },
+      "changes": {
+        "raw_BA": 0.021666666666666723,
+        "raw_real_recall": -0.043333333333333335,
+        "raw_AI_recall": 0.08666666666666667,
+        "U_AUC": -0.003770370370370535,
+        "U_BA": 0.026111111111110974
+      },
+      "U_AUC_change_interval95": [
+        -0.00780824074074074,
+        0.0002704629629629625
+      ],
+      "U_BA_change_interval95": [
+        0.01611111111111111,
+        0.03638888888888889
+      ]
+    }
+  ],
+  "effects": {
+    "raw_BA": 0.021666666666666723,
+    "raw_real_recall": -0.043333333333333335,
+    "raw_AI_recall": 0.08666666666666667,
+    "U_AUC": -0.003770370370370535,
+    "U_BA": 0.026111111111110974
+  },
+  "supported_in_scope": false,
+  "state_sensitive": true,
+  "test_used": false,
+  "bootstrap_replicates": 2000,
+  "unit": "original ID within class; shared across conditions",
+  "single_seed": true,
+  "proxy_not_generator_holdout": true
+}

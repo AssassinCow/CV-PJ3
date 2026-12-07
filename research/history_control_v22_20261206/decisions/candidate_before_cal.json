@@ -1,0 +1,11 @@
+{
+  "candidate": "V22_GE_s17",
+  "parent": "V22_M_OLD_s17",
+  "recipe": "GE",
+  "scope": "diagnostic_only",
+  "improving_targets": [],
+  "block": 40,
+  "seed": 17,
+  "diagnostic_fallback_preregistered": true,
+  "test_used": false
+}

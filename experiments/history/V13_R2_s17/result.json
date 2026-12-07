@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "formal_updates": 7000,
+  "global_step": 7000,
+  "training_images": 6800,
+  "original_exposures": 224000,
+  "minimum_exposures": 32,
+  "maximum_exposures": 36,
+  "elapsed_seconds": 4090.868898600005,
+  "competition_accuracy": null
+}

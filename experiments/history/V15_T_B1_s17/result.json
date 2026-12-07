@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "variant": "T_B1",
+  "updates": 7000,
+  "fit_images": 5946,
+  "original_exposures": 224000,
+  "minimum_exposures": 37,
+  "maximum_exposures": 39,
+  "EMA": false,
+  "test_each_block": false,
+  "at": "2026-12-02T23:55:07.143236+08:00"
+}

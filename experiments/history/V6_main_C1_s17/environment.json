@@ -1,0 +1,20 @@
+{
+  "evaluation_cache": "research\\debias_v6\\evaluation_cache\\be340b9b7a7b2a45",
+  "fit_images": 5600,
+  "initial_weights_sha256": "baeb28e5f8c81a1a930ff86b205561163c0e12da719b9816622e04ec7bfb54d7",
+  "parameters": 11177025,
+  "pretrained_weights": false,
+  "runtime": {
+    "cuda": "13.2",
+    "libjpeg": "8.0",
+    "libjpeg_turbo": "3.1.3",
+    "numpy": "2.4.6",
+    "pillow": "12.3.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.14.0+cu132",
+    "torchvision": "0.29.0+cu132"
+  },
+  "select_images": 800,
+  "time": "2026-11-24T04:49:26.444202+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "runs": [
+    "F1024_A_NM_s17",
+    "F1024_C_COV32_s17",
+    "F1024_C_GAP32_s17",
+    "F1024_H_MIX_s17",
+    "F1024_H_MS_s17",
+    "F1024_P00_s17",
+    "F1024_P01_s17",
+    "F1024_P10_s17",
+    "F1024_P11_s17",
+    "F128_CANDIDATE_s17",
+    "F128_FS_s17",
+    "F128_PARENT_s17",
+    "H_MIX_s17",
+    "H_MS_s17",
+    "P00_s17",
+    "P01_s17",
+    "P10_s17",
+    "P11_s17",
+    "P_SYM_s17"
+  ],
+  "primary": "P10_s17",
+  "matched_parent": "P00_s17",
+  "ordinary_only": true,
+  "test_used": false
+}

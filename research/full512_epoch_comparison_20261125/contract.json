@@ -1,0 +1,33 @@
+{
+  "parent_run": "FI1R1_npr_full512_history_s17",
+  "requested_epochs": [
+    31,
+    46,
+    56,
+    96
+  ],
+  "model_seed": 17,
+  "target_selection": "User requested predictions for the already selected 31/46/56/96 checkpoints before their test distributions were inspected.",
+  "original_learning_rate_schedule_epochs": 150,
+  "replay_stops_at_epoch": 96,
+  "test_labels_available": false,
+  "threshold_probability": 0.5,
+  "training_images_only": true,
+  "test_training_or_pseudolabeling": false,
+  "pretrained_or_external_training_data": false,
+  "tune_using_test_distribution": false,
+  "inference": "One original RGB512 image, strict FP32, autocast disabled, TF32 disabled, logit>=0 means AI.",
+  "parent_files_modified": false,
+  "main_thread_message_sent": false,
+  "recovery": "Reuse original epoch56 if archived; recover missing epochs using one replay of the first96 epochs, with original initialization, data order, augmentation quota and optimizer schedule.",
+  "replay_checks": "Compare every epoch training metrics, sample order and development metrics; directly compare replay epoch56 tensor state with the archived original when available.",
+  "comparison_outputs": [
+    "class counts and fractions",
+    "AI probability histogram and summary",
+    "pairwise disagreements",
+    "per-image predictions",
+    "four submission CSVs"
+  ],
+  "competition_accuracy": null,
+  "automatic_upload": false
+}

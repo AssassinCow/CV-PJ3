@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "name": "P10_s17",
+      "block": 40,
+      "purpose": "fixed_primary40"
+    },
+    {
+      "name": "P10_s17",
+      "block": 38,
+      "purpose": "native_BCE"
+    },
+    {
+      "name": "P10_s17",
+      "block": 17,
+      "purpose": "early_platform"
+    },
+    {
+      "name": "V18_A_NM_s17",
+      "block": 40,
+      "purpose": "frozen_different_operator_control"
+    }
+  ],
+  "test_distribution_used_for_selection": false,
+  "selection_protocol_sha256": "02ef49c3758c2a341c6f474a2c357938c630418d3b0dbe4339d61fa3bad81d19",
+  "at": "2026-12-05T17:46:29.603044+08:00"
+}

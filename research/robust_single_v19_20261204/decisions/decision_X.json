@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-05T14:56:00+08:00",
+  "core_training_runs": 16,
+  "test_predictions_used": false,
+  "selected_route": null,
+  "integration_runs": 0,
+  "reasons": {
+    "X1": "Paired consistency has no stable gain on F0 or F1024; adding a third view and order loss would not resolve the primary null result.",
+    "X2": "Nearest residual improves F1024 native BA by 3.42pp but reduces unseen-processing AUC by 3.03/2.27pp and geometry AUC by 2.82pp. The native improvement remains a tradeoff; there is insufficient processing-transfer support for expanding to three dual-branch runs.",
+    "X3": "Symmetric versus asymmetric alignment differs by only +0.114/+0.072pp unseen AUC on F0, while asymmetric alignment itself has no clear benefit over lambda0. No directional-necessity claim will be made. The preregistered F128 P10/P00 confirmation is more informative before further architecture or alignment controls.",
+    "X4_and_I": "H_MIX has a small F0 gain but no stable F1024 gain over H_MS; paired consistency also lacks support. Combining these mechanisms is not justified by the current evidence."
+  },
+  "F128_candidate": "P10_s17",
+  "F128_parent": "P00_s17",
+  "F128_reason": "No overall winner. Preserve the preregistered main comparison on an unopened second endpoint proxy, with a newly trained single-view parent.",
+  "independent_seed_rule": "Run seed29/43 matched repeats only if the candidate has support beyond exploratory or negative evidence; do not spend repeats to find a favorable seed.",
+  "scope": "Budget decision, not a universal rejection of any model family. All native-versus-processing and BN-branch tradeoffs remain reported."
+}

@@ -1,0 +1,47 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 2,
+  "global_step": 350,
+  "raw": {
+    "dev": {
+      "accuracy": 0.8975,
+      "bce": 0.3089362880686857,
+      "real_recall": 0.8816666666666667,
+      "fake_recall": 0.9133333333333333,
+      "auc": 0.9461611111111111
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.87890625,
+        "bce": 0.35670306192527457,
+        "real_recall": 0.828125,
+        "fake_recall": 0.9296875,
+        "auc": 0.9090576171875
+      }
+    },
+    "boundary_bce": null,
+    "model_state_sha256": "3613dfc1fef8b4bb12c8b68f237d17298b8e2a20a45ebf7f2cbaf15e211bcd66",
+    "checkpoint_sha256": "ad8fd7e1e7ae74a7bf7ce30e2605ad5eccf319f4ea83e79519709e77d4283c5d"
+  },
+  "EMA": {
+    "dev": {
+      "accuracy": 0.8975,
+      "bce": 0.3089362880686857,
+      "real_recall": 0.8816666666666667,
+      "fake_recall": 0.9133333333333333,
+      "auc": 0.9461611111111111
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.87890625,
+        "bce": 0.35670306192527457,
+        "real_recall": 0.828125,
+        "fake_recall": 0.9296875,
+        "auc": 0.9090576171875
+      }
+    },
+    "boundary_bce": null,
+    "model_state_sha256": "3613dfc1fef8b4bb12c8b68f237d17298b8e2a20a45ebf7f2cbaf15e211bcd66",
+    "checkpoint_sha256": "5cf81ac06cf254b5fb98ce12f9d338ce590c7084c66ed4e0eed92741327f2723"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "main_variants": [
+    "B1",
+    "B2",
+    "E0",
+    "E1",
+    "E2"
+  ],
+  "all_training_and_target_choices_completed": true,
+  "at": "2026-12-03T03:07:14.861036+08:00",
+  "EMA": false
+}

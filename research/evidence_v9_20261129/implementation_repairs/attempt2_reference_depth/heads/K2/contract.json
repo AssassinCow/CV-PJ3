@@ -1,0 +1,22 @@
+{
+  "family": "K2",
+  "seed": 17,
+  "updates": 400,
+  "batch_originals": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "threshold": 0.5,
+  "gate_fit": 1200,
+  "source_sha256": "864b8d761d2cdd5b94c4ecf7b63963dc6c3331419fe17f6a610ad92e2f7b0d80",
+  "cache_hashes": {
+    "gate_fit": "395872ae50a621ce802342b42109e9523189cd84ef0c548165deab1377968f7e",
+    "dev": "b6ad379ab63751b0abb3a31a9a189dd2b9a74f2490a2d86d667f9cc1f3290656",
+    "test": "96705269bf11d0185c50c16bdd3fba26d15a234e5f7a399a71c9e176fd44baf6"
+  },
+  "test_statistics_used_for_training_or_selection": false,
+  "target_system_trained": false,
+  "EMA_start": 40,
+  "EMA_half_life": 40,
+  "conditional_reference_sha256": "f479887dbfdc6d0dfeab13f37985e84ae501af4e06c98723b01d24fc704cfb4b",
+  "BCE_evaluation": "stable_log_space_without_probability_saturation_clipping"
+}

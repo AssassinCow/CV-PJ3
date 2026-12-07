@@ -1,0 +1,17 @@
+{
+  "state": "running",
+  "phase": "train",
+  "updated_at": "2026-11-25T12:55:25.481181+00:00",
+  "epoch": 1,
+  "batch": 9,
+  "batches": 175,
+  "pid": 15780,
+  "best": {
+    "accuracy": -1.0,
+    "bce": Infinity,
+    "epoch": 0
+  },
+  "last_loss": 0.6972846984863281,
+  "gradient_norm": 1.3848414421081543,
+  "wall_seconds": 341.12270259996876
+}

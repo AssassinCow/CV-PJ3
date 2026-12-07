@@ -1,0 +1,15 @@
+{
+  "experiment": "A1",
+  "fit_ids_hash": "4aa4d7ed437428030d0318c990977f75c4d3804cb493ee91bdf269298cf8fc0e",
+  "initialization_hash": "6b3c7743635fb9f658a1abe58cba80a9cc8fc9c3002db5a808aff6a6967e9fd0",
+  "lr": 0.0003,
+  "micro_originals": 32,
+  "minimum_lr": 1e-06,
+  "optimizer": "AdamW",
+  "parameters": 8685249,
+  "seed": 17,
+  "submission_checkpoint": "fixed last update",
+  "total_updates": 26250,
+  "warmup": 875,
+  "weight_decay": 0.05
+}

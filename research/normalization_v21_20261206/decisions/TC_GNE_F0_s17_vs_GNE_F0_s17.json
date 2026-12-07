@@ -1,0 +1,69 @@
+{
+  "name": "TC_GNE_F0_s17",
+  "parent": "GNE_F0_s17",
+  "fold": "F0",
+  "records": [
+    {
+      "block": 40,
+      "candidate": {
+        "name": "TC_GNE_F0_s17",
+        "fold": "F0",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.9416666666666667,
+        "raw_real_recall": 0.9366666666666666,
+        "raw_AI_recall": 0.9466666666666667,
+        "raw_BCE": 0.12787050055493684,
+        "raw_AUC": 0.9906111111111111,
+        "U_AUC": 0.9578722222222223,
+        "U_BA": 0.8427777777777777,
+        "U_real_recall": 0.9016666666666667,
+        "U_AI_recall": 0.7838888888888889
+      },
+      "parent": {
+        "name": "GNE_F0_s17",
+        "fold": "F0",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.9450000000000001,
+        "raw_real_recall": 0.9666666666666667,
+        "raw_AI_recall": 0.9233333333333333,
+        "raw_BCE": 0.13349635779027216,
+        "raw_AUC": 0.990411111111111,
+        "U_AUC": 0.9577537037037036,
+        "U_BA": 0.8183333333333334,
+        "U_real_recall": 0.935,
+        "U_AI_recall": 0.7016666666666667
+      },
+      "changes": {
+        "raw_BA": -0.0033333333333334103,
+        "raw_real_recall": -0.030000000000000027,
+        "raw_AI_recall": 0.023333333333333317,
+        "U_AUC": 0.00011851851851873985,
+        "U_BA": 0.02444444444444438
+      },
+      "U_AUC_change_interval95": [
+        -0.001809351851851852,
+        0.0021370833333333333
+      ],
+      "U_BA_change_interval95": [
+        0.01582638888888889,
+        0.033888888888888885
+      ]
+    }
+  ],
+  "effects": {
+    "raw_BA": -0.0033333333333334103,
+    "raw_real_recall": -0.030000000000000027,
+    "raw_AI_recall": 0.023333333333333317,
+    "U_AUC": 0.00011851851851873985,
+    "U_BA": 0.02444444444444438
+  },
+  "supported_in_scope": false,
+  "state_sensitive": false,
+  "test_used": false,
+  "bootstrap_replicates": 2000,
+  "unit": "original ID within class; shared across conditions",
+  "single_seed": true,
+  "proxy_not_generator_holdout": true
+}

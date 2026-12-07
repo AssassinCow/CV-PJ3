@@ -1,0 +1,73 @@
+{
+  "candidate": "G2",
+  "parent": "G1",
+  "continue": false,
+  "mechanism_supported": false,
+  "system_supported": false,
+  "states": [
+    {
+      "block": 35,
+      "native_BA_change": -0.015000000000000013,
+      "native_worst_recall_change": -0.023333333333333428,
+      "processing_AUC_change": -0.016133626302083332,
+      "processing_AUC_bootstrap": {
+        "lower95": -0.035604858398437425,
+        "upper95": 0.0015462239583333703,
+        "iterations": 2000
+      },
+      "system_native_BA_change": -0.011666666666666714,
+      "system_vs_S784_native_BA_change": -0.015000000000000124,
+      "system_vs_S784_processing_BA_change": -0.009114583333333334,
+      "system_processing_BA_change": -0.04296875,
+      "system_difficult_groups": [
+        {
+          "label": 0,
+          "group": "short_gt600",
+          "images": 12,
+          "recall_change": -0.16666666666666669
+        },
+        {
+          "label": 1,
+          "group": "1024x1024",
+          "images": 39,
+          "recall_change": -0.05128205128205132
+        }
+      ]
+    },
+    {
+      "block": 40,
+      "native_BA_change": 0.0016666666666665941,
+      "native_worst_recall_change": 0.006666666666666599,
+      "processing_AUC_change": -0.02899169921875,
+      "processing_AUC_bootstrap": {
+        "lower95": -0.05428314208984368,
+        "upper95": -0.0050216674804686974,
+        "iterations": 2000
+      },
+      "system_native_BA_change": -0.008333333333333415,
+      "system_vs_S784_native_BA_change": -0.00666666666666671,
+      "system_vs_S784_processing_BA_change": 0.014322916666666666,
+      "system_processing_BA_change": -0.026041666666666668,
+      "system_difficult_groups": [
+        {
+          "label": 0,
+          "group": "short_gt600",
+          "images": 12,
+          "recall_change": -0.08333333333333331
+        },
+        {
+          "label": 1,
+          "group": "1024x1024",
+          "images": 39,
+          "recall_change": -0.05128205128205132
+        }
+      ]
+    }
+  ],
+  "processing_mean_AUC_change": -0.022562662760416664,
+  "native_mean_BA_change": -0.00666666666666671,
+  "system_mean_processing_BA_change": -0.034505208333333336,
+  "test_cal_target_used": false,
+  "engineering_gate_not_significance": true,
+  "at": "2026-12-03T10:08:44.596623+08:00"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "pj3-native512-full-image-v1",
+  "objective": "Compare native512 full-image training and inference with the frozen HC1 native128 crop system, keeping NPR, seed17, labeled split, history treatments, image order, original exposure and optimizer schedule matched.",
+  "competition": "https://www.kaggle.com/competitions/ai-generated-image-detection",
+  "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "parent": "HC1_npr_history_s17",
+  "parent_checkpoint": "runs/HC1_npr_history_s17/last.pt",
+  "candidate": "FI1_npr_full512_history_s17",
+  "change": "Replace one native128 random crop per training original and five native128 inference crops with one native512 full image. No additional whole-image resize, stretch or padding is introduced by input geometry.",
+  "unchanged": ["NPR random initialization seed17", "train5600/dev1200 split", "150 epochs and26250 optimizer updates", "batch32 originals if full-batch memory check passes", "all original orders and per-class history quotas", "same label-independent full-image history operations", "same horizontal flip RNG", "AdamW lr3e-4 wd1e-4, warmup5 and cosine1e-6", "no JS, no additional losses, no pretrained weights"],
+  "important_distinction": "No extra geometric resizing is added for the native512 input. The already registered HC1 history augmentation intentionally includes compression and resampling; full-image does not mean those augmentations are removed.",
+  "preflight": ["Verify full-batch32 BF16 memory and timing on actual fit images before committing the runtime", "Keep full-batch32 if feasible; otherwise document batch-normalization implications before selecting a memory strategy", "Check full tensor matches transformed source pixels exactly", "Check same initialization, original orders, treatments and flip RNG", "Verify loss, gradients and first-update replay"],
+  "evaluation": {
+    "precision": "strict FP32, no TF32 or autocast",
+    "candidate_checkpoint": "fixed final epoch150; raw-dev best saved only as diagnostic",
+    "parent_checkpoint": "HC1 fixed final150 with its published native128 five-crop inference",
+    "native_dev": "all1200",
+    "processed_dev": "same fixed256 and seven training histories plus two boundary conditions as HC1",
+    "paired_geometry_diagnostic": "Run frozen HC1 weights on full512 for labeled dev evaluation only, to distinguish inference geometry from a fully trained full-image system; do not use it to select a test submission.",
+    "threshold": 0.5,
+    "metrics": ["image-level Accuracy", "Balanced Accuracy", "AUC", "real recall", "AI recall", "BCE", "source-group recall and sample counts"],
+    "selection": "No test-label access, test-ratio selection, threshold search, checkpoint search or fusion",
+    "submission": "One fixed-final150 full-image candidate, provided numerical/format checks pass; independent of whether local metrics beat HC1",
+    "competition_accuracy": null
+  },
+  "interpretation": "This compares complete input systems and increases pixels/compute per original. It does not isolate semantic understanding, receptive-field context, native pixel coverage and spatial aggregation as separate causes.",
+  "limits": {"formal_trainings": 1, "seed": 17, "no_additional_seeds_or_folds": true, "no_external_images": true, "no_test_training_or_pseudolabels": true, "B1_stays_paused": true, "manual_submission_only": true, "monitor_seconds": 1200},
+  "stop_conditions": ["nonfinite loss or gradient", "data/source/configuration identity mismatch", "label/ID mismatch", "unresolved independent replay discrepancy"]
+}

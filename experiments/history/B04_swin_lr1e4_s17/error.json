@@ -1,0 +1,6 @@
+{
+  "state": "failed",
+  "timestamp": "2026-11-20T09:37:43.535386+00:00",
+  "error": "PermissionError(13, '拒绝访问。')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\LZX\\Desktop\\University\\Grade3\\计算机视觉\\PJ3_AI生成图像识别\\src\\train.py\", line 381, in main\n    run(config, project, arguments.resume)\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\LZX\\Desktop\\University\\Grade3\\计算机视觉\\PJ3_AI生成图像识别\\src\\train.py\", line 314, in run\n    atomic_json(run_directory / \"status.json\", {\"state\": \"running\", \"phase\": \"validation\",\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                \"updated_at\": now(), \"epoch\": epoch + 1, \"pid\": os.getpid(), \"best\": best})\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\LZX\\Desktop\\University\\Grade3\\计算机视觉\\PJ3_AI生成图像识别\\src\\train.py\", line 35, in atomic_json\n    os.replace(temporary, path)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^\nPermissionError: [WinError 5] 拒绝访问。: 'C:\\\\Users\\\\LZX\\\\Desktop\\\\University\\\\Grade3\\\\计算机视觉\\\\PJ3_AI生成图像识别\\\\runs\\\\B04_swin_lr1e4_s17\\\\status.json.tmp' -> 'C:\\\\Users\\\\LZX\\\\Desktop\\\\University\\\\Grade3\\\\计算机视觉\\\\PJ3_AI生成图像识别\\\\runs\\\\B04_swin_lr1e4_s17\\\\status.json'\n"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "V23_FS_full8000_s17",
+  "model": "F_S",
+  "role": "fit8000",
+  "seed": 17,
+  "updates": 7000,
+  "tier": "core",
+  "select_role": null,
+  "architecture_selection": false,
+  "from_scratch": true,
+  "pretrained": false,
+  "external_images": false,
+  "ordinary_weights_only": true,
+  "EMA": false,
+  "SWA": false,
+  "parameter_average": false,
+  "blocks": 40,
+  "updates_per_block": 175,
+  "batch_size": 32,
+  "microbatch": 8,
+  "accumulation_steps": 4,
+  "microbatch_class_counts": [
+    4,
+    4
+  ],
+  "microbatch_class_order": "original balanced interleaved order",
+  "loss": "hard_BCE, sum per microbatch / 32, accumulated four times",
+  "label_smoothing": 0,
+  "optimizer": "AdamW_all_model_parameters",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 10,
+  "schedule": "OLD",
+  "warmup_updates": 875,
+  "cosine_horizon": 26250,
+  "quarter_LR_step": 5250,
+  "tail_cooldown": false,
+  "AMP": "BF16",
+  "evaluation_precision": "FP32",
+  "TF32": false,
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "threshold_probability": 0.5,
+  "threshold_logit": 0,
+  "positive_label": 1,
+  "processing": {
+    "recipe": "frozen M/B1",
+    "per_class_slots": 16,
+    "raw": 6,
+    "encoded": 10,
+    "quality_counts": {
+      "95": 2,
+      "75": 8
+    },
+    "encoded_chain_counts": {
+      "direct": 4,
+      "pre": 3,
+      "mid": 3
+    },
+    "subsampling": 2,
+    "scale": [
+      0.7,
+      0.95
+    ],
+    "kernels": [
+      "bilinear",
+      "bicubic"
+    ],
+    "horizontal_flip": "unchanged original RNG and rule",
+    "class_symmetric": true,
+    "fit6800_pixels_match_same_seed_parent": true
+  },
+  "checkpoint_blocks": "all 1..40 ordinary states",
+  "full_resume_blocks": [
+    1,
+    20,
+    30,
+    35,
+    40
+  ],
+  "resume_contents": [
+    "model",
+    "optimizer",
+    "Python_RNG",
+    "NumPy_RNG",
+    "CPU_RNG",
+    "all_CUDA_RNG",
+    "data_cycle_position",
+    "global_update"
+  ],
+  "restore_training_RNG_after_evaluation": true,
+  "fixed_deployment_block": 40,
+  "fixed_deployment_seed": 17,
+  "early_stop_for_metrics": false,
+  "name": "V23_FS_full8000_s17",
+  "recipe": "M",
+  "plan_sha256": "b744d952a79c23b9125f767ee1a9fbf9b233ddc2718b92a64e2decddcc663a45",
+  "queue_sha256": "90b2020e8e50b595c38ef9ffd18712c428c9d15e89bc3f58e58e453068bb3bcc",
+  "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "ordinary_only": true,
+  "test_training": false,
+  "workers": 4
+}

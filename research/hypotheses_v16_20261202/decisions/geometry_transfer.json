@@ -1,0 +1,21 @@
+{
+  "start": true,
+  "work": [
+    "T_G1",
+    "T_G2"
+  ],
+  "stats": [
+    {
+      "variant": "G1",
+      "mean_BA": 0.9541666666666666,
+      "mean_AUC": 0.9897944444444444
+    },
+    {
+      "variant": "G2",
+      "mean_BA": 0.9475,
+      "mean_AUC": 0.9890611111111111
+    }
+  ],
+  "both_runs_even_if_one_weaker": true,
+  "test_target_cal_used": false
+}

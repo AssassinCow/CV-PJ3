@@ -1,0 +1,50 @@
+{
+  "protocol": "PJ3-V23.2",
+  "candidates": [
+    {
+      "run": "V23_FS_full8000_s17",
+      "block": 40,
+      "seed": 17,
+      "checkpoint_sha256": "b0112b43d6c4f62aca336c2b9923229a72c7325b61b2b6ecbbdcd9338990b58c",
+      "role": "full_data_refit"
+    },
+    {
+      "run": "V23_C_DUP_s17",
+      "block": 40,
+      "seed": 17,
+      "checkpoint_sha256": "7276a71a58fee6cd66ec8cf43abe17c6a40a46d57086dc63d0a9f927ce59f19c",
+      "role": "matched_control"
+    },
+    {
+      "run": "V23_C_COMP_s17",
+      "block": 40,
+      "seed": 17,
+      "checkpoint_sha256": "103911eb52973143b7df58e62ed26b0bdc7f65a94e75b9caba9f90cbe4287f77",
+      "role": "diagnostic_only"
+    }
+  ],
+  "fixed_threshold": 0.5,
+  "seed17_decision": "mechanism_only",
+  "seed17_signal": "core_processing",
+  "seed29_confirmation": null,
+  "delayed_review": {
+    "local_replicated_candidate": false,
+    "frozen_signal": "core_processing",
+    "cal_reports": [
+      {
+        "seed": 17,
+        "protected": false,
+        "direction_passed": true
+      }
+    ],
+    "can_only_retain_or_downgrade": true,
+    "no_training_triggered": true,
+    "not_independent_external_validation": true
+  },
+  "ensemble": false,
+  "TTA": false,
+  "EMA": false,
+  "test_outputs_used": false,
+  "plan_sha256": "b744d952a79c23b9125f767ee1a9fbf9b233ddc2718b92a64e2decddcc663a45",
+  "queue_sha256": "90b2020e8e50b595c38ef9ffd18712c428c9d15e89bc3f58e58e453068bb3bcc"
+}

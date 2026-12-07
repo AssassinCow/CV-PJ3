@@ -1,0 +1,11 @@
+{
+  "runs": [
+    "GNR_F1024_s17",
+    "GNR_F128_s17"
+  ],
+  "supporting_folds": [
+    "F128"
+  ],
+  "test_used": false,
+  "at": "2026-12-06T17:52:28.589159+08:00"
+}

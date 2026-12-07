@@ -1,0 +1,142 @@
+{
+  "supported": false,
+  "native_only_preliminary": true,
+  "states": {
+    "END_OLD_s17": {
+      "mean_adjacent_flips": 11.88888888888889,
+      "common_shift_std": 0.8890442361896017,
+      "last5_AUC": 0.9947000000000001,
+      "last5_BA": 0.9603333333333334
+    },
+    "END_LOW_s17": {
+      "mean_adjacent_flips": 7.111111111111111,
+      "common_shift_std": 0.5013788963257476,
+      "last5_AUC": 0.995108888888889,
+      "last5_BA": 0.9650000000000001
+    }
+  },
+  "test_distribution_not_used": true,
+  "correlated_blocks_not_repeats": true,
+  "native_preliminary_supported": true,
+  "conditions": {
+    "A_pre420": {
+      "states": {
+        "END_OLD_s17": {
+          "auc": 0.97413330078125,
+          "balanced_accuracy": 0.86953125,
+          "real_recall": 0.9734375,
+          "AI_recall": 0.765625
+        },
+        "END_LOW_s17": {
+          "auc": 0.9765869140625,
+          "balanced_accuracy": 0.86953125,
+          "real_recall": 0.978125,
+          "AI_recall": 0.7609375
+        }
+      },
+      "change": {
+        "auc": 0.0024536132812499334,
+        "balanced_accuracy": 0.0,
+        "real_recall": 0.004687500000000067,
+        "AI_recall": -0.004687499999999956
+      },
+      "regression_warning": false
+    },
+    "A_mid420": {
+      "states": {
+        "END_OLD_s17": {
+          "auc": 0.92947998046875,
+          "balanced_accuracy": 0.82890625,
+          "real_recall": 0.940625,
+          "AI_recall": 0.7171875
+        },
+        "END_LOW_s17": {
+          "auc": 0.92825927734375,
+          "balanced_accuracy": 0.8359375,
+          "real_recall": 0.946875,
+          "AI_recall": 0.725
+        }
+      },
+      "change": {
+        "auc": -0.001220703125,
+        "balanced_accuracy": 0.007031250000000044,
+        "real_recall": 0.006249999999999978,
+        "AI_recall": 0.0078125
+      },
+      "regression_warning": false
+    },
+    "W256_mid": {
+      "states": {
+        "END_OLD_s17": {
+          "auc": 0.52733154296875,
+          "balanced_accuracy": 0.5,
+          "real_recall": 0.0,
+          "AI_recall": 1.0
+        },
+        "END_LOW_s17": {
+          "auc": 0.5327880859375,
+          "balanced_accuracy": 0.50078125,
+          "real_recall": 0.0015625,
+          "AI_recall": 1.0
+        }
+      },
+      "change": {
+        "auc": 0.005456542968750089,
+        "balanced_accuracy": 0.0007812499999999556,
+        "real_recall": 0.0015625,
+        "AI_recall": 0.0
+      },
+      "regression_warning": false
+    },
+    "C_mid": {
+      "states": {
+        "END_OLD_s17": {
+          "auc": 0.65765380859375,
+          "balanced_accuracy": 0.61328125,
+          "real_recall": 0.590625,
+          "AI_recall": 0.6359375
+        },
+        "END_LOW_s17": {
+          "auc": 0.6554931640625,
+          "balanced_accuracy": 0.62265625,
+          "real_recall": 0.6625,
+          "AI_recall": 0.5828125
+        }
+      },
+      "change": {
+        "auc": -0.002160644531249978,
+        "balanced_accuracy": 0.009375000000000022,
+        "real_recall": 0.07187500000000002,
+        "AI_recall": -0.05312500000000009
+      },
+      "regression_warning": false
+    },
+    "R_mid": {
+      "states": {
+        "END_OLD_s17": {
+          "auc": 0.64862060546875,
+          "balanced_accuracy": 0.615625,
+          "real_recall": 0.6015625,
+          "AI_recall": 0.6296875
+        },
+        "END_LOW_s17": {
+          "auc": 0.64058837890625,
+          "balanced_accuracy": 0.58671875,
+          "real_recall": 0.61875,
+          "AI_recall": 0.5546875
+        }
+      },
+      "change": {
+        "auc": -0.008032226562500022,
+        "balanced_accuracy": -0.028906250000000022,
+        "real_recall": 0.017187500000000022,
+        "AI_recall": -0.07499999999999996
+      },
+      "regression_warning": true
+    }
+  },
+  "processing_regression_warnings": [
+    "R_mid"
+  ],
+  "engineering_supplement_before_new_test": true
+}

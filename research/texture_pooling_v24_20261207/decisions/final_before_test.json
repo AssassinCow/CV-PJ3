@@ -1,0 +1,37 @@
+{
+  "protocol": "PJ3-V24.1",
+  "candidates": [
+    {
+      "run": "V24_RP_RAND_s17",
+      "block": 40,
+      "seed": 17,
+      "checkpoint_sha256": "674daa05be28a6fcbc883406ce90a50998f992d0a74f8251019730d3f40480c1",
+      "role": "matched_control"
+    },
+    {
+      "run": "V24_RP_CONTRAST_s17",
+      "block": 40,
+      "seed": 17,
+      "checkpoint_sha256": "da4c7662a69b3f29dfaf0c55d516f671ed0a629700f5ca120b4ef793e1fa2b1f",
+      "role": "diagnostic_only"
+    }
+  ],
+  "fixed_threshold": 0.5,
+  "seed17_decision": "not_supported",
+  "seed17_signal": null,
+  "confirmation": null,
+  "cal_review": {
+    "local_replicated_candidate": false,
+    "frozen_signal": null,
+    "cal_reports": [],
+    "can_only_retain_or_downgrade": true,
+    "no_training_triggered": true,
+    "not_independent_external_validation": true
+  },
+  "test_outputs_used": false,
+  "EMA": false,
+  "TTA": false,
+  "ensemble": false,
+  "plan_sha256": "c794f87fba37e17eb0df4e474ecbfa86254cab2f079429fc2cf2f726de143707",
+  "queue_sha256": "4de1c88a3aaa6d35d50ed6989de7f7dc54f2d69eda37d0eb7d4eb30e1a699927"
+}

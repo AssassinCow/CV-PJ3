@@ -1,0 +1,221 @@
+{
+  "models": [
+    {
+      "model_id": "FS40",
+      "run": "V16_F_S_s17",
+      "checkpoint": "runs/V16_F_S_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "1b3bc09a1ea3ff3262a4ad9fef8ee97da8823aa69e2a9fb8343fb0cd1e9a339a",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "B0_40",
+      "run": "P68_B0_s17",
+      "checkpoint": "runs/P68_B0_s17/checkpoints/raw/epoch040.pt",
+      "checkpoint_sha256": "09c16d2cb3d7521d7b9c5904674fd1c24318aacab706ac75686889fc045d9e97",
+      "deployment_parameter_elements": "1437761",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "P3_34",
+      "run": "V11_P3_s17",
+      "checkpoint": "runs/V11_P3_s17/checkpoints/raw/epoch034.pt",
+      "checkpoint_sha256": "8e7dec9688dc50d19eaf22b122ce3d67031a33cbb4b1494b5661b2a32762be10",
+      "deployment_parameter_elements": "1636034",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "P00_40",
+      "run": "V19_P00_s17",
+      "checkpoint": "runs/V19_P00_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "a99893e00072ff1ec9228b34beafae0c6c3ee5bae0ba5584ef9a7f6f72a269ae",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "AE_E40",
+      "run": "V19_P01_s17",
+      "checkpoint": "runs/V19_P01_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "ed28cd4edf9f8434d62d0992e0bae953eeac078dbfee11b078ec97d1c08a7423",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "SN40",
+      "run": "V21_SN_F0_s17",
+      "checkpoint": "runs/V21_SN_F0_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "ec220c25d17a6bc9e37c715962ee2bfa3f937a6bad254ba35fe2253d0a4a5a09",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "COV40",
+      "run": "V18_C_COV32_s17",
+      "checkpoint": "runs/V18_C_COV32_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "259dff4ef250898985a5b6f419b8e912f82660557ff2bfa089f87cb6e67f284a",
+      "deployment_parameter_elements": "130785",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "NM40",
+      "run": "V18_A_NM_s17",
+      "checkpoint": "runs/V18_A_NM_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "cd142cdd568032efbc0789264a6bd4be6bf266b1e07098006ddd6623ac343621",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "HMIX40",
+      "run": "V19_H_MIX_s17",
+      "checkpoint": "runs/V19_H_MIX_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "a539a8a526f2174a803dfc7f773534d57eab02ff49ba5c0951a691dbd8e623e8",
+      "deployment_parameter_elements": "130817",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "B1_39",
+      "run": "V15_B1_s17",
+      "checkpoint": "runs/V15_B1_s17/checkpoints/raw/block039.pt",
+      "checkpoint_sha256": "c4d98638317d266100355a71d55996e4d12b3d02a15facda127fd32ab7ded2bb",
+      "deployment_parameter_elements": "1437761",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "FR18",
+      "run": "AM1R1_FR_ferretnet_S_median3_native512_J0_s17",
+      "checkpoint": "runs/AM1R1_FR_ferretnet_S_median3_native512_J0_s17/checkpoints/epoch018.pt",
+      "checkpoint_sha256": "b582d410c49779232c54a31b8ce5e38b45d42e400f37d93500982db904f1ed7b",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "P10_38",
+      "run": "V19_P10_s17",
+      "checkpoint": "runs/V19_P10_s17/checkpoints/raw/block038.pt",
+      "checkpoint_sha256": "9d23c793f700bbfe7b08209faa38adac4cf3b1b5bcb76e48a723bc72feaa4bc0",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "GN40",
+      "run": "V20_GN_F0_s17",
+      "checkpoint": "runs/V20_GN_F0_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "b7aa22b671fc010975ccd56d6322dc003c46095e71e8a10857dd88cb75707014",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "NR40",
+      "run": "V22_NR_s17",
+      "checkpoint": "runs/V22_NR_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "eb8e7f0eb61d267f35e07ada75bd85de1d637a4c58296f453636a6346f4266ba",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "TC40",
+      "run": "V22_M_TC_s17",
+      "checkpoint": "runs/V22_M_TC_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "1ef400aeda451d22fdfd536b1be0bc3a00c8330c69b180a6f29c2f1524672828",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "GE40",
+      "run": "V22_GE_s17",
+      "checkpoint": "runs/V22_GE_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "ab4f6e82e99b7416d8b83b467bfe4ac71fcf31282b1f72fe85d6adaca8b09796",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "FS_full8000_s17",
+      "run": "V23_FS_full8000_s17",
+      "checkpoint": "runs/V23_FS_full8000_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "b0112b43d6c4f62aca336c2b9923229a72c7325b61b2b6ecbbdcd9338990b58c",
+      "deployment_parameter_elements": "126289",
+      "model_scope": "single",
+      "external_score_status": "pending"
+    },
+    {
+      "model_id": "C_DUP_s17",
+      "run": "V23_C_DUP_s17",
+      "checkpoint": "runs/V23_C_DUP_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "7276a71a58fee6cd66ec8cf43abe17c6a40a46d57086dc63d0a9f927ce59f19c",
+      "deployment_parameter_elements": "126721",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "C_COMP_s17",
+      "run": "V23_C_COMP_s17",
+      "checkpoint": "runs/V23_C_COMP_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "103911eb52973143b7df58e62ed26b0bdc7f65a94e75b9caba9f90cbe4287f77",
+      "deployment_parameter_elements": "126721",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "RP_RAND_s17",
+      "run": "V24_RP_RAND_s17",
+      "checkpoint": "runs/V24_RP_RAND_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "674daa05be28a6fcbc883406ce90a50998f992d0a74f8251019730d3f40480c1",
+      "deployment_parameter_elements": "126417",
+      "model_scope": "single",
+      "external_score_status": "pending"
+    },
+    {
+      "model_id": "RP_CONTRAST_s17",
+      "run": "V24_RP_CONTRAST_s17",
+      "checkpoint": "runs/V24_RP_CONTRAST_s17/checkpoints/raw/block040.pt",
+      "checkpoint_sha256": "da4c7662a69b3f29dfaf0c55d516f671ed0a629700f5ca120b4ef793e1fa2b1f",
+      "deployment_parameter_elements": "126417",
+      "model_scope": "single",
+      "external_score_status": "pending"
+    },
+    {
+      "model_id": "HC1",
+      "run": "HC1_npr_history_s17",
+      "checkpoint": "runs/HC1_npr_history_s17/last.pt",
+      "checkpoint_sha256": "0ad07a9f8b4eac75779aff0489d236374ad5db69cdcda655341ddee81598ea38",
+      "deployment_parameter_elements": "1437761",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "FI1_e31",
+      "run": "FI1R1_npr_full512_history_s17 lineage",
+      "checkpoint": "research\\full512_epoch_comparison_20261125\\checkpoints\\epoch031_replay.pt",
+      "checkpoint_sha256": "a0e47f25875e6c6e1882e287aaf2204ac0145680fa6593844e6bc8ef01ff123e",
+      "deployment_parameter_elements": "1437761",
+      "model_scope": "single",
+      "external_score_status": "reported_not_live_verified"
+    },
+    {
+      "model_id": "NEW1_e132",
+      "run": "NEW1_npr_raw_s17",
+      "checkpoint": "runs/NEW1_npr_raw_s17/best.pt",
+      "checkpoint_sha256": "80a1733b934b03712bf4d132cc070ab197ff8bccdd553ca58c8ba26ac4f0e657",
+      "deployment_parameter_elements": "1437761",
+      "model_scope": "single",
+      "external_score_status": "not_reported_conditional_ceiling_only"
+    }
+  ],
+  "policy": "Checkpoints stay in original runs paths for frozen identity; never committed to Git."
+}

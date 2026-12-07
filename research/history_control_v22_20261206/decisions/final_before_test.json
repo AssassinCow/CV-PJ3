@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-07T03:40:32.154970+08:00",
+  "candidate": "V22_GE_s17",
+  "parent": "V22_M_OLD_s17",
+  "schedule": "OLD",
+  "seed": 17,
+  "block": 40,
+  "branch": "native",
+  "threshold_probability": 0.5,
+  "locally_promoted": false,
+  "tag": "diagnostic_only",
+  "candidate_checkpoint_sha256": "ab4f6e82e99b7416d8b83b467bfe4ac71fcf31282b1f72fe85d6adaca8b09796",
+  "parent_checkpoint_sha256": "5f29b5bb55dfd012b910302a294f4fd418bbef4727d5200660c45ca0d0beeee2",
+  "ordinary_new_runs": [
+    "V22_M_OLD_s17",
+    "V22_M_TC_s17",
+    "V22_M_OLD_s29",
+    "V22_M_TC_s29",
+    "V22_NR_s17",
+    "V22_GE_s17"
+  ],
+  "cal600_review": {
+    "candidate": "V22_GE_s17",
+    "parent": "V22_M_OLD_s17",
+    "scope": "diagnostic_only",
+    "delta": {
+      "core_BA": -0.040416666667,
+      "raw_BA": -0.036666666667,
+      "raw_real": -0.076666666667,
+      "core_real": -0.2125,
+      "V17_R_mid": {
+        "balanced_accuracy": -0.081666666667,
+        "auc": 0.0576,
+        "real_recall": -0.416666666667
+      }
+    },
+    "guards": {
+      "core_BA": false,
+      "raw_BA": false,
+      "raw_real": false,
+      "core_real": false,
+      "V17_R_mid_BA": false,
+      "V17_R_mid_AUC": true,
+      "V17_R_mid_real": false
+    },
+    "direction_passed": false,
+    "passed": false,
+    "fresh_independent_set_claimed": false,
+    "threshold_fitted": false,
+    "replace_with_second_place": false,
+    "at": "2026-12-07T03:40:32.151813+08:00"
+  },
+  "selection_after_new_test_predictions_allowed": false
+}

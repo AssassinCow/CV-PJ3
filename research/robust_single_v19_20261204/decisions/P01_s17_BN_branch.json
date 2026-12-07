@@ -1,0 +1,20 @@
+{
+  "name": "P01_s17",
+  "selected_branch": "native",
+  "metrics_nativeBA_unseenAUC_geometryAUC": {
+    "native": [
+      0.9716666666666667,
+      0.9556407407407407,
+      0.7403788888888888
+    ],
+    "encoded": [
+      0.9533333333333334,
+      0.9615037037037036,
+      0.7798944444444444
+    ]
+  },
+  "status": "tradeoff_protocol_native",
+  "at": "2026-12-05T07:30:59.200173+08:00",
+  "F1024_candidate_results_used": false,
+  "test_used": false
+}

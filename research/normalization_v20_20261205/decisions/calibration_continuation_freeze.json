@@ -1,0 +1,8 @@
+{
+  "recipe": null,
+  "blocks": [],
+  "maximum_new_states": 3,
+  "priority_if_both_supported": "R_M retains original training mixture",
+  "test_used": false,
+  "at": "2026-12-06T03:34:43.212125+08:00"
+}

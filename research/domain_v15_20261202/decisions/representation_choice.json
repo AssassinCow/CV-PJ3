@@ -1,0 +1,11 @@
+{
+  "selected": "E1",
+  "priority": [
+    "E1",
+    "E2",
+    "E0"
+  ],
+  "mechanism_before_system": true,
+  "test_target_cal_used": false,
+  "at": "2026-12-02T21:43:45.012030+08:00"
+}

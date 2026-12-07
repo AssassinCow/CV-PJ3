@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "at": "2026-12-07T18:58:07.809896+08:00",
+  "stage": 1,
+  "candidate_records": 26,
+  "reported_single_models": 20,
+  "pending_scores": 3,
+  "claim_records": 26,
+  "checkpoint_hashes_rechecked": 24,
+  "submission_hashes_rechecked": 13,
+  "protected_source_hashes_rechecked": 114,
+  "all_claim_sources_registered": true,
+  "correlations_recomputed_independently": true,
+  "source_files_unchanged": true,
+  "training_updates": 0,
+  "new_model_inference": false,
+  "external_scores_independently_verified": false,
+  "official_Pre_rubric_verified": false,
+  "PPT_created": false,
+  "stage2_started": false,
+  "artifact_sha256": {
+    "01_汇报定位与证据审计.md": "1d5def287482421960106f1143da0ae44bb5d8208c2a479e84772bc8d48c46bc",
+    "evidence/主张与证据映射.csv": "3c1a776268a149ea52562bd2a62454468cb9e5917fdd57117a6f4cfbcdb41940",
+    "evidence/关键指标底账.csv": "36d0580eb0db8b7448ba02b1a17560bd8ea7f648562da51910a8f9ea7f437b3e",
+    "evidence/开发与诊断指标底账.csv": "c075334cf883a244ba5d7b230f94d0f55cfac3883751a7b91d295a2571c38747",
+    "evidence/来源与哈希清单.csv": "67ab692108c56246cef82ab2191d177c6ddf0e623d0b9887c6d2c1f03592649f",
+    "evidence/模型身份与元数据.csv": "36d0580eb0db8b7448ba02b1a17560bd8ea7f648562da51910a8f9ea7f437b3e",
+    "evidence/比较关系审计.csv": "e8e216ea969773e4c3fe1758cea36aa7628e99f817fa0b982bb095b81743a9fd",
+    "evidence/阶段1实算记录.json": "ed7c85273c03f90322a32e5f700518fadf617d6f98fbe97695c89380b2012599",
+    "scripts/collect_stage1.py": "5132459d8b88f306df4cec2472271babe5b5df5f6c04bcffb422031b0576c2e7",
+    "scripts/validate_stage1.py": "808916dfb970dd625d3f11ba923e3805580e52ed1d5884ee4d467d77a72d9043"
+  }
+}

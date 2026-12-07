@@ -1,0 +1,8 @@
+{
+  "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+  "torch": "2.14.0+cu132",
+  "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "initial_weights_sha256": "4dfc39c3f1a7ef480607b42392e5830f9648254e50dda43302b8b38c9f5b3468",
+  "configuration_sha256": "3f5dba324a55eaeaa4a3241f64ba680fe8d3fe30d0dc4abf9bcbfd8f63d691dc",
+  "origin_checkpoint_sha256": null
+}

@@ -1,0 +1,11 @@
+{
+  "main": [
+    "F_S",
+    "F_B",
+    "N_D1",
+    "G1",
+    "G2"
+  ],
+  "all_transfer_choices_frozen": true,
+  "EMA": false
+}

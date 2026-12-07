@@ -1,0 +1,41 @@
+{
+  "schema": "pj3-competition-update-v1",
+  "objective": "Synchronize the updated official competition and dataset, verify changes against the legacy dataset, retrain only when the labeled training data or compatible protocol requires it, and deliver a valid submission for the new competition.",
+  "competition": "https://www.kaggle.com/competitions/ai-generated-image-detection",
+  "dataset": "https://huggingface.co/datasets/emiliiia/ai_detection",
+  "pinned_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "metric": "image-level accuracy; official page states correct predictions divided by 1000",
+  "label_mapping": {"0": "real", "1": "AI-generated"},
+  "submission_columns": ["image_id", "label"],
+  "threshold": 0.5,
+  "source_observations": {
+    "method": "Rendered public Kaggle Overview and Rules read through browser on 2026-11-25",
+    "overview_text": "请使用提供的训练图像和标签训练二分类模型，预测每张测试图像的类别。0 表示真实图像，1 表示 AI 生成图像。参赛者可自行划分验证集，最终提交预测 CSV 文件。",
+    "evaluation_text": "本赛采用准确率（Accuracy）评分。得分等于预测正确的图像数除以 1,000。提交文件须包含 image_id 和 label 两列，每张测试图像恰好出现一次，label只能为0或1。",
+    "specific_rules_text": "组队参加，每队3人。请勿使用或传播测试集真实标签。课程成绩仅采用本场比赛的有效提交。",
+    "rules_accepted": false,
+    "daily_submission_limit": "UNKNOWN; do not carry over the old competition quota"
+  },
+  "constraints": {
+    "pretrained_weights": false,
+    "external_training_images": false,
+    "test_training_or_pseudolabeling": false,
+    "test_label_lookup_or_inference": false,
+    "fit_threshold_on_test_prediction_proportions": false,
+    "single_seed": 17,
+    "automatic_multi_seed_or_folds": false,
+    "automatic_kaggle_upload": false,
+    "legacy_B1_remains_paused": true,
+    "preserve_legacy_data_models_results": true
+  },
+  "phases": [
+    "Pin official resources and verify archive hashes",
+    "Audit new train/test manifests, codecs, dimensions, duplicates and old/new overlap",
+    "Activate a versioned manifest and compatible training/inference entrypoint",
+    "Evaluate a frozen legacy reference if valid, retrain one necessary baseline from scratch, and export a new-competition submission",
+    "Verify outputs and update the current README and handoff"
+  ],
+  "competition_improvement_rule": "Legacy score 0.611 belongs to the old competition and is not a valid score baseline on the new test set. New competition score is UNKNOWN until manual submission feedback.",
+  "stop_conditions": ["nonfinite loss", "dataset identity mismatch", "train/validation or train/test exact overlap requiring resolution", "label or ID mismatch", "unsafe archive paths"],
+  "monitor_interval_seconds": 1200
+}

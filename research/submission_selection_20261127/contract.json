@@ -1,0 +1,23 @@
+{
+  "date_Asia_Shanghai": "2026-11-27",
+  "scope": "user_requested_exploratory_checkpoint_selection",
+  "primary_order": [
+    "GJ35",
+    "FR10",
+    "LJ20"
+  ],
+  "additional_reference": "J030",
+  "selection_uses": [
+    "existing training/development curves",
+    "processing diagnostics",
+    "unlabeled test count ceilings and decision differences"
+  ],
+  "exploratory_reselection": true,
+  "original_registered_selections_unchanged": true,
+  "test_ratio_target_or_threshold_search": false,
+  "threshold": 0.5,
+  "new_training_or_inference": false,
+  "automatic_upload": false,
+  "scores": "not present in current local feedback records; user may have newer submissions",
+  "bounds_assumption": "All1000 scored by Accuracy; exactly500 real and500 AI. All-real0.5 alone establishes balance only on scored examples."
+}

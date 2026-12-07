@@ -1,0 +1,18 @@
+{
+  "state": "running",
+  "phase": "epoch_complete",
+  "updated_at": "2026-11-25T12:22:38.962807+00:00",
+  "epoch": 25,
+  "pid": 28300,
+  "best": {
+    "accuracy": 0.9825,
+    "bce": 0.06938962354990032,
+    "real_recall": 0.97,
+    "fake_recall": 0.995,
+    "auc": 0.9977277777777778,
+    "images": 1200,
+    "epoch": 25
+  },
+  "last_epoch_seconds": 7.052569599996787,
+  "wall_seconds": 284.25769020000007
+}

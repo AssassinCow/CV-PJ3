@@ -1,0 +1,29 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 40,
+  "at": "2026-11-26T15:51:13.067954+08:00",
+  "dev": {
+    "accuracy": 0.9675,
+    "bce": 0.1035777291409175,
+    "real_recall": 0.975,
+    "fake_recall": 0.96,
+    "auc": 0.9955083333333333,
+    "images": 1200,
+    "balanced_accuracy": 0.9675,
+    "worst_class_recall": 0.96,
+    "mean_ai_probability_label0": 0.030986292951547263,
+    "mean_logit_label0": -12.913964854752024,
+    "mean_ai_probability_label1": 0.9537681596507955,
+    "mean_logit_label1": 10.46749548330903,
+    "mean_logit_separation": 23.381460338061054
+  },
+  "boundary_bce": 0.3927918217964098,
+  "best_boundary": {
+    "epoch": 30,
+    "key": [
+      0.324706792088003,
+      0.1129334190718596,
+      30
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "selected": "B1",
+  "at": "2026-12-02T18:05:58.081369+08:00",
+  "test_cal_target_used": false,
+  "B3_is_mechanism_control_not_automatic_parent": true,
+  "rule": "B0_default;B1_if_registered_gate;B2_if_gate_and_no_native_regression_to_B1_or_direct_B0_gate"
+}

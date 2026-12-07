@@ -1,0 +1,6 @@
+﻿candidate,parent,verdict,mechanism_supported,system_supported,processing_mean_AUC_change,native_mean_BA_change,native_worst_class_mean_recall_change,single_seed,competition_gain,evidence
+B1,B0,保留为下一阶段候选,True,False,0.045857747395833336,-0.0008333333333332971,-0.003333333333333355,True,UNKNOWN,research\domain_v15_20261202\decisions\B1_vs_B0.json
+B2,B1,本轮不追加迁移,False,False,0.0003255208333333333,-0.00833333333333336,-0.003333333333333355,True,UNKNOWN,research\domain_v15_20261202\decisions\B2_vs_B1.json
+E0,B1,本轮不追加迁移,False,False,-0.06493123372395833,-0.07083333333333336,-0.09166666666666667,True,UNKNOWN,research\domain_v15_20261202\decisions\E0_vs_B1.json
+E1,E0,保留为下一阶段候选,False,True,0.007425944010416667,-5.551115123125783e-17,0.018333333333333313,True,UNKNOWN,research\domain_v15_20261202\decisions\E1_vs_E0.json
+E2,E0,本轮不追加迁移,False,False,-0.010467529296875,-0.08000000000000002,-0.08166666666666667,True,UNKNOWN,research\domain_v15_20261202\decisions\E2_vs_E0.json

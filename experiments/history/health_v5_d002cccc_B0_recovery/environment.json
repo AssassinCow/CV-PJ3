@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "evaluation_cache": "research\\debias_v5\\evaluation_cache\\d475dc53acb6568f",
+  "fit_images": 32,
+  "initial_weights_sha256": "cd40f05ed7088d42662ea804cf7349cc9c6d2d29076f11990261b545f20e5222",
+  "parameters": 1437761,
+  "pretrained_weights": false,
+  "runtime": {
+    "cuda": "13.2",
+    "libjpeg": "8.0",
+    "libjpeg_turbo": "3.1.3",
+    "numpy": "2.4.6",
+    "pillow": "12.3.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.14.0+cu132",
+    "torchvision": "0.29.0+cu132"
+  },
+  "select_images": 8,
+  "time": "2026-11-23T15:17:59.457475+00:00"
+}

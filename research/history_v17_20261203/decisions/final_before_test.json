@@ -1,0 +1,20 @@
+{
+  "primary": "R0_s17",
+  "alternate": "END_LOW_s17",
+  "trajectories": [
+    "C0_s17",
+    "END_LOW_s17",
+    "END_OLD_s17",
+    "L0_s17",
+    "M_s29",
+    "R0_s17",
+    "R0_s29",
+    "RS0_s17",
+    "S0_s17",
+    "T_R0_s17"
+  ],
+  "training_choices_complete": true,
+  "ordinary_only": true,
+  "test_predictions_used_for_choice": false,
+  "at": "2026-12-04T02:29:13.980180+08:00"
+}

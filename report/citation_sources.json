@@ -1,0 +1,31 @@
+{
+  "checked_local_date": "2026-11-21",
+  "entries": [
+    {
+      "name": "npr",
+      "url": "https://raw.githubusercontent.com/chuangchuangtan/NPR-DeepfakeDetection/781ced3f7ca2cdc69ec9dd4ef27e8d0b3c07752a/README.md",
+      "source_sha256": "65d4d9806fea6ab49ecaa6d0bd20e32380348d4858c9a6305d09387b64644871"
+    },
+    {
+      "name": "freqnet",
+      "url": "https://raw.githubusercontent.com/chuangchuangtan/FreqNet-DeepfakeDetection/2c6bd020cda1c0001e7a7d30ebd2dd5c55b5a8b6/README.md",
+      "source_sha256": "f23d0ec2860a3c4416159e334e820904fea1703dcd96a51be0430eb0ebd1e627"
+    },
+    {
+      "name": "swin",
+      "url": "https://raw.githubusercontent.com/microsoft/Swin-Transformer/main/README.md",
+      "source_sha256": "50b1a1d1fbebf87a833a8b0a5ece7cbdc7da59cc9045f33545c0ec0e355f93b2"
+    },
+    {
+      "name": "augmix",
+      "url": "https://raw.githubusercontent.com/google-research/augmix/master/README.md",
+      "source_sha256": "c5c6119decfbd8b2256558b5fa29b300461c8c3eac97b2326d50151f1c0b9a18"
+    },
+    {
+      "name": "groupnorm",
+      "url": "https://openaccess.thecvf.com/content_ECCV_2018/html/Yuxin_Wu_Group_Normalization_ECCV_2018_paper.html",
+      "source_sha256": "07884a9b760332b2ab78a95dc82464e5832850d5e68a6c4a72652b3c0f1c0930"
+    }
+  ],
+  "note": "BibTeX copied from authors' repositories or official CVF record, not generated from memory. NPR/FreqNet records use the repositories' preprint entries; they are not relabeled as conference BibTeX."
+}

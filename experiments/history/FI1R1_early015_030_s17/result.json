@@ -1,0 +1,7 @@
+{
+  "state": "completed_requested30epoch_prefix",
+  "epochs": 30,
+  "updates": 5250,
+  "learning_rate_horizon_epochs": 150,
+  "training_verification": "research\\early_checkpoint_scan_v1_20261126\\training_verification.json"
+}

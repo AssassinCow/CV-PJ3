@@ -1,0 +1,27 @@
+{
+  "authorization": "User requests revised checkpoint choices and deliverable weights/submissions",
+  "goal": "Explore existing checkpoints against reported incumbent GJ34Accuracy0.759",
+  "method": "FR",
+  "new_development_evaluation_epochs": [
+    13,
+    18,
+    21,
+    22,
+    34
+  ],
+  "selection_role": "early useful13/18 plus low nativeBCE alternatives21/22/34; global nativebest20 retained as counterexample",
+  "development_conditions": [
+    "JPEG75",
+    "JPEG85",
+    "resize_half_restore",
+    "resize_075_then_JPEG85_then_restore"
+  ],
+  "images_per_condition": 256,
+  "new_training_updates": 0,
+  "new_test_inference": false,
+  "test_predictions": "Reuse verified all40 saved outputs; no threshold or probability adjustment",
+  "precision": "FP32",
+  "threshold": 0.5,
+  "original_protocol_unchanged": true,
+  "new_selection": "posthoc exploratory; no leaderboard score promise"
+}

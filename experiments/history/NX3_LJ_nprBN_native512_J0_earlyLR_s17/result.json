@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "variant": "LJ",
+  "epochs": 40,
+  "global_step": 7000,
+  "best_native": {
+    "epoch": 25,
+    "key": [
+      0.08581402767801706,
+      25
+    ]
+  },
+  "best_boundary": {
+    "epoch": 25,
+    "key": [
+      0.3505994235910688,
+      0.08581402767801706,
+      25
+    ]
+  },
+  "wall_seconds": 3046.56096110004,
+  "competition_accuracy": null
+}

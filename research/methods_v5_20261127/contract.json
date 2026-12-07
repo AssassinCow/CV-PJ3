@@ -1,0 +1,67 @@
+{
+  "version": "methods_v5_execution_v1",
+  "authorized": true,
+  "authorization": "User: 实施（训练每20分钟监测一次）",
+  "at": "2026-11-27T18:52:57.734925+08:00",
+  "incumbent": {
+    "model": "GJ34",
+    "reported_accuracy": 0.759
+  },
+  "variants": [
+    "W0",
+    "W1",
+    "T0",
+    "T1",
+    "T2",
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "seed": 17,
+  "epochs_each": 40,
+  "formal_updates_each": 7000,
+  "formal_updates_total": 63000,
+  "preflight_updates": 27,
+  "monitor_every_seconds": 1200,
+  "monitor_every_epochs": null,
+  "threshold": 0.5,
+  "automatic_upload": false,
+  "test_training": false,
+  "source_hashes": {
+    "scripts\\methods_v5.py": "22f7914060f9b4c87cabacc65eca34799e1aa4bc98b0727fdfcf44cf5e711cd8",
+    "scripts\\methods_v5_models.py": "885d9f4773385cccc5fca30643fef3bf1a891a7d1c634dc9d2cd1991ec860b72",
+    "scripts\\methods_v5_report.py": "e0ffba5e770614821fa632b376ef62c600d2206f34096c66d80236dcecbe65c1",
+    "research\\methods_v5_20261127\\完整实验方案.md": "80144d29fc2722e282f575b4c935c595787009ad95e4f65ce29494096bb334d3",
+    "scripts\\optimization_v4.py": "168c05b1785d29de523d40b486534ba48a2dedf12ae726eddad5fe39ebcbe8e7",
+    "scripts\\next_round_v3.py": "979acc39dee40312d30bb9778d8966267e511f03bafeeb6462d2b67983afc1b8",
+    "scripts\\processing_bridge_v2.py": "4d856f96534b71b44090b275b6f05b6207c179f48189a290f4b15dc7cc03bc16",
+    "scripts\\history_control_v1.py": "ebf557ae62210e8a094bacbc29da4c1c53d1624adc15d44a5b3a1687497b2f35",
+    "scripts\\full_image_v1.py": "8114b5083f5629290dc27cae8056cc7bf481c11647141754655a74fc85f0f684",
+    "scripts\\updated_competition.py": "40859aaba0898cbe4d84ac4976ca497dc2c0b04145ed46a1ceda007c014b4141",
+    "splits\\ai_detection_20261125\\manifest.csv": "31ae256062d73f7a397377ca2f3ecdbfd1b796039cfe37ec13e269b55534a095",
+    "src\\data.py": "2ae932c969abc6019741edc1a14ac7f0e841c9d5133d0b0a11a1619b204657b5",
+    "src\\matching.py": "b35e672817c5e732157e942715afaa1df7cdc9f1e18e21e19bbf0c1155baaf7a",
+    "src\\train.py": "9faf6fe0450a9de870dec5cc8f4788305ef77021d3c3805383cc0c22cf5c3a00",
+    "src\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\models\\freqnet.py": "85e9a151e6bff84a67de75980863419b2f50c3d2ef72781dd2ad238537ea4ad8",
+    "src\\models\\npr.py": "7f371a72d201353ed736b8c58fae9972f736ea73e870f15e9656ceddd7ef2d59",
+    "src\\models\\residual.py": "991988cf175515b4bddaf62d286c3287e82786bacec1193d12b6606edbbdf28c",
+    "src\\models\\verify_models.py": "b31d0f5c9773569e2d139040086e70b8e25a9d9780e033855471a6546210a803",
+    "src\\models\\__init__.py": "5f636ca91941562b2d07304aee00ae9cfb7ef1c02178d9fc0614f88c8e9832a0"
+  },
+  "data_manifest_sha256": "31ae256062d73f7a397377ca2f3ecdbfd1b796039cfe37ec13e269b55534a095",
+  "sample_submission_sha256": "d93b03eb5946dc298b711340559911633ef36d8932b9b152aaa794f6fd05b934",
+  "DWT": {
+    "package": "pytorch_wavelets1.3.0",
+    "wave": "bior1.3",
+    "mode": "symmetric",
+    "subband_index": 2,
+    "restore": {
+      "size": 512,
+      "mode": "bilinear",
+      "align_corners": false,
+      "antialias": true
+    }
+  }
+}

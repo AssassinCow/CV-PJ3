@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "variant": "F_B",
+  "updates": 7000,
+  "fit_images": 6800,
+  "original_exposures": 224000,
+  "minimum_exposures": 32,
+  "maximum_exposures": 36,
+  "EMA": false,
+  "test_each_block": false,
+  "at": "2026-12-03T05:40:42.395880+08:00"
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "pj3-history-control-v1",
+  "objective": "Test whether the existing NPR can retain useful class discrimination when a label-independent mixture changes compression and resampling history, instead of selecting further raw validation accuracy improvements.",
+  "competition": "https://www.kaggle.com/competitions/ai-generated-image-detection",
+  "dataset_revision": "815319ff253dce73b08e4e7c19f5e857127bf0df",
+  "parent": "NEW1_npr_raw_s17",
+  "parent_selected_checkpoint": "runs/NEW1_npr_raw_s17/best.pt",
+  "matched_budget_parent": "runs/NEW1_npr_raw_s17/last.pt",
+  "parent_recipe": "NPR, random seed17, 150 epochs, batch32 originals, native128 crop and flip, AdamW lr3e-4/wd1e-4, warmup5 epochs/cosine1e-6, no JS",
+  "phases": [
+    "Reuse the saved raw/JPEG fixed-weight control and expand fit-only controls to compression and resampling order.",
+    "Freeze one conceptual intervention: class-symmetric history exposure under the same NPR, optimizer, random crop seeds, original order and total updates.",
+    "Train one seed17 candidate, freeze the final epoch150 independently of development/test predictions, and replay it.",
+    "Report native dev, processing conditions and source groups alongside both raw parent checkpoints; export one exploratory candidate CSV with fixed threshold0.5."
+  ],
+  "history_intervention": {
+    "raw": 4,
+    "JPEG95": 2,
+    "JPEG75": 2,
+    "resize_half_restore": 2,
+    "JPEG75_then_resize_half_restore": 2,
+    "resize_half_then_JPEG75_then_restore": 2,
+    "resize_half_restore_then_JPEG75": 2,
+    "counts_are_per_class_per_batch": true,
+    "all_chains_finish_at": "512x512, then the unchanged parent native128 random crop",
+    "reason": "Same final dimensions but different history; encoding before restoration explicitly tests a compression/resampling interaction. Identity exposure preserves a reference for evidence loss.",
+    "claim_limit": "This does not fully equalize unknown original processing history or isolate every operation. Attribute any training effect to the mixture, not one constituent."
+  },
+  "evaluation": {
+    "threshold": 0.5,
+    "precision": "FP32",
+    "aggregation": "center plus four corners, deduplicated; mean logit per original image",
+    "candidate_submission_checkpoint": "fixed final epoch150; no checkpoint search from processing or test results",
+    "local_metrics": ["image-level Accuracy", "Balanced Accuracy", "AUC", "real recall", "AI recall", "BCE", "class probability shift", "class separation change"],
+    "diagnostic_panel": "fit split first32 images per class under fixed ID hash; no dev/test inputs used to choose history parameters",
+    "processing_dev_panel": "dev first128 images per class under fixed ID hash, identical for all compared frozen checkpoints",
+    "native_dev": "all1200; development evidence only",
+    "post_freeze_boundaries": ["JPEG85", "resize_0.75_then_JPEG85_then_restore"],
+    "competition_accuracy": null,
+    "competition_promotion_rule": "Only real feedback on the new competition can establish competition improvement. Legacy0.611 is a different competition."
+  },
+  "hypotheses": [
+    {"id": "H1", "mechanism": "Unknown JPEG/resampling history dominates the raw predictor", "prediction": "The same fit images show label-direction shifts under matched histories", "falsifier": "No substantial paired prediction changes under JPEG and resampling controls", "status": "JPEG sensitivity already observed; expand order controls"},
+    {"id": "H2", "mechanism": "The NPR can learn alternate evidence when histories no longer reliably indicate label", "prediction": "After matched retraining, previously fragile processing conditions gain class separation while native class recall is reported alongside", "falsifier": "The model becomes uninformative or preserves the same directional failure", "status": "one planned candidate"},
+    {"id": "H3", "mechanism": "NPR evidence or permitted data coverage is insufficient under controlled history", "prediction": "Controlled histories still leave no reliable class signal after the one matched candidate", "falsifier": "A candidate retains strong class separation across raw and changed histories", "status": "conditional interpretation, not an additional training queue"}
+  ],
+  "limits": {"formal_new_trainings": 1, "seed": 17, "epochs": 150, "pretrained": false,
+             "external_images": false, "test_training": false, "pseudolabels": false,
+             "test_label_inference": false, "test_prediction_ratio_selection": false,
+             "automatic_upload": false, "B1_remains_paused": true, "monitor_seconds": 1200},
+  "safeguards": ["Preserve raw baseline sources and weights", "Check original order/crop/initialization alignment", "Check equal treatment quota per class and label-blind transform", "Stop on nonfinite loss or identity mismatch", "No repeated historical confirm evaluation or new full8000 refit"],
+  "local_decision_rule": "Report native-vs-processed tradeoffs and worst class recalls. A local gain is provisional; no local threshold replaces delivery of a numerically valid fixed-final candidate. This run does not promise a score target."
+}

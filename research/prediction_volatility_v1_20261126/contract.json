@@ -1,0 +1,22 @@
+{
+  "request": "Analyze the user's score screenshot and explain large per-epoch prediction distribution changes",
+  "screenshot_scores": {"all_real":0.500,"HC1":0.626,"epoch20":0.634,"epoch22":0.660,"epoch31":0.669,"epoch37":0.664},
+  "evidence": "Direct screenshot provided in this chat; submission filenames visible; not newly fetched from Kaggle",
+  "hypotheses": [
+    "The model changes its shared decision direction and sample ranking under stochastic updates and mixed processing histories",
+    "BatchNorm running statistics add substantial variation between evaluations",
+    "A near-threshold population amplifies smaller logit changes into many hard-label flips",
+    "The volatility is independent of ordinary long-term overfitting and may already occur before convergence"
+  ],
+  "saved_prediction_scope": "Existing15-40epoch test and labeleddev CSVs; descriptive differences and correlations only, no fitting,threshold changes or pseudo-labeling",
+  "buffer_swap_pairs": [[18,19],[33,34],[39,40]],
+  "intervention": "Within each pair evaluate the2x2 combinations of learned weights (includingBN affine) and running_mean/variance/batch-count buffers. Same labeleddev256/raw/FP32/threshold0.5; original diagonal replay checked.",
+  "why_pairs": "Three already observed large adjacent swings, one early and two later; explicitly selected posthoc for diagnosis, not confirmation of a prior causal claim",
+  "new_training": false,
+  "new_test_inference": false,
+  "candidate_export_or_upload": false,
+  "no_test_labels_or_individual_label_inference": true,
+  "conditional_score_analysis": "Confusion summaries additionally assume all1000 scored and exactly500real/500AI; retain public-subset/rounding caveat",
+  "budget": "One descriptive analysis and12 labeleddev256 forward evaluations; no seeds,newmodel queue or repairs to frozen training",
+  "scope_limit": "Cross-epochBN buffers may mismatch learned features; swaps establish sensitivity, not a deployable calibration or an exact decomposition of test error"
+}

@@ -1,0 +1,14 @@
+{
+  "local_replicated_candidate": false,
+  "frozen_signal": "core_processing",
+  "cal_reports": [
+    {
+      "seed": 17,
+      "protected": false,
+      "direction_passed": true
+    }
+  ],
+  "can_only_retain_or_downgrade": true,
+  "no_training_triggered": true,
+  "not_independent_external_validation": true
+}

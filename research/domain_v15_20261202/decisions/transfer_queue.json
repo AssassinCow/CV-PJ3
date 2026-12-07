@@ -1,0 +1,18 @@
+{
+  "work": [
+    {
+      "variant": "T_B1",
+      "parent": "D0"
+    },
+    {
+      "variant": "T_E0",
+      "parent": null
+    },
+    {
+      "variant": "T_E1",
+      "parent": "T_E0"
+    }
+  ],
+  "selection_before_target_and_new_test": true,
+  "at": "2026-12-02T21:43:45.021137+08:00"
+}

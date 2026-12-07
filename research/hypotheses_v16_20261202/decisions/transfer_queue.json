@@ -1,0 +1,21 @@
+{
+  "work": [
+    {
+      "variant": "T_G1",
+      "parent": "T_B1"
+    },
+    {
+      "variant": "T_G2",
+      "parent": "T_G1"
+    },
+    {
+      "variant": "T_F_S",
+      "parent": null
+    },
+    {
+      "variant": "T_F_B",
+      "parent": "T_F_S"
+    }
+  ],
+  "selection_before_target_and_test": true
+}

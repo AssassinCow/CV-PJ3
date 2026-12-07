@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-05T14:54:02.166795+08:00",
+  "paired_supported": false,
+  "statistics_supported": false,
+  "additional_runs": [
+    "F128_FS_s17",
+    "F128_PARENT_s17",
+    "F128_CANDIDATE_s17"
+  ],
+  "exploration_route": null,
+  "primary": "P10_s17",
+  "matched_parent": "P00_s17",
+  "test_used": false,
+  "in_progress": false,
+  "auxiliary_paired_supported": false,
+  "evidence_rule": "positive paired bootstrap lower bound at both fixed states; conditional budget only, not universal rejection",
+  "F128_supported": true
+}

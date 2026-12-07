@@ -1,0 +1,61 @@
+{
+  "model": "B0_raw_block040_plus_original_FR_epoch018",
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "threshold": 0.5,
+  "source_hashes": {
+    "B0_dev": "a5be43379436ca40797ebe962793d9335617d07d489f1e996bfc9d956cd46e5f",
+    "B0_test": "9ed31cfc3c679b6625cdddbbcabcb74206ac803b40d51db922993061f78d6c1b",
+    "B0_checkpoint": "09c16d2cb3d7521d7b9c5904674fd1c24318aacab706ac75686889fc045d9e97",
+    "B0_receipt": "937f318cfe35dd401b718010ea82b329b862560ab1e2d00ce4e6cb6ca2621788",
+    "FR_dev": "ee18913fd7230a03d86b1cb42f4232be29214c0afca6509e022e984bb100a779",
+    "FR_test": "07a75be46f800c5cc2bd2ecc04e851952f229a6db917040df077de8fc6954e0c",
+    "FR_checkpoint": "b582d410c49779232c54a31b8ce5e38b45d42e400f37d93500982db904f1ed7b",
+    "FR_receipt": "ca68da0f618e1dd9865b6ae79401a6509a19c0f063348082631e21d80bcdba5c",
+    "GJ_dev": "9679860475450e3e7587f1d0d605ddd98c0b95e38051bce5945a66f42eb38259",
+    "GJ_test": "0318260f73f64f26c2c744b97c0304aa042b54fcab2d0080f09e959d2b592ff4",
+    "GJ_receipt": "845e2892155811a14c3fd17e80cbac44f813e1d89547db61869f609a185dfa01",
+    "F0_dev": "eef9f5770f1a0f1981bd830e0c11a8bcbd280abf074a04c7b913a111ac4659de",
+    "F0_test": "9a2e0d2aafb709b65e258a9cafa23855235a8157887dc618210fd3dd0b5a8220",
+    "F0_submission": "c5874c09b86a2dcd98bec97719927af5f8912b86a6bfe622d89cd3d35f223050",
+    "template": "d93b03eb5946dc298b711340559911633ef36d8932b9b152aaa794f6fd05b934",
+    "new_feedback": "cc8cb9afa26a8d2ea2140d6121e43455ea986be9e9fb46235f501bb26c1e781c",
+    "old_feedback": "75095211eddc9ca8c8d0db0ef40736b43f6b4d1b0f14381db8bad7c92ce77ed5"
+  },
+  "inputs": {
+    "B0_dev": "runs/P68_B0_s17/dev/raw/epoch040.csv",
+    "B0_test": "runs/P68_B0_s17/test/raw/epoch040.csv",
+    "B0_checkpoint": "runs/P68_B0_s17/checkpoints/raw/epoch040.pt",
+    "B0_receipt": "runs/P68_B0_s17/verification/raw/epoch040.json",
+    "FR_dev": "runs/AM1R1_FR_ferretnet_S_median3_native512_J0_s17/dev/epoch018.csv",
+    "FR_test": "research/architecture_methods_v1_20261126/test_distribution_all_epochs/FR/epoch018/test_predictions.csv",
+    "FR_checkpoint": "runs/AM1R1_FR_ferretnet_S_median3_native512_J0_s17/checkpoints/epoch018.pt",
+    "FR_receipt": "research/architecture_methods_v1_20261126/test_distribution_all_epochs/FR/epoch018/verification.json",
+    "GJ_dev": "runs/NX3R1_GJ_nprGN32_native512_J0_micro8_s17/dev/epoch034.csv",
+    "GJ_test": "research/next_round_v3_20261126/delivery/GJ/all_epochs/epoch034/test_predictions.csv",
+    "GJ_receipt": "research/next_round_v3_20261126/delivery/GJ/all_epochs/epoch034/verification.json",
+    "F0_dev": "research/optimization_v4_20261127/F0/development_predictions.csv",
+    "F0_test": "research/optimization_v4_20261127/F0/test_predictions.csv",
+    "F0_submission": "research/optimization_v4_20261127/F0/submission_F0_GJ34_FR18_equal_probability.csv",
+    "template": "data/versions/ai_detection_20261125/sample_submission.csv",
+    "new_feedback": "research/competition_feedback_20261129/reported_scores.csv",
+    "old_feedback": "research/competition_feedback_20261127/reported_scores.csv"
+  },
+  "source_sha256": "f446ebfa2d61df57140241f5720d28803143ed23b22e406908a26d663c38f4b9",
+  "known_competition_scores": {
+    "F0": 0.776,
+    "GJ34": 0.759,
+    "B0_raw40": 0.766,
+    "M1_raw40": 0.729,
+    "AN68_raw40": 0.761
+  },
+  "selection_reason": "Keep the FR18 branch and probability averaging of the best tested system; replace GJ34 with the best tested single model B0. One fixed candidate, no combination or weight scan.",
+  "new_training_updates": 0,
+  "new_model_forward_passes": 0,
+  "test_labels_available": false,
+  "automatic_upload": false,
+  "feedback_guided_exploration": true,
+  "test_prediction_balance_used_to_choose_weights": false
+}

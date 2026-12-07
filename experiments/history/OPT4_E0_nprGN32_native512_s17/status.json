@@ -1,0 +1,106 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 40,
+  "global_step": 7000,
+  "wall_seconds": 4110.970444599981,
+  "ordinary": {
+    "dev": {
+      "accuracy": 0.9633333333333334,
+      "bce": 0.11450929054543513,
+      "real_recall": 0.9633333333333334,
+      "fake_recall": 0.9633333333333334,
+      "auc": 0.99445
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.96875,
+        "bce": 0.11244057209340914,
+        "real_recall": 0.96875,
+        "fake_recall": 0.96875,
+        "auc": 0.994140625
+      },
+      "JPEG85": {
+        "accuracy": 0.9609375,
+        "bce": 0.14544959993267798,
+        "real_recall": 0.9609375,
+        "fake_recall": 0.9609375,
+        "auc": 0.99151611328125
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.8515625,
+        "bce": 0.5186728683050956,
+        "real_recall": 0.765625,
+        "fake_recall": 0.9375,
+        "auc": 0.94451904296875
+      },
+      "JPEG75": {
+        "accuracy": 0.94140625,
+        "bce": 0.18981299548872968,
+        "real_recall": 0.9453125,
+        "fake_recall": 0.9375,
+        "auc": 0.98291015625
+      },
+      "resize_half_restore": {
+        "accuracy": 0.53125,
+        "bce": 4.342564836366569,
+        "real_recall": 0.0625,
+        "fake_recall": 1.0,
+        "auc": 0.68878173828125
+      }
+    },
+    "boundary_bce": 0.33206123411888677,
+    "model_state_sha256": "32eecfc2462a02ac4398ac4bf88576e63f6c8ce147c351e5deffa5cf7127106c",
+    "checkpoint_sha256": "5d64e5a7e867a7c0db0049f94687ce03454add5dc0858f06569796206459b0e7",
+    "evaluation_seconds": 22.10152999998536
+  },
+  "EMA": {
+    "dev": {
+      "accuracy": 0.9675,
+      "bce": 0.09706490178496528,
+      "real_recall": 0.9716666666666667,
+      "fake_recall": 0.9633333333333334,
+      "auc": 0.9953361111111111
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.9765625,
+        "bce": 0.09846502836682387,
+        "real_recall": 0.9765625,
+        "fake_recall": 0.9765625,
+        "auc": 0.9952392578125
+      },
+      "JPEG85": {
+        "accuracy": 0.953125,
+        "bce": 0.12152137049994004,
+        "real_recall": 0.953125,
+        "fake_recall": 0.953125,
+        "auc": 0.99346923828125
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.87890625,
+        "bce": 0.41569461203881464,
+        "real_recall": 0.890625,
+        "fake_recall": 0.8671875,
+        "auc": 0.93902587890625
+      },
+      "JPEG75": {
+        "accuracy": 0.93359375,
+        "bce": 0.16443920887312183,
+        "real_recall": 0.9375,
+        "fake_recall": 0.9296875,
+        "auc": 0.98614501953125
+      },
+      "resize_half_restore": {
+        "accuracy": 0.5390625,
+        "bce": 4.152144194948696,
+        "real_recall": 0.078125,
+        "fake_recall": 1.0,
+        "auc": 0.6756591796875
+      }
+    },
+    "boundary_bce": 0.26860799126937734,
+    "model_state_sha256": "cb19b950014aba3260631e4d390171e31f34d6a0524878813d494a0ab29386dd",
+    "checkpoint_sha256": "496078ced6f35abeef2d2b2c3298acc300bcc6e128457752cccae41661dbc8f5",
+    "evaluation_seconds": 22.255031700013205
+  }
+}

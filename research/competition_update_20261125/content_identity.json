@@ -1,0 +1,14 @@
+{
+  "matched_training_images": 7973,
+  "unmatched_training_images": 27,
+  "unique_old_training_matches": 7973,
+  "matching_rule": "pHash Hamming <=6, dHash Hamming <=8, 64x64 RGB thumbnail MAE <=0.02, unique candidate; full-frame then center-square thumbnails; labels checked only for training-to-training matches",
+  "thumbnail_matching_does_not_establish_full_pixel_identity": true,
+  "test_overlap_rule": "same hash candidates, thumbnail MAE <=0.01; no test labels accessed or inferred",
+  "test_near_overlap_counts": {
+    "new_test_vs_new_train": 0,
+    "new_test_vs_old_train": 0,
+    "new_test_vs_old_train_center": 0
+  },
+  "complete_one_to_one_training_match": false
+}

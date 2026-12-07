@@ -1,0 +1,20 @@
+﻿name,fold,seed,views,updates,original_exposures,view_exposures,block_loop_seconds,data_wait_seconds,data_wait_share_of_block_loop,peak_cuda_MiB,scope
+F1024_A_NM_s17,F1024,17,single,7000,224000,224000,1512.4100901999627,59.645948898629285,0.039437682467949695,614.48046875,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_C_COV32_s17,F1024,17,single,7000,224000,224000,2455.806037499977,48.343325600842945,0.019685319142735188,618.576171875,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_C_GAP32_s17,F1024,17,single,7000,224000,224000,2378.4537243001396,56.12877680326346,0.02359885173707946,618.5625,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_H_MIX_s17,F1024,17,single,7000,224000,224000,2415.4053494999534,53.01862589881057,0.021950198093991426,618.59326171875,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_H_MS_s17,F1024,17,single,7000,224000,224000,2279.660792000068,51.14827900152886,0.02243679374625457,614.55322265625,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_P00_s17,F1024,17,paired,7000,224000,448000,3778.688266400306,64.22350430092774,0.016996243080435163,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_P01_s17,F1024,17,paired,7000,224000,448000,4033.5099746999913,51.999162299965974,0.012891789688417374,1154.564453125,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_P10_s17,F1024,17,paired,7000,224000,448000,3691.3315494999406,49.05418719846057,0.013289022278452843,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+F1024_P11_s17,F1024,17,paired,7000,224000,448000,3988.031325299875,48.14835520333145,0.012073213893251201,1154.564453125,Block loops include scheduled evaluation; post-training review and preflight excluded
+F128_CANDIDATE_s17,F128,17,paired,7000,224000,448000,3687.1041553998366,48.2865570965223,0.013096065383942488,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+F128_FS_s17,F128,17,single,7000,224000,224000,2078.923395899823,37.145823599770665,0.017867817387130225,614.48046875,Block loops include scheduled evaluation; post-training review and preflight excluded
+F128_PARENT_s17,F128,17,paired,7000,224000,448000,3685.018202300067,50.27803370321635,0.013643903759236374,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+H_MIX_s17,F0,17,single,7000,224000,224000,2424.3028897000477,53.21724319958594,0.02195156530385952,618.59326171875,Block loops include scheduled evaluation; post-training review and preflight excluded
+H_MS_s17,F0,17,single,7000,224000,224000,2295.2813344998867,52.60115890216548,0.022917085636313346,614.55322265625,Block loops include scheduled evaluation; post-training review and preflight excluded
+P00_s17,F0,17,paired,7000,224000,448000,4087.112939499959,82.30961259745527,0.020138815299663704,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+P01_s17,F0,17,paired,7000,224000,448000,4429.965759599989,83.74209639924811,0.018903553874603705,1154.564453125,Block loops include scheduled evaluation; post-training review and preflight excluded
+P10_s17,F0,17,paired,7000,224000,448000,4078.598877499753,83.82801230071345,0.02055313964880542,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded
+P11_s17,F0,17,paired,7000,224000,448000,4442.831888199726,88.74430199840572,0.019974715278809636,1154.564453125,Block loops include scheduled evaluation; post-training review and preflight excluded
+P_SYM_s17,F0,17,paired,7000,224000,448000,4095.1068250999087,72.77307249972364,0.01777073849543551,1154.5,Block loops include scheduled evaluation; post-training review and preflight excluded

@@ -1,0 +1,14 @@
+{
+  "failure": "Ferret BN microbatches contained only one class because the sampler stores real16 then AI16",
+  "archive": "research/hypotheses_v16_classwise_BN_failure_20261203_033705",
+  "completed_failed_updates": 2975,
+  "observed_failed_updates_lower_bound": 3086,
+  "unobserved_after_latest_status_upper_bound": 9,
+  "failure_consumed_preflight_updates": 15,
+  "repair": "Interleave labels only within existing Ferret optimization batch, then restore output order; both widths restarted",
+  "original_ID_batch_and_processing_quotas_preserved": true,
+  "NPR_training_order_unchanged": true,
+  "failure_results_excluded_from_model_comparison": true,
+  "new_test_inference_before_repair": false,
+  "EMA": false
+}

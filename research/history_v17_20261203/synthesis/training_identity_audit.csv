@@ -1,0 +1,11 @@
+﻿name,updates,blocks,fit_images,exposures,minimum_exposures,maximum_exposures,all_checkpoints_and_raw_metrics_verified,all_candidates_replayed_exactly,EMA
+C0_s17,7000,40,6800,224000,32,36,True,True,False
+END_LOW_s17,1750,10,6800,56000,8,11,True,True,False
+END_OLD_s17,1750,10,6800,56000,8,11,True,True,False
+L0_s17,7000,40,6800,224000,32,36,True,True,False
+M_s29,7000,40,6800,224000,32,35,True,True,False
+R0_s17,7000,40,6800,224000,32,36,True,True,False
+R0_s29,7000,40,6800,224000,32,35,True,True,False
+RS0_s17,7000,40,6800,224000,32,36,True,True,False
+S0_s17,7000,40,6800,224000,32,36,True,True,False
+T_R0_s17,7000,40,5946,224000,37,39,True,True,False

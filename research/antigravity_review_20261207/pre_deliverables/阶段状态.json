@@ -1,0 +1,30 @@
+{
+  "stage1": "completed",
+  "stage2": "completed",
+  "stop_reason": "requested stages3 and4 completed; stage5 not authorized in this turn",
+  "audit": "evidence/阶段3_4验收.json",
+  "report": "04_主片草稿与阶段交接.md",
+  "next_deliverable": "stage5 full script, four backup slides and Q&A",
+  "open_items": [
+    "original external score provenance",
+    "three pending external scores",
+    "teacher original Pre requirements",
+    "timing benchmark measurement scope"
+  ],
+  "at": "2026-12-07T19:34:59.208287+08:00",
+  "stage3": "completed",
+  "narrative_version": "PJ3-PRE-stage2-v2-model-centered",
+  "prototype_pages": [
+    "P5",
+    "P6"
+  ],
+  "stage4": "completed",
+  "stage5": "not_started",
+  "stage6": "not_started",
+  "presentation": {
+    "artifact_ref": "artifact_external_d57cb894-76a3-4087-9391-47289aa13288",
+    "page_id": "page_561301d1f5648191b6d0e67f5427d538",
+    "main_slides": 10,
+    "status": "stage4_draft"
+  }
+}

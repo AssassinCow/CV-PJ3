@@ -1,0 +1,117 @@
+{
+  "name": "GNE_F128_s17",
+  "parent": "GN_F128",
+  "fold": "F128",
+  "records": [
+    {
+      "block": 35,
+      "candidate": {
+        "name": "GNE_F128_s17",
+        "fold": "F128",
+        "block": 35,
+        "branch": "native",
+        "raw_BA": 0.5916666666666667,
+        "raw_real_recall": 0.9833333333333333,
+        "raw_AI_recall": 0.2,
+        "raw_BCE": 1.3740046461610107,
+        "raw_AUC": 0.8513666666666666,
+        "U_AUC": 0.8772166666666666,
+        "U_BA": 0.6594444444444444,
+        "U_real_recall": 0.9344444444444444,
+        "U_AI_recall": 0.3844444444444444
+      },
+      "parent": {
+        "name": "GN_F128",
+        "fold": "F128",
+        "block": 35,
+        "branch": "native",
+        "raw_BA": 0.5483333333333333,
+        "raw_real_recall": 0.9966666666666667,
+        "raw_AI_recall": 0.1,
+        "raw_BCE": 1.8655105168528876,
+        "raw_AUC": 0.8238222222222222,
+        "U_AUC": 0.863551851851852,
+        "U_BA": 0.6238888888888889,
+        "U_real_recall": 0.9583333333333334,
+        "U_AI_recall": 0.28944444444444445
+      },
+      "changes": {
+        "raw_BA": 0.043333333333333335,
+        "raw_real_recall": -0.01333333333333342,
+        "raw_AI_recall": 0.1,
+        "U_AUC": 0.01366481481481463,
+        "U_BA": 0.03555555555555545
+      },
+      "U_AUC_change_interval95": [
+        0.010055509259259259,
+        0.0175486574074074
+      ],
+      "U_BA_change_interval95": [
+        0.0275,
+        0.04361111111111111
+      ]
+    },
+    {
+      "block": 40,
+      "candidate": {
+        "name": "GNE_F128_s17",
+        "fold": "F128",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.5983333333333333,
+        "raw_real_recall": 0.97,
+        "raw_AI_recall": 0.22666666666666666,
+        "raw_BCE": 1.4073140001061342,
+        "raw_AUC": 0.832011111111111,
+        "U_AUC": 0.8876111111111111,
+        "U_BA": 0.6855555555555556,
+        "U_real_recall": 0.9138888888888889,
+        "U_AI_recall": 0.45722222222222225
+      },
+      "parent": {
+        "name": "GN_F128",
+        "fold": "F128",
+        "block": 40,
+        "branch": "native",
+        "raw_BA": 0.595,
+        "raw_real_recall": 0.9766666666666667,
+        "raw_AI_recall": 0.21333333333333335,
+        "raw_BCE": 1.481588285185159,
+        "raw_AUC": 0.8273999999999998,
+        "U_AUC": 0.8841666666666668,
+        "U_BA": 0.6805555555555557,
+        "U_real_recall": 0.9205555555555556,
+        "U_AI_recall": 0.4405555555555556
+      },
+      "changes": {
+        "raw_BA": 0.0033333333333332993,
+        "raw_real_recall": -0.00666666666666671,
+        "raw_AI_recall": 0.013333333333333308,
+        "U_AUC": 0.003444444444444361,
+        "U_BA": 0.004999999999999893
+      },
+      "U_AUC_change_interval95": [
+        0.0014515277777777777,
+        0.005737314814814813
+      ],
+      "U_BA_change_interval95": [
+        0.0002777777777777781,
+        0.009722222222222222
+      ]
+    }
+  ],
+  "effects": {
+    "raw_BA": 0.023333333333333317,
+    "raw_real_recall": -0.010000000000000064,
+    "raw_AI_recall": 0.05666666666666666,
+    "U_AUC": 0.008554629629629495,
+    "U_BA": 0.020277777777777672
+  },
+  "supported_in_scope": true,
+  "state_sensitive": false,
+  "test_used": false,
+  "bootstrap_replicates": 2000,
+  "unit": "original ID within class; shared across conditions",
+  "single_seed": true,
+  "proxy_not_generator_holdout": true
+}

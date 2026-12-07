@@ -1,0 +1,37 @@
+{
+  "protocol": "PJ3-V22.2",
+  "freeze_before_new_inference": true,
+  "source_hashes": {
+    "实验规划\\PJ3_v22_处理历史控制与配对收尾_具体实施方案_20261206.md": "0ccf40154c4bc1073e3f40afb04699d19d4c6a93909800202bc91d66f2739b2b",
+    "实验规划\\PJ3_v22_实验队列_20261206.json": "251f444ad434ba59476de9647d9a64e11a56a79ac194efdf8e1ac4a45338dd74",
+    "research\\history_control_v22_20261206\\roles\\cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271",
+    "research\\history_control_v22_20261206\\roles\\dev1200.csv": "5af96fe9d6ea99fc4d3b58aaafc557e8c59fe167046d4c167ee76da1ab605a04",
+    "research\\history_control_v22_20261206\\roles\\fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research\\history_control_v22_20261206\\roles\\select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research\\history_control_v22_20261206\\roles\\test1000.csv": "b9701c80be4e29e5a7f376b7b61cf2b6a1b8e5c38d1c44915d8be8f7a15e4139",
+    "scripts\\history_control_v22\\common.py": "fd588647c92ff9f6582f9401c6d6084572a5b38dfe9a987b325bf36481cf57d9",
+    "scripts\\history_control_v22\\data.py": "b833bcd428fecd5d4e0a68336c8b1980c004222846705547e1ff050b366b26ba",
+    "scripts\\history_control_v22\\evaluation.py": "837e1e76d567cfa1964ea03dafff8d7baab16749b8a30257dd1721c7f2df7979",
+    "scripts\\history_control_v22\\models.py": "900867ee516f8941e8a655615ccb3ab728059fe0590c988185ed683d113633d0",
+    "scripts\\history_control_v22\\prepare.py": "7d4519a78943cff1b1f02b9252d5b988cfb2e2e3fc764e8769b629c33aca2420"
+  },
+  "evaluation_core": [
+    "P2_PRE384",
+    "P3_MID384",
+    "P4_MID448",
+    "P5_MID384_Q85"
+  ],
+  "evaluation_targets": {
+    "NR": [
+      "P1_J75"
+    ],
+    "GE": [
+      "V17_R_mid"
+    ],
+    "NR_GE": [
+      "P1_J75",
+      "V17_R_mid"
+    ]
+  },
+  "no_leaderboard_fitting": true
+}

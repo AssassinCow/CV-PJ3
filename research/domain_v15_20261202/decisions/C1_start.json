@@ -1,0 +1,10 @@
+{
+  "start": false,
+  "parent": "B1",
+  "fit_correct_probability_median": 0.9985370851606385,
+  "native_last5_minus_previous5_BCE": -0.008922833337784694,
+  "native_worst_recall_drop": -0.012666666666666826,
+  "pressure_block40_minus35_BCE": -0.11596031865764511,
+  "pressure_worst_recall_drop": -0.08072916666666663,
+  "test_cal_target_used": false
+}

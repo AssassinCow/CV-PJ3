@@ -1,0 +1,12 @@
+{
+  "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+  "torch": "2.14.0+cu132",
+  "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "initial_weights_sha256": "3915ce42f7e1eb6c16547e6749a28c10ff348d59e6c28990a4439dc405fe52d9",
+  "initial_fit_scale": {
+    "mode": "linear",
+    "feature_radius": 1.0,
+    "weight_radius": 1.0
+  },
+  "configuration_sha256": "b766539846865645ccf3500d01899a21055f96bd2bd0fd856b9cce2ac91f9b8b"
+}

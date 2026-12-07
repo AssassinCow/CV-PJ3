@@ -1,0 +1,41 @@
+{
+  "version": "next_round_v3_remaining",
+  "authorization": "User requested remaining experiments after MR/FR",
+  "proposal_sha256": "e5abdf076a4bcfa44eca3effebdc35d35a5823cdb883a42a4287c0565a312088",
+  "queue": [
+    "GJ",
+    "SJ",
+    "LJ"
+  ],
+  "new_trainings": 3,
+  "new_epochs": 120,
+  "new_formal_updates": 21000,
+  "seed": 17,
+  "completed_architectures_not_retrained": [
+    "MR",
+    "FR"
+  ],
+  "target_competition_accuracy_gt": 0.669,
+  "primary_selection_epochs": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "primary_selection": "meanBCE_of_two_existing_boundaries_then_rawBCE_then_earlier",
+  "test_inference": "all40_after_each_training_and_candidate_freeze; native512_FP32_threshold0.5",
+  "test_distribution_for_selection": false,
+  "automatic_upload": false,
+  "monitor_minutes": 20,
+  "extra_seeds_folds_full8000_retraining": false,
+  "new_FR_BN_recalibration": false,
+  "new_FR_LR_branch": false,
+  "pretrained_external_or_test_training": false,
+  "execution_gate": "correctness_and_finite_values; no_Kaggle_quota_gate"
+}

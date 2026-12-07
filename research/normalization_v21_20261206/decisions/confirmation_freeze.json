@@ -1,0 +1,13 @@
+{
+  "route": "GNE",
+  "fold": "F128",
+  "parent_route": "FS",
+  "scope": "local ranking hypothesis; not a universal method promotion",
+  "runs": [
+    "FS_F128_s29",
+    "GNE_F128_s29"
+  ],
+  "eligible_routes": [],
+  "test_used": false,
+  "at": "2026-12-06T19:21:02.849971+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "candidate": "RS0_s17",
+  "parent": "REF_F_S",
+  "role": "select600",
+  "states": [
+    {
+      "block": 35,
+      "native_BA": -0.036666666666666625,
+      "native_real_recall": -0.09666666666666668,
+      "native_AI_recall": 0.023333333333333317,
+      "families": {
+        "pressure": {
+          "auc": -0.01684814814814813,
+          "balanced_accuracy": 0.07222222222222226,
+          "real_recall": -0.19888888888888887,
+          "AI_recall": 0.3433333333333333
+        },
+        "wide": {
+          "auc": 0.01563888888888887,
+          "balanced_accuracy": -0.04749999999999996,
+          "real_recall": -0.1325,
+          "AI_recall": 0.03749999999999998
+        },
+        "geometry": {
+          "auc": 0.10410370370370375,
+          "balanced_accuracy": -0.003333333333333318,
+          "real_recall": -0.20611111111111113,
+          "AI_recall": 0.19944444444444442
+        }
+      }
+    },
+    {
+      "block": 40,
+      "native_BA": -0.06166666666666676,
+      "native_real_recall": -0.1333333333333333,
+      "native_AI_recall": 0.010000000000000009,
+      "families": {
+        "pressure": {
+          "auc": -0.028788888888889013,
+          "balanced_accuracy": -0.023888888888888887,
+          "real_recall": -0.2222222222222222,
+          "AI_recall": 0.17444444444444443
+        },
+        "wide": {
+          "auc": 0.03331666666666666,
+          "balanced_accuracy": -0.0708333333333333,
+          "real_recall": -0.16249999999999998,
+          "AI_recall": 0.020833333333333315
+        },
+        "geometry": {
+          "auc": 0.10574259259259262,
+          "balanced_accuracy": 0.007777777777777772,
+          "real_recall": -0.1566666666666667,
+          "AI_recall": 0.1722222222222222
+        }
+      }
+    }
+  ],
+  "families": {
+    "pressure": {
+      "auc": -0.02281851851851857,
+      "balanced_accuracy": 0.024166666666666684,
+      "real_recall": -0.21055555555555555,
+      "AI_recall": 0.2588888888888889
+    },
+    "wide": {
+      "auc": 0.024477777777777765,
+      "balanced_accuracy": -0.05916666666666663,
+      "real_recall": -0.1475,
+      "AI_recall": 0.029166666666666646
+    },
+    "geometry": {
+      "auc": 0.10492314814814818,
+      "balanced_accuracy": 0.002222222222222227,
+      "real_recall": -0.18138888888888893,
+      "AI_recall": 0.1858333333333333
+    }
+  },
+  "native_BA": -0.04916666666666669,
+  "native_real_recall": -0.11499999999999999,
+  "positive_families": [
+    "wide",
+    "geometry"
+  ],
+  "group_severe_flags": [],
+  "strong": false,
+  "has_signal": true,
+  "test_cal_target_used": false,
+  "engineering_not_significance": true
+}

@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-04T17:13:17.212026+08:00",
+  "findings": {
+    "A_NL": {
+      "supported": false,
+      "warnings": 21
+    },
+    "A_NM": {
+      "supported": false,
+      "warnings": 33
+    },
+    "B_LR": {
+      "supported": false,
+      "warnings": 12
+    },
+    "B_BN32": {
+      "supported": false,
+      "warnings": 14
+    },
+    "B_MED8": {
+      "supported": false,
+      "warnings": 38
+    },
+    "C_GAP32": {
+      "supported": false,
+      "warnings": 23
+    },
+    "C_COV32": {
+      "supported": false,
+      "warnings": 10
+    }
+  },
+  "S0_target_supported": false,
+  "runs": [
+    "D_256_s17",
+    "D_NEAR_s17"
+  ],
+  "primary": null,
+  "test_used": false,
+  "reason": "Single-factor safety and matched transfer govern confirmation; no test predictions used.",
+  "resolution_probe_reason": "No safety-supported primary; directly test symmetric exact256 versus adjacent-scale exposure."
+}

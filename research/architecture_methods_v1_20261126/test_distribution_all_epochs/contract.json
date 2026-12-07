@@ -1,0 +1,571 @@
+{
+  "scope": "Botharchitecturemodels_all40savedepochs",
+  "models": 80,
+  "test_images_per_model": 1000,
+  "new_training_updates": 0,
+  "threshold": 0.5,
+  "precision": "FP32",
+  "candidates": [
+    {
+      "method": "MR",
+      "epoch": 1,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch001.pt",
+      "checkpoint_sha256": "fe6023544df4af1917617c6f7c028c80aeb99d8829438afcf069bf8a47ec8b76",
+      "model_state_sha256": "12d73a6895773c41fbfb3446d6beea6bdccd9f438467c2fdeb352be9a553ff4b"
+    },
+    {
+      "method": "MR",
+      "epoch": 2,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch002.pt",
+      "checkpoint_sha256": "251472d7232cd8480fe9e48e73ad8b9e8dfcad628b09e1a874e4507a53cd0617",
+      "model_state_sha256": "c78497d3930f9b8c93771e12f26ed5bffef476e3e6586c13a2107274de83f03c"
+    },
+    {
+      "method": "MR",
+      "epoch": 3,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch003.pt",
+      "checkpoint_sha256": "654e4d7501ec9998d4e0211471e3c67b3c1a0608e74b7928999bcd930c9e64bb",
+      "model_state_sha256": "9f02dd01aaecd478eada03d4a2bfd559afb2e1cefb85bcf2fefd71ea42ff6411"
+    },
+    {
+      "method": "MR",
+      "epoch": 4,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch004.pt",
+      "checkpoint_sha256": "a59d7d57cbb1344f878412646bad672ccc5417257f56f4def5ccbb482aa277b1",
+      "model_state_sha256": "ce97395f718cea386a7e4c7dedf8894ec23590efca075d003f59800db3892fe1"
+    },
+    {
+      "method": "MR",
+      "epoch": 5,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch005.pt",
+      "checkpoint_sha256": "a9b6592b4d628fb0130906553ed74286432302eaf75565ac0246064c9428ef5b",
+      "model_state_sha256": "170c58feb683faa7defec9a78a5f0b680a84e05bc3189554d797012f7989f3be"
+    },
+    {
+      "method": "MR",
+      "epoch": 6,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch006.pt",
+      "checkpoint_sha256": "cb050fb1dd802b5604081fb15c28a412729466e8d3037da5bb0f5ace2be3a77b",
+      "model_state_sha256": "cd9505990f005365d7962e555a1ac29f85f557d642c1a2b7b2ddb8eab9677faa"
+    },
+    {
+      "method": "MR",
+      "epoch": 7,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch007.pt",
+      "checkpoint_sha256": "d1181c8ad76c4c2ce34e25257737c375b9b0cf67b1ef84c9031918433f94148a",
+      "model_state_sha256": "ee8de0253b7ed4321f58bd55728e841a5f179a5332fddc462d9262168ea0ea66"
+    },
+    {
+      "method": "MR",
+      "epoch": 8,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch008.pt",
+      "checkpoint_sha256": "a87ae9624a1120a587fd469528e0080e4effb2da321f260c582b1c12a78779eb",
+      "model_state_sha256": "225c96304f68bd6ce72357978bfc96cb311eeb6985b4306313f18615b0e05860"
+    },
+    {
+      "method": "MR",
+      "epoch": 9,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch009.pt",
+      "checkpoint_sha256": "223ec903811e4f157451deb2e270d285b79a8c708199701a14bec49710709266",
+      "model_state_sha256": "d18ea13b4979d6d8116688f69c83008d5a47f9f2947c651bfb2c628fa5719b96"
+    },
+    {
+      "method": "MR",
+      "epoch": 10,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch010.pt",
+      "checkpoint_sha256": "72e1b0b57c9b3e7457c49f978a26ae742b924cbf2ceb778ecd6b59bc3b9d0c75",
+      "model_state_sha256": "cf23889114345742e1ee07c558ed2abcb091b417ff65828c6bc6dbc5beff80d9"
+    },
+    {
+      "method": "MR",
+      "epoch": 11,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch011.pt",
+      "checkpoint_sha256": "9e07e3ae3cd777f5a1da99788655f3fd81a5210380d00ac7501500efc9862d4f",
+      "model_state_sha256": "fc427476be23e98864d9e8745f2e91dcd9bdb2496b5e2f814e75059599254264"
+    },
+    {
+      "method": "MR",
+      "epoch": 12,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch012.pt",
+      "checkpoint_sha256": "457dd636f0f33d1fbcda8a9428f6854412c260e4f30726b7900dac9279a7dc23",
+      "model_state_sha256": "dcf7a334664035620176904bf02b1a0d6c79b3771a2e54245c10f1293ed192e5"
+    },
+    {
+      "method": "MR",
+      "epoch": 13,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch013.pt",
+      "checkpoint_sha256": "f6ca02107b392b5b9db1fa46b894ffde7ed3d813e7e10ec2914e5402a62298d3",
+      "model_state_sha256": "11cf7f10f973ae0cbd54fd93e435d47488953d44826eec4c352c8c6edc5251d3"
+    },
+    {
+      "method": "MR",
+      "epoch": 14,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch014.pt",
+      "checkpoint_sha256": "4195fb656b3621b4141bde397e9bf833ca660124a6bbf3e022225f79e0e9842f",
+      "model_state_sha256": "84d68bb6018d4a9d3a204f35c188d231b37f3df9a6b33bfb559c628380e88ba2"
+    },
+    {
+      "method": "MR",
+      "epoch": 15,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch015.pt",
+      "checkpoint_sha256": "ec777626cf8ce6635de39432f2a5c70a97dc7c64a2b0c6dd95f7dc4ed998ed61",
+      "model_state_sha256": "c2ffb314dcbb8ad2dd0faaca2493b52d40cc8dea052b1d9592c1bf801701cab4"
+    },
+    {
+      "method": "MR",
+      "epoch": 16,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch016.pt",
+      "checkpoint_sha256": "1d2c077d609428fcb2c13de4164e5be4fc57230852c6a026e67205a1591ced0e",
+      "model_state_sha256": "0d47152ef931c994014aaa3621435352b19531bd68b7e07532951e35320e0719"
+    },
+    {
+      "method": "MR",
+      "epoch": 17,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch017.pt",
+      "checkpoint_sha256": "ce52969cebf1ca403ce219dac0f829a709574e344cd2a85c69d0f27d3235f548",
+      "model_state_sha256": "3ac4b3efc8b23f94377ace63d28b23a57cdf21a8865726d1826d394ac612da55"
+    },
+    {
+      "method": "MR",
+      "epoch": 18,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch018.pt",
+      "checkpoint_sha256": "e31f35a623e9bbfee4ff895404c0f3fa91d23b5bcd02bcb3f21f1c43dc251e35",
+      "model_state_sha256": "8aa6a1ef7b119f681ea6705db3970b21ef1a6a297ab8c927f9b6a1873c7058d1"
+    },
+    {
+      "method": "MR",
+      "epoch": 19,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch019.pt",
+      "checkpoint_sha256": "15a8908d45040982bffda32445603e26fdd18a69dddbfaa24240e033b10bcba1",
+      "model_state_sha256": "a9d6e6dec9bc1f385560cb7d5874d58bd2cb417250766bf6402d8ae363baa1bf"
+    },
+    {
+      "method": "MR",
+      "epoch": 20,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch020.pt",
+      "checkpoint_sha256": "f8eea638d2275a447f76920b60f5dae0f450c8d8216c13e5839ba6b41f303a4f",
+      "model_state_sha256": "0f87fa5090fd013b2b5bce3b79b064699bd169faf0c20cd5bcf91de96b1b8e6e"
+    },
+    {
+      "method": "MR",
+      "epoch": 21,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch021.pt",
+      "checkpoint_sha256": "45498b2fa993a65a86adc3868843e1fdec1db2e02af5f8ab3cbaaf4143222e91",
+      "model_state_sha256": "f62777677e66c052cea8acd6c2de6bc8cfa1cc69c4ae41672b499d6f22a9085b"
+    },
+    {
+      "method": "MR",
+      "epoch": 22,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch022.pt",
+      "checkpoint_sha256": "f2a75e71e36e8e328bd0c20d90a5d6b3ce5d9b5d4f3a50bd3838c631a7a749e9",
+      "model_state_sha256": "e41f2ce94429378e8543dc8ec6a0087e55b18d3a20221876f190cb7a952b6919"
+    },
+    {
+      "method": "MR",
+      "epoch": 23,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch023.pt",
+      "checkpoint_sha256": "8e500c93608297a5163d3443225babec8a2454c7efa0f04392ef93c864112da5",
+      "model_state_sha256": "e400c6c638f46d87af26b040c7ee0f6940db99684c2ff7a68036af965d48976b"
+    },
+    {
+      "method": "MR",
+      "epoch": 24,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch024.pt",
+      "checkpoint_sha256": "b87be437df140e57f392113cc164408ee8c806127e7937eafedc6d8eb01115bd",
+      "model_state_sha256": "1c48ced6cd061777a9678a1d0bea894a5f1f2c2dc5bd1ac5a2e1ea0e20aa1734"
+    },
+    {
+      "method": "MR",
+      "epoch": 25,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch025.pt",
+      "checkpoint_sha256": "a430173bd6dc1c5b3c8ad09a666f34503087f15dbda650a7e1ab89f04590c656",
+      "model_state_sha256": "289a4489b3697efefb9c99b1f5972f2232383161c45fa24079f1de6d6a77e5c2"
+    },
+    {
+      "method": "MR",
+      "epoch": 26,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch026.pt",
+      "checkpoint_sha256": "1e7f30098dbf8b55f0ee2f2941260790e9be62def6b7e982dab94a16d913af6c",
+      "model_state_sha256": "5153576f98305066c14088b4c1ee702f29e7722c857ad334ef78981a49096c29"
+    },
+    {
+      "method": "MR",
+      "epoch": 27,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch027.pt",
+      "checkpoint_sha256": "ffa61873308266e3a41a4a2a1c00104ab97d849f99c64848dd935ecf231ee210",
+      "model_state_sha256": "f1ed4bf34f09541bb984793c048394c51b3f0cb17e3a2b61add7d1a0abb2e18e"
+    },
+    {
+      "method": "MR",
+      "epoch": 28,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch028.pt",
+      "checkpoint_sha256": "7d53675669b329a6d29071e5df2b783ef9ca11b3bb0c3a4c951fe0e8618c0759",
+      "model_state_sha256": "91639912580479a6e2d323f06a6e84728e68802239f8b90f320c222e8b522dd6"
+    },
+    {
+      "method": "MR",
+      "epoch": 29,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch029.pt",
+      "checkpoint_sha256": "ce4676a5810028d2b0d7e7fb70446e4c07d0081c4ab2c451d51e44a9cefe1655",
+      "model_state_sha256": "86efdbe2761071fb569e7d2dec32ba3ed8e3f615b95bc8c533c2934cc112d624"
+    },
+    {
+      "method": "MR",
+      "epoch": 30,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch030.pt",
+      "checkpoint_sha256": "cfc3694734e17b3376e651bf886441bf6b300a8853b1035784fa86d2d122a32b",
+      "model_state_sha256": "e3703c12e864c0f51b85e094a00e1cccbdd9c2c87cec0fd94d363cf3962d7048"
+    },
+    {
+      "method": "MR",
+      "epoch": 31,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch031.pt",
+      "checkpoint_sha256": "a1ce67202870e4b5759e4fd0bbe7402f79911da9d2c736a3a80ff3263dd7ed3b",
+      "model_state_sha256": "f2a2903f907ac60e3f3e330c9ad9636875a9dff40736d0de8d0ebc3beb4977fa"
+    },
+    {
+      "method": "MR",
+      "epoch": 32,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch032.pt",
+      "checkpoint_sha256": "c98e344069a7ea6eed910a1a9bd2757a62632318a2905fb650845d823488b382",
+      "model_state_sha256": "2047f67384e9158c0ee1f5825274da4135dabd83bfde4193fd1b84d4306a7c6e"
+    },
+    {
+      "method": "MR",
+      "epoch": 33,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch033.pt",
+      "checkpoint_sha256": "52cf540115f3119ba5b080349545a61b480992e0183ae6bb9d0638cf5e3b5f3d",
+      "model_state_sha256": "a4df4648867e7129c03d18c03235e4e7140ba4c096ccd6438d52f9ec2fb3f474"
+    },
+    {
+      "method": "MR",
+      "epoch": 34,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch034.pt",
+      "checkpoint_sha256": "2929f77befcdec3b8ca05d0e39d73882238847ab9e688072485c7ab90b603945",
+      "model_state_sha256": "684835d4a101585a1a06d87436eedba34a0174d51bb20983d32f2436f060a5ec"
+    },
+    {
+      "method": "MR",
+      "epoch": 35,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch035.pt",
+      "checkpoint_sha256": "be8491e81175546b5a768640e93f89e484488e837b52409f6a093cee3640f6e6",
+      "model_state_sha256": "3003940585993c7d74afc1a92772a8cefef9d836c6ba862fe34bd492453549e8"
+    },
+    {
+      "method": "MR",
+      "epoch": 36,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch036.pt",
+      "checkpoint_sha256": "ec8eebe6a688475cae529d548715725bd5d9c2a69c9541bc1803ec4515173e2b",
+      "model_state_sha256": "f190b3c2908e78e51bc45ef1f25607e4cc956bfe0e355ec47f79428ab8ef8a68"
+    },
+    {
+      "method": "MR",
+      "epoch": 37,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch037.pt",
+      "checkpoint_sha256": "e905ac6aef1520279346c2bf24a226c1cd80764f23b81454143d55e1ce14f248",
+      "model_state_sha256": "6915910853a5761dafbfe06389995f2abaf65076ed88905f9e2d5aa60a586604"
+    },
+    {
+      "method": "MR",
+      "epoch": 38,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch038.pt",
+      "checkpoint_sha256": "811992699d9e6ee6b74009b38ac55856b7278e808a794dfdce3303ff0f232332",
+      "model_state_sha256": "7d25a96eed6b57f75c7cd6654fd09ba326f0048141a8a50c2e6fde480fe9120c"
+    },
+    {
+      "method": "MR",
+      "epoch": 39,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch039.pt",
+      "checkpoint_sha256": "62b3f2e2bba7bd2a0237527ed1d80181bb37f6d40f044cd06c4554a0b8ccaded",
+      "model_state_sha256": "baecdeb3f2dd6d1ef469eaddb4878eb4674dcaf73768250becc98fdeccf01351"
+    },
+    {
+      "method": "MR",
+      "epoch": 40,
+      "checkpoint": "runs\\AM1R1_MR_mambaout_femto_native512_J0_s17\\checkpoints\\epoch040.pt",
+      "checkpoint_sha256": "2dfcc42d88bed82ce2b2d402cb8db9e50f5689464994ec3cda8a7cd4400c095e",
+      "model_state_sha256": "62db78ff8c62b4a60febaf8bd526ae484e41c5e187f6524f2fb918762eafcc73"
+    },
+    {
+      "method": "FR",
+      "epoch": 1,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch001.pt",
+      "checkpoint_sha256": "47c83625a5aa450824c8c0f5b7af76c1e8b13d7af22836b5c766a6c5ecafdd47",
+      "model_state_sha256": "63f7222419ccedf100e0a682bcc405dc1b58294058683d99265ac2a597b9072e"
+    },
+    {
+      "method": "FR",
+      "epoch": 2,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch002.pt",
+      "checkpoint_sha256": "5adba663c25bc3bbb945600206c639a211d9fb6df4e9ae7dfb250fc703d0a8ac",
+      "model_state_sha256": "7fb64a8653541ce1618c1c49c882ff88f1ca7a0ca45d4a73e569d9df3b5a3469"
+    },
+    {
+      "method": "FR",
+      "epoch": 3,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch003.pt",
+      "checkpoint_sha256": "24df3a989116fdb0dc0aed948e01f802cd05060f50ef52a915e0bbf2b6dbb812",
+      "model_state_sha256": "ed7a2a4d59edbf80743e9091b74525869e928207c434223dc2d879d6bcce05ab"
+    },
+    {
+      "method": "FR",
+      "epoch": 4,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch004.pt",
+      "checkpoint_sha256": "ca93746659d028d0c9f073b0495114054ea060ec297de610a8f56c6d2dadbd10",
+      "model_state_sha256": "7b62a5b9d9c6b51ece2b0d141319d61053f5973bfa5dfdd0131a991e553817f1"
+    },
+    {
+      "method": "FR",
+      "epoch": 5,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch005.pt",
+      "checkpoint_sha256": "a4cdc6a45982b462f7d21c12b127994f4410f8003c94746fa304b58f72ab856d",
+      "model_state_sha256": "99f27c62d0e4af04d6ff0d3703a6d7beb003c768391b19fe66e1cdef49a5fc60"
+    },
+    {
+      "method": "FR",
+      "epoch": 6,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch006.pt",
+      "checkpoint_sha256": "87ae0dd9de313ba49a9ab079cd7e8ac5c14184df127ac0bd3c49442cf77c5f03",
+      "model_state_sha256": "b59dd61484f7b51d8eb3cc6790e4c5e45e4592b497ff09689a664cfcd6e357df"
+    },
+    {
+      "method": "FR",
+      "epoch": 7,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch007.pt",
+      "checkpoint_sha256": "754f12bb2ccb2b6def386e40ab91d6c15373804c7f8cc54ad497928583981227",
+      "model_state_sha256": "2e612b34751acb3cc8bab26ef12bd51a1d48cef40eb04969dc4f75b436cd9455"
+    },
+    {
+      "method": "FR",
+      "epoch": 8,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch008.pt",
+      "checkpoint_sha256": "bd0d2c3463bbbd4753151f6fb573c4beb5404712ced9c6ea81e277b74353ce86",
+      "model_state_sha256": "947183ccb714d6410c903514bc8ebad7c9dd02246dc3bc94b876b8d929beae81"
+    },
+    {
+      "method": "FR",
+      "epoch": 9,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch009.pt",
+      "checkpoint_sha256": "f5b4ebc5c8714f5d29723e8a17191efa3c4aaced1a6414cfc551afb969883200",
+      "model_state_sha256": "69bebb3e2af92869ea1c11ba0ea6f554ce97e85669c01ef2f576ae4ed9992642"
+    },
+    {
+      "method": "FR",
+      "epoch": 10,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch010.pt",
+      "checkpoint_sha256": "8d24ba91373e8211fbea1d474452ec25c5e44c639a30f0bb880f20994e3b3c3f",
+      "model_state_sha256": "566fd3820b683ef73e793289e2ed5fac2bf1aaa0996f02aa5a75dd1197cf1a36"
+    },
+    {
+      "method": "FR",
+      "epoch": 11,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch011.pt",
+      "checkpoint_sha256": "577f91938e43bc0395b16337cfeb3ea239e95b921ffdef4344268d8133015195",
+      "model_state_sha256": "0ce0f1be21fd4ecae91e7d65aa1cde06ed83081f892f1aceff3a9e8fd18867f2"
+    },
+    {
+      "method": "FR",
+      "epoch": 12,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch012.pt",
+      "checkpoint_sha256": "3d418e1efdfe2d7b5d9245dabdaa49e022d8e9eca82db91495700753b9953f2c",
+      "model_state_sha256": "4989703e65c45544afbdabe357a7fe74ece1956edf2c505f0b5b58fd7159ad01"
+    },
+    {
+      "method": "FR",
+      "epoch": 13,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch013.pt",
+      "checkpoint_sha256": "dab0371b4edb8fac2155d1bb632d1887951b99055507f1bba3f8398163b72c0a",
+      "model_state_sha256": "a4b39207240484acf0524e5712d17f2af0573738922bbb0f66129f2a4ab2e0ef"
+    },
+    {
+      "method": "FR",
+      "epoch": 14,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch014.pt",
+      "checkpoint_sha256": "3c08cb8ba8599834dc6f5ecbe1a7393690a3a1b28ee84d24bcabce86f460671c",
+      "model_state_sha256": "101298b47309cf753f6107d53066e33617e8dc067ff61013c71a31949a21ff2c"
+    },
+    {
+      "method": "FR",
+      "epoch": 15,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch015.pt",
+      "checkpoint_sha256": "21fd2dc193ddb9dda361510c12c0441457562b39d516716a7867c7b0fb1294dc",
+      "model_state_sha256": "71dd08c0ad8726c1b9749765e5787b0051e74d46602277bec318d952e04d543c"
+    },
+    {
+      "method": "FR",
+      "epoch": 16,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch016.pt",
+      "checkpoint_sha256": "41697ba4604821527ff89ad122b3e99eb2292996f35558b430b9c257f8100fc9",
+      "model_state_sha256": "42877c9cdc69057d6686880656c4543837f407a9e26bd98b04a389dd251009b3"
+    },
+    {
+      "method": "FR",
+      "epoch": 17,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch017.pt",
+      "checkpoint_sha256": "c7bf901d477ada36149cc0a06cd3b5be844dd49f42d1b6a319f8608d1bef41c5",
+      "model_state_sha256": "9722e46df8e7eca410438f7c9ea4865510c7294cfe0370089a5803a093b0fd2b"
+    },
+    {
+      "method": "FR",
+      "epoch": 18,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch018.pt",
+      "checkpoint_sha256": "b582d410c49779232c54a31b8ce5e38b45d42e400f37d93500982db904f1ed7b",
+      "model_state_sha256": "28267b40a7959796aa0dbb324ed01b62c8ad35d8d8e4d9f7f8ad562f0bbe4809"
+    },
+    {
+      "method": "FR",
+      "epoch": 19,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch019.pt",
+      "checkpoint_sha256": "7c8c7d02c6330f4fc0dc4bf35f81bbdaedbb0a30d593ad722fe8ef1d25f86500",
+      "model_state_sha256": "63711ed34ac8103d11c01b5117f89e35526f838ff62b4596177da3f13525ccac"
+    },
+    {
+      "method": "FR",
+      "epoch": 20,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch020.pt",
+      "checkpoint_sha256": "86fa8286a991794eee1687108ad971684e935165720f6d916fad52f6072ce19c",
+      "model_state_sha256": "c8a64ec13b2759258494e8885ab868c42566534e481929209a0e28e0e37d5d56"
+    },
+    {
+      "method": "FR",
+      "epoch": 21,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch021.pt",
+      "checkpoint_sha256": "fd58925e7176b31f518d90c27b879d7b2544eaee550b4899ddcc9e1debab2e75",
+      "model_state_sha256": "2fe74e5412419610b49bc6dc0a67b576ff38fa508ce1b6e179903dc237aaffc5"
+    },
+    {
+      "method": "FR",
+      "epoch": 22,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch022.pt",
+      "checkpoint_sha256": "9bb04bcf315e8030e19ecaf86a6e269dc3185186bcb0ac43a07dc3aa0dfcffd0",
+      "model_state_sha256": "da6f86983a0a27dfb68e844334ece4d24a2a8c350df306f712d0d4befe45fbb5"
+    },
+    {
+      "method": "FR",
+      "epoch": 23,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch023.pt",
+      "checkpoint_sha256": "27fed7fec9144942500e32991ac2a4e30c6b3b0a61facc068c51adfe5cfc1fd7",
+      "model_state_sha256": "e0dd74732c6b118c0b6baf795a526f2328634fbafcff1f96a7a7cc43d70e1f13"
+    },
+    {
+      "method": "FR",
+      "epoch": 24,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch024.pt",
+      "checkpoint_sha256": "50d9c33ba30909a037768a620db75c1bb108b6ec86af256e707bd645c558dcb4",
+      "model_state_sha256": "9cb9e9f937a0dd0481b3584a4dbc3d8e683a3f28765639d5f19d6d7e9ec32c8c"
+    },
+    {
+      "method": "FR",
+      "epoch": 25,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch025.pt",
+      "checkpoint_sha256": "8257007f62ad2e898611a15d7c63e5c303aba6d3536d91b57660f91d4509f506",
+      "model_state_sha256": "ee31cc8ea2e3b814c3a2f881917864e166515dd6e48c5e2f4aa79dd2a2a4d5dc"
+    },
+    {
+      "method": "FR",
+      "epoch": 26,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch026.pt",
+      "checkpoint_sha256": "4a31c2b51e42068ba94451eb8e2e162c85203809ed2424e5671121e9eb2de800",
+      "model_state_sha256": "b7192d0d7e884d48ba4d92106065c610168bbc422ec748ea5b1b162f51f4c55a"
+    },
+    {
+      "method": "FR",
+      "epoch": 27,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch027.pt",
+      "checkpoint_sha256": "0e088869a0011bbc9d4a4da19523ca50b57e66cabdc1ed215fe0b8bc6080ec95",
+      "model_state_sha256": "deae89b438c9a325df1954997bb91adf296372873f1665b1fbb10f936ae7ebf3"
+    },
+    {
+      "method": "FR",
+      "epoch": 28,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch028.pt",
+      "checkpoint_sha256": "7b775cf9f0035a5d6c862e2ff69ec97136a5885b1b1395ce95c942a77791ced9",
+      "model_state_sha256": "a0bfde69c8ad04320bd95f357f76ee8167417b3ee41f8180c8ed6fab2dbfe879"
+    },
+    {
+      "method": "FR",
+      "epoch": 29,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch029.pt",
+      "checkpoint_sha256": "4000d3c2dc1f00f671c062caa740c87331f406b0a5c8d99d40dfeea6b114c9ce",
+      "model_state_sha256": "2e3cdd86f6b3c47d2f0b45afb4a1e46cdc9dfb01d3612174595dd66f061f751d"
+    },
+    {
+      "method": "FR",
+      "epoch": 30,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch030.pt",
+      "checkpoint_sha256": "b575aa0ff75928ad64adc3223f050c5bc12e439615ac85b9f546b5e36815ad8f",
+      "model_state_sha256": "b46b2567e47b2bc7a0a16ee3cbd0f89ca7d5e4e563a8a24c657c970025c6e905"
+    },
+    {
+      "method": "FR",
+      "epoch": 31,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch031.pt",
+      "checkpoint_sha256": "dcaa9580e024f066f41a0c84c5cea56675bec9fc21fb744d3bbee837ae73ba1a",
+      "model_state_sha256": "8b63525286ea166321901dbc07d9d5af299fcf5929b6e45bf1d36e5e2fdfabec"
+    },
+    {
+      "method": "FR",
+      "epoch": 32,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch032.pt",
+      "checkpoint_sha256": "16b54105962f0114c0f8fe538f61d5b65959396d77c21f7955d5f208af8a82e9",
+      "model_state_sha256": "bf80ad273711c9b8c15f93192ae7185fe998fd70c84c56f3e895a1eb971f17b9"
+    },
+    {
+      "method": "FR",
+      "epoch": 33,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch033.pt",
+      "checkpoint_sha256": "e3a10423ab87a37e78aa4fd7188d9bc24032e677b165d099e85899b715771646",
+      "model_state_sha256": "da64e618f4c1001a66d4290c33d55b90ee1dd9953283cef171862558e4782900"
+    },
+    {
+      "method": "FR",
+      "epoch": 34,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch034.pt",
+      "checkpoint_sha256": "83d0c18f58b8cbf7b90cd0d52d02d823fdaa5a5bda362e0ab1b7bb6469a80703",
+      "model_state_sha256": "ec43cdd093149a294a6badcff3603113e5993e57c506b6074a3659cace0cf511"
+    },
+    {
+      "method": "FR",
+      "epoch": 35,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch035.pt",
+      "checkpoint_sha256": "edf31c7b5429b202c6da3b0d6de1e020183ed0d0792bbed98b5764b2a2a3c47f",
+      "model_state_sha256": "7ef1d317eb3322fc8c0b738991ebabbe51b6dd8737f8110e8dfb7f9aef756133"
+    },
+    {
+      "method": "FR",
+      "epoch": 36,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch036.pt",
+      "checkpoint_sha256": "900a59e6cd10dda4323a609fe918e7d08c4b33ead3db2eaae75cbd3173dc079f",
+      "model_state_sha256": "43f6606a3482b5f26d39f0a78f3be20b81c775825ff162bd310443be060ed322"
+    },
+    {
+      "method": "FR",
+      "epoch": 37,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch037.pt",
+      "checkpoint_sha256": "0ccdd61d85984f925675c5305100648010b17a322a3c2eabf21f6b73be79407e",
+      "model_state_sha256": "7e3dc95e5eabffd0e389d267d852bdcf131bd964fe5ec3921cf7976e0b040e73"
+    },
+    {
+      "method": "FR",
+      "epoch": 38,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch038.pt",
+      "checkpoint_sha256": "41b625f9a6fadb7929c65256c1ff1ae225ff3a99eb59dcac487cdb51040c32d0",
+      "model_state_sha256": "d6b4eb0f0e63e106021887584c4a61b1e26d6b792bfe66d0ac2ee462402bd82e"
+    },
+    {
+      "method": "FR",
+      "epoch": 39,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch039.pt",
+      "checkpoint_sha256": "fabf0acdeb0cf38ac074bc2743e12a551b1c49066cbccd321f9ace9fe4bdaaa6",
+      "model_state_sha256": "23d74e414c3a28af320d8bfdaabc3bfb3f4b41db1be3a9985d0ac580d0fbc76c"
+    },
+    {
+      "method": "FR",
+      "epoch": 40,
+      "checkpoint": "runs\\AM1R1_FR_ferretnet_S_median3_native512_J0_s17\\checkpoints\\epoch040.pt",
+      "checkpoint_sha256": "d3e909256d9171be7ed2aaa9bf8a40ed6d8d1dd9f9cdadb9bc72293f4e8469c0",
+      "model_state_sha256": "71c732c20e45d5df16aa3cf73caecac71b9ba5d95d0a3b0575c7fbb283d20b11"
+    }
+  ],
+  "candidate_selection_changed": false
+}

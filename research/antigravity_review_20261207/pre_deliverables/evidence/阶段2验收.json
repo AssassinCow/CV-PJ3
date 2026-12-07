@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "at": "2026-12-07T19:22:29.012285+08:00",
+  "stage": 2,
+  "main_pages": 10,
+  "backup_pages": 4,
+  "main_seconds_budget": 550,
+  "main_word_budget": 1830,
+  "compressed_seconds_budget": 469,
+  "compressed_word_budget": 1560,
+  "compression_cut_words": 270,
+  "compression_cut_seconds": 81,
+  "actual_full_script_written": false,
+  "word_counts_are_budgets": true,
+  "actual_rehearsal_performed": false,
+  "speed_estimates": {
+    "195": {
+      "full_spoken_seconds": 563.0769230769231,
+      "compressed_spoken_seconds": 480.0,
+      "emergency_spoken_seconds": 464.61538461538464
+    },
+    "200": {
+      "full_spoken_seconds": 549.0,
+      "compressed_spoken_seconds": 468.0,
+      "emergency_spoken_seconds": 453.0
+    },
+    "205": {
+      "full_spoken_seconds": 535.609756097561,
+      "compressed_spoken_seconds": 456.5853658536585,
+      "emergency_spoken_seconds": 441.95121951219517
+    }
+  },
+  "all_26_claims_have_locations": true,
+  "page_checks": [
+    {
+      "page": "P1",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 39,
+      "claim_ids": [
+        "C02",
+        "C25"
+      ],
+      "source_count": 7
+    },
+    {
+      "page": "P2",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 55,
+      "claim_ids": [
+        "C01",
+        "C19",
+        "C20"
+      ],
+      "source_count": 5
+    },
+    {
+      "page": "P3",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 51,
+      "claim_ids": [
+        "C01",
+        "C25",
+        "C26"
+      ],
+      "source_count": 8
+    },
+    {
+      "page": "P4",
+      "title_characters": 19,
+      "body_characters_excluding_exhibit_labels": 59,
+      "claim_ids": [
+        "C05",
+        "C22",
+        "C25"
+      ],
+      "source_count": 7
+    },
+    {
+      "page": "P5",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 60,
+      "claim_ids": [
+        "C02",
+        "C06",
+        "C17",
+        "C25"
+      ],
+      "source_count": 8
+    },
+    {
+      "page": "P6",
+      "title_characters": 17,
+      "body_characters_excluding_exhibit_labels": 63,
+      "claim_ids": [
+        "C02",
+        "C07",
+        "C11",
+        "C22"
+      ],
+      "source_count": 9
+    },
+    {
+      "page": "P7",
+      "title_characters": 18,
+      "body_characters_excluding_exhibit_labels": 53,
+      "claim_ids": [
+        "C03",
+        "C10",
+        "C21"
+      ],
+      "source_count": 7
+    },
+    {
+      "page": "P8",
+      "title_characters": 18,
+      "body_characters_excluding_exhibit_labels": 56,
+      "claim_ids": [
+        "C14",
+        "C15",
+        "C18"
+      ],
+      "source_count": 6
+    },
+    {
+      "page": "P9",
+      "title_characters": 25,
+      "body_characters_excluding_exhibit_labels": 71,
+      "claim_ids": [
+        "C02",
+        "C05",
+        "C07",
+        "C18",
+        "C25"
+      ],
+      "source_count": 12
+    },
+    {
+      "page": "P10",
+      "title_characters": 18,
+      "body_characters_excluding_exhibit_labels": 54,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C25"
+      ],
+      "source_count": 10
+    },
+    {
+      "page": "B1",
+      "title_characters": 17,
+      "body_characters_excluding_exhibit_labels": 43,
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "source_count": 3
+    },
+    {
+      "page": "B2",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 51,
+      "claim_ids": [
+        "C04",
+        "C10",
+        "C21"
+      ],
+      "source_count": 6
+    },
+    {
+      "page": "B3",
+      "title_characters": 14,
+      "body_characters_excluding_exhibit_labels": 57,
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C18",
+        "C20",
+        "C26"
+      ],
+      "source_count": 7
+    },
+    {
+      "page": "B4",
+      "title_characters": 16,
+      "body_characters_excluding_exhibit_labels": 60,
+      "claim_ids": [
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C22",
+        "C23",
+        "C24",
+        "C25"
+      ],
+      "source_count": 17
+    }
+  ],
+  "stage1_artifacts_hash_verified": 10,
+  "original_source_hashes_reverified": 114,
+  "original_sources_unchanged": true,
+  "all_metric_sources_exist": true,
+  "pending_external_scores_remain_unknown": true,
+  "new_training_updates": 0,
+  "new_model_inference": false,
+  "test_images_opened": 0,
+  "slide_files_created": false,
+  "chart_images_created": false,
+  "visual_review_performed": false,
+  "stage3_started": false,
+  "narrative_version": "PJ3-PRE-stage2-v2-model-centered",
+  "stage_retained_models": [
+    "FI1_e31",
+    "B0_40",
+    "FS40"
+  ],
+  "final_model_id": "FS40",
+  "adjacent_page_bridges": 9,
+  "all_main_pages_have_model_anchor": true,
+  "fusion_result_in_main": false,
+  "prototype_pages": [
+    "P5",
+    "P6"
+  ],
+  "artifact_sha256": {
+    "storyboard/逐页内容合同_v2_模型主线.json": "39e2c93092d46d9b0ca1771097965160299b1fc70d2ca15b58a7cc43ef16f99a",
+    "02_逐页故事板与配速.md": "6fb920e66e8f4bbe331a3b1eeff069d9f876b00848e5d6354fafd22027a2c067",
+    "scripts/build_stage2_storyboard.py": "3e8d7b6c90abf8775b486b03e7bcebb6f344d997d4fe3d2eb9880be2f402474e",
+    "storyboard/阅读与审阅顺序.md": "a934a8575919754cc930038b010115165b2ee2497af8cfbd4511a6a25dfa897d",
+    "阶段2_模型主线修订说明.md": "8904a673cea37f5d22d6039dec0b720bb7891656d46bdd75a258d25dc901d7e6",
+    "storyboard/B3完整结果索引.csv": "0574def6c87e28f6dcf77158e60af1452e9760085a7a46f64b7979dab4ce70b9",
+    "storyboard/主片配速与压缩.csv": "4b95f053bd251286db368f5dbbf5ac2356474b73af56c36d5304bb19ad8224b6",
+    "storyboard/图表数字取值表.csv": "93189f0d65b3fd74587c9863cf22708824f73eb1f55e62550386e9236f96d029",
+    "storyboard/证据与图件任务清单.csv": "6e797748da831223ea72458741b4927080530579630ee6a71f2f0c1d674555bd",
+    "storyboard/逐页数字出处.csv": "99eb5c118d2cc69b5e82d066b6aa03d5f6310ffe2cd99e9a5be768c761e7e28a",
+    "storyboard/逐页衔接与模型落点.csv": "0f7883366a8fc501aae408938ed5f0fccdbb8c8eef5f103a9482e3c94d808bea",
+    "storyboard/阶段保留模型与剩余问题.csv": "9b92431e94743e27d2d453a4a0d737fa7f861cffe608b33a807c3be1a360e640"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "phase": "epoch_complete",
+  "epoch": 40,
+  "global_step": 7000,
+  "raw": {
+    "dev": {
+      "accuracy": 0.9608333333333333,
+      "bce": 0.1251330350225487,
+      "real_recall": 0.98,
+      "fake_recall": 0.9416666666666667,
+      "auc": 0.99465
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.97265625,
+        "bce": 0.1172973437564843,
+        "real_recall": 0.9765625,
+        "fake_recall": 0.96875,
+        "auc": 0.99444580078125
+      },
+      "JPEG85": {
+        "accuracy": 0.9609375,
+        "bce": 0.12654389759944298,
+        "real_recall": 0.96875,
+        "fake_recall": 0.953125,
+        "auc": 0.99310302734375
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.87109375,
+        "bce": 0.4160316615763415,
+        "real_recall": 0.8984375,
+        "fake_recall": 0.84375,
+        "auc": 0.94049072265625
+      }
+    },
+    "boundary_bce": 0.27128777958789224,
+    "model_state_sha256": "50599384e3b8a25d9311592c090c2ca70e08e6563868cb04d7df70f3b606c5a4",
+    "checkpoint_sha256": "4dc3da0a3f5edbf85e3d646fb15412aa68dde4f10fed0dfe0b5f51ea84a5a31f"
+  },
+  "EMA": {
+    "dev": {
+      "accuracy": 0.9675,
+      "bce": 0.10001856010483062,
+      "real_recall": 0.975,
+      "fake_recall": 0.96,
+      "auc": 0.9951166666666666
+    },
+    "conditions": {
+      "raw": {
+        "accuracy": 0.9765625,
+        "bce": 0.10054285660782401,
+        "real_recall": 0.9765625,
+        "fake_recall": 0.9765625,
+        "auc": 0.99517822265625
+      },
+      "JPEG85": {
+        "accuracy": 0.96484375,
+        "bce": 0.11682066638830799,
+        "real_recall": 0.96875,
+        "fake_recall": 0.9609375,
+        "auc": 0.99310302734375
+      },
+      "resize_075_then_JPEG85_then_restore": {
+        "accuracy": 0.8671875,
+        "bce": 0.38826275847280206,
+        "real_recall": 0.8828125,
+        "fake_recall": 0.8515625,
+        "auc": 0.9405517578125
+      }
+    },
+    "boundary_bce": 0.252541712430555,
+    "model_state_sha256": "f896280a9a267b38223661becb44749fcac5d7c9568636f304faa4f86407aa41",
+    "checkpoint_sha256": "18a8cf7452fb2ea9cfa109cacf81d8240afdb838a882cee2dc0f42811fc27739"
+  }
+}

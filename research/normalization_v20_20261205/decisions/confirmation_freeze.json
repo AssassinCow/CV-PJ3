@@ -1,0 +1,10 @@
+{
+  "route": null,
+  "fold": "F128",
+  "seed": 29,
+  "test_used": false,
+  "eligible_routes": [],
+  "priority_if_both_supported": "GN lower training view cost",
+  "runs": [],
+  "at": "2026-12-06T07:38:57.590383+08:00"
+}

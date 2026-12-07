@@ -1,0 +1,7 @@
+{
+  "state": "completed_requested31to40_continuation",
+  "epoch": 40,
+  "total_updates": 7000,
+  "new_updates": 1750,
+  "verification": "research\\continue_checkpoint_scan_v1_20261126\\training_verification.json"
+}

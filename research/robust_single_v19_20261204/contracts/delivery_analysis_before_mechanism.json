@@ -1,0 +1,23 @@
+{
+  "ordinary_single_models_only": true,
+  "threshold": 0.5,
+  "new_training": false,
+  "submission_limit": 4,
+  "selection_uses_test_distribution": false,
+  "candidate_rules": [
+    "final frozen primary at block40",
+    "same primary native-BCE role if different",
+    "same primary early-platform role if different",
+    "V18 A_NM block40 mechanism control"
+  ],
+  "audit": [
+    "roles and groups",
+    "all exposure IDs and labels",
+    "7000 update and 40 checkpoint counts",
+    "model-only checkpoint and last tensors",
+    "fresh FP32 replay on16 selection IDs",
+    "submission format and prediction hashes"
+  ],
+  "figure_smoothing": false,
+  "source_sha256": "0d9e52d479aa7e016f3b74f6f52654bf70de7da63d20fc083c76b91677333d48"
+}

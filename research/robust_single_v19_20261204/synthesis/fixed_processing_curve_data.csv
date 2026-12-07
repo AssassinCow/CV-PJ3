@@ -1,0 +1,829 @@
+﻿name,role,block,branch,family,metric,value
+F1024_A_NM_s17,select600,20,native,native,auc,0.9675888888888889
+F1024_A_NM_s17,select600,30,native,native,auc,0.969488888888889
+F1024_A_NM_s17,select600,35,native,native,auc,0.9737
+F1024_A_NM_s17,select600,40,native,native,auc,0.9725777777777778
+F1024_A_NM_s17,select600,20,native,native,balanced_accuracy,0.9033333333333333
+F1024_A_NM_s17,select600,30,native,native,balanced_accuracy,0.9199999999999999
+F1024_A_NM_s17,select600,35,native,native,balanced_accuracy,0.9299999999999999
+F1024_A_NM_s17,select600,40,native,native,balanced_accuracy,0.9283333333333333
+F1024_A_NM_s17,select600,20,native,native,bce,0.34283919647986444
+F1024_A_NM_s17,select600,30,native,native,bce,0.3222112470650094
+F1024_A_NM_s17,select600,35,native,native,bce,0.3542427214348623
+F1024_A_NM_s17,select600,40,native,native,bce,0.3865800244398644
+F1024_A_NM_s17,select600,20,native,pressure macro,auc,0.9430037037037037
+F1024_A_NM_s17,select600,30,native,pressure macro,auc,0.9386962962962963
+F1024_A_NM_s17,select600,35,native,pressure macro,auc,0.9567407407407408
+F1024_A_NM_s17,select600,40,native,pressure macro,auc,0.9548888888888888
+F1024_A_NM_s17,select600,20,native,pressure macro,balanced_accuracy,0.8322222222222222
+F1024_A_NM_s17,select600,30,native,pressure macro,balanced_accuracy,0.8166666666666665
+F1024_A_NM_s17,select600,35,native,pressure macro,balanced_accuracy,0.8372222222222222
+F1024_A_NM_s17,select600,40,native,pressure macro,balanced_accuracy,0.8394444444444445
+F1024_A_NM_s17,select600,20,native,pressure macro,bce,0.4310512182296307
+F1024_A_NM_s17,select600,30,native,pressure macro,bce,0.48162244395446335
+F1024_A_NM_s17,select600,35,native,pressure macro,bce,0.4687659155303694
+F1024_A_NM_s17,select600,40,native,pressure macro,bce,0.4741685584102451
+F1024_A_NM_s17,select600,20,native,unseen macro,auc,0.9453240740740739
+F1024_A_NM_s17,select600,30,native,unseen macro,auc,0.9344722222222223
+F1024_A_NM_s17,select600,35,native,unseen macro,auc,0.9492685185185185
+F1024_A_NM_s17,select600,40,native,unseen macro,auc,0.9457185185185185
+F1024_A_NM_s17,select600,20,native,unseen macro,balanced_accuracy,0.8547222222222223
+F1024_A_NM_s17,select600,30,native,unseen macro,balanced_accuracy,0.8408333333333333
+F1024_A_NM_s17,select600,35,native,unseen macro,balanced_accuracy,0.8475
+F1024_A_NM_s17,select600,40,native,unseen macro,balanced_accuracy,0.8449999999999999
+F1024_A_NM_s17,select600,20,native,unseen macro,bce,0.43071063224505673
+F1024_A_NM_s17,select600,30,native,unseen macro,bce,0.5108335473886404
+F1024_A_NM_s17,select600,35,native,unseen macro,bce,0.5625621835522266
+F1024_A_NM_s17,select600,40,native,unseen macro,bce,0.6026522523765429
+F1024_C_COV32_s17,select600,20,native,native,auc,0.9733666666666666
+F1024_C_COV32_s17,select600,30,native,native,auc,0.9640111111111112
+F1024_C_COV32_s17,select600,35,native,native,auc,0.9695555555555555
+F1024_C_COV32_s17,select600,40,native,native,auc,0.969011111111111
+F1024_C_COV32_s17,select600,20,native,native,balanced_accuracy,0.92
+F1024_C_COV32_s17,select600,30,native,native,balanced_accuracy,0.9266666666666666
+F1024_C_COV32_s17,select600,35,native,native,balanced_accuracy,0.9283333333333333
+F1024_C_COV32_s17,select600,40,native,native,balanced_accuracy,0.925
+F1024_C_COV32_s17,select600,20,native,native,bce,0.27567879963549013
+F1024_C_COV32_s17,select600,30,native,native,bce,0.5987992932103847
+F1024_C_COV32_s17,select600,35,native,native,bce,0.34840421768512014
+F1024_C_COV32_s17,select600,40,native,native,bce,0.4761182329558481
+F1024_C_COV32_s17,select600,20,native,pressure macro,auc,0.937162962962963
+F1024_C_COV32_s17,select600,30,native,pressure macro,auc,0.9229185185185186
+F1024_C_COV32_s17,select600,35,native,pressure macro,auc,0.9376592592592593
+F1024_C_COV32_s17,select600,40,native,pressure macro,auc,0.9405666666666667
+F1024_C_COV32_s17,select600,20,native,pressure macro,balanced_accuracy,0.8222222222222223
+F1024_C_COV32_s17,select600,30,native,pressure macro,balanced_accuracy,0.7966666666666667
+F1024_C_COV32_s17,select600,35,native,pressure macro,balanced_accuracy,0.8861111111111111
+F1024_C_COV32_s17,select600,40,native,pressure macro,balanced_accuracy,0.8866666666666667
+F1024_C_COV32_s17,select600,20,native,pressure macro,bce,0.4844970159398858
+F1024_C_COV32_s17,select600,30,native,pressure macro,bce,0.8968542733874837
+F1024_C_COV32_s17,select600,35,native,pressure macro,bce,0.47784345160207686
+F1024_C_COV32_s17,select600,40,native,pressure macro,bce,0.496561377032924
+F1024_C_COV32_s17,select600,20,native,unseen macro,auc,0.9451333333333333
+F1024_C_COV32_s17,select600,30,native,unseen macro,auc,0.9385500000000001
+F1024_C_COV32_s17,select600,35,native,unseen macro,auc,0.9469592592592592
+F1024_C_COV32_s17,select600,40,native,unseen macro,auc,0.9476166666666668
+F1024_C_COV32_s17,select600,20,native,unseen macro,balanced_accuracy,0.867222222222222
+F1024_C_COV32_s17,select600,30,native,unseen macro,balanced_accuracy,0.8125
+F1024_C_COV32_s17,select600,35,native,unseen macro,balanced_accuracy,0.8680555555555557
+F1024_C_COV32_s17,select600,40,native,unseen macro,balanced_accuracy,0.87
+F1024_C_COV32_s17,select600,20,native,unseen macro,bce,0.4888749981743272
+F1024_C_COV32_s17,select600,30,native,unseen macro,bce,1.1281722717565634
+F1024_C_COV32_s17,select600,35,native,unseen macro,bce,0.6454764413232348
+F1024_C_COV32_s17,select600,40,native,unseen macro,bce,0.7360618666907555
+F1024_C_GAP32_s17,select600,20,native,native,auc,0.9656888888888889
+F1024_C_GAP32_s17,select600,30,native,native,auc,0.9674777777777777
+F1024_C_GAP32_s17,select600,35,native,native,auc,0.9698333333333334
+F1024_C_GAP32_s17,select600,40,native,native,auc,0.9683555555555555
+F1024_C_GAP32_s17,select600,20,native,native,balanced_accuracy,0.92
+F1024_C_GAP32_s17,select600,30,native,native,balanced_accuracy,0.9216666666666666
+F1024_C_GAP32_s17,select600,35,native,native,balanced_accuracy,0.925
+F1024_C_GAP32_s17,select600,40,native,native,balanced_accuracy,0.925
+F1024_C_GAP32_s17,select600,20,native,native,bce,0.449939669514614
+F1024_C_GAP32_s17,select600,30,native,native,bce,0.394216325038207
+F1024_C_GAP32_s17,select600,35,native,native,bce,0.42679757836109206
+F1024_C_GAP32_s17,select600,40,native,native,bce,0.4038662554977371
+F1024_C_GAP32_s17,select600,20,native,pressure macro,auc,0.9303592592592592
+F1024_C_GAP32_s17,select600,30,native,pressure macro,auc,0.9327814814814817
+F1024_C_GAP32_s17,select600,35,native,pressure macro,auc,0.9369555555555555
+F1024_C_GAP32_s17,select600,40,native,pressure macro,auc,0.9426814814814816
+F1024_C_GAP32_s17,select600,20,native,pressure macro,balanced_accuracy,0.8594444444444443
+F1024_C_GAP32_s17,select600,30,native,pressure macro,balanced_accuracy,0.8122222222222222
+F1024_C_GAP32_s17,select600,35,native,pressure macro,balanced_accuracy,0.8222222222222223
+F1024_C_GAP32_s17,select600,40,native,pressure macro,balanced_accuracy,0.8861111111111111
+F1024_C_GAP32_s17,select600,20,native,pressure macro,bce,0.43443218436012687
+F1024_C_GAP32_s17,select600,30,native,pressure macro,bce,0.7076268630113187
+F1024_C_GAP32_s17,select600,35,native,pressure macro,bce,0.7415169299817791
+F1024_C_GAP32_s17,select600,40,native,pressure macro,bce,0.46562363513555677
+F1024_C_GAP32_s17,select600,20,native,unseen macro,auc,0.93715
+F1024_C_GAP32_s17,select600,30,native,unseen macro,auc,0.9430592592592593
+F1024_C_GAP32_s17,select600,35,native,unseen macro,auc,0.946037037037037
+F1024_C_GAP32_s17,select600,40,native,unseen macro,auc,0.9485722222222223
+F1024_C_GAP32_s17,select600,20,native,unseen macro,balanced_accuracy,0.8369444444444444
+F1024_C_GAP32_s17,select600,30,native,unseen macro,balanced_accuracy,0.8380555555555557
+F1024_C_GAP32_s17,select600,35,native,unseen macro,balanced_accuracy,0.8483333333333333
+F1024_C_GAP32_s17,select600,40,native,unseen macro,balanced_accuracy,0.88
+F1024_C_GAP32_s17,select600,20,native,unseen macro,bce,0.6677886432731933
+F1024_C_GAP32_s17,select600,30,native,unseen macro,bce,0.7385288328216478
+F1024_C_GAP32_s17,select600,35,native,unseen macro,bce,0.7658153926926863
+F1024_C_GAP32_s17,select600,40,native,unseen macro,bce,0.6033695886954206
+F1024_H_MIX_s17,select600,20,native,native,auc,0.9696777777777779
+F1024_H_MIX_s17,select600,30,native,native,auc,0.9611222222222222
+F1024_H_MIX_s17,select600,35,native,native,auc,0.9624999999999999
+F1024_H_MIX_s17,select600,40,native,native,auc,0.9649333333333333
+F1024_H_MIX_s17,select600,20,native,native,balanced_accuracy,0.9199999999999999
+F1024_H_MIX_s17,select600,30,native,native,balanced_accuracy,0.9233333333333333
+F1024_H_MIX_s17,select600,35,native,native,balanced_accuracy,0.9266666666666667
+F1024_H_MIX_s17,select600,40,native,native,balanced_accuracy,0.9216666666666666
+F1024_H_MIX_s17,select600,20,native,native,bce,0.34126815378723435
+F1024_H_MIX_s17,select600,30,native,native,bce,0.384414139252195
+F1024_H_MIX_s17,select600,35,native,native,bce,0.4754609792011594
+F1024_H_MIX_s17,select600,40,native,native,bce,0.4834537822205298
+F1024_H_MIX_s17,select600,20,native,pressure macro,auc,0.9371703703703703
+F1024_H_MIX_s17,select600,30,native,pressure macro,auc,0.9243111111111112
+F1024_H_MIX_s17,select600,35,native,pressure macro,auc,0.936837037037037
+F1024_H_MIX_s17,select600,40,native,pressure macro,auc,0.9409925925925927
+F1024_H_MIX_s17,select600,20,native,pressure macro,balanced_accuracy,0.8572222222222221
+F1024_H_MIX_s17,select600,30,native,pressure macro,balanced_accuracy,0.8516666666666666
+F1024_H_MIX_s17,select600,35,native,pressure macro,balanced_accuracy,0.826111111111111
+F1024_H_MIX_s17,select600,40,native,pressure macro,balanced_accuracy,0.8794444444444446
+F1024_H_MIX_s17,select600,20,native,pressure macro,bce,0.3971712710460306
+F1024_H_MIX_s17,select600,30,native,pressure macro,bce,0.5720076766390488
+F1024_H_MIX_s17,select600,35,native,pressure macro,bce,0.7517159528507024
+F1024_H_MIX_s17,select600,40,native,pressure macro,bce,0.5236432165795234
+F1024_H_MIX_s17,select600,20,native,unseen macro,auc,0.9448796296296297
+F1024_H_MIX_s17,select600,30,native,unseen macro,auc,0.9406296296296296
+F1024_H_MIX_s17,select600,35,native,unseen macro,auc,0.9440925925925927
+F1024_H_MIX_s17,select600,40,native,unseen macro,auc,0.9465814814814815
+F1024_H_MIX_s17,select600,20,native,unseen macro,balanced_accuracy,0.8650000000000001
+F1024_H_MIX_s17,select600,30,native,unseen macro,balanced_accuracy,0.8541666666666666
+F1024_H_MIX_s17,select600,35,native,unseen macro,balanced_accuracy,0.8386111111111112
+F1024_H_MIX_s17,select600,40,native,unseen macro,balanced_accuracy,0.8702777777777779
+F1024_H_MIX_s17,select600,20,native,unseen macro,bce,0.515589370083545
+F1024_H_MIX_s17,select600,30,native,unseen macro,bce,0.6608283394843912
+F1024_H_MIX_s17,select600,35,native,unseen macro,bce,0.8657895432558926
+F1024_H_MIX_s17,select600,40,native,unseen macro,bce,0.7188969789815031
+F1024_H_MS_s17,select600,20,native,native,auc,0.9670888888888889
+F1024_H_MS_s17,select600,30,native,native,auc,0.9640222222222222
+F1024_H_MS_s17,select600,35,native,native,auc,0.9695666666666666
+F1024_H_MS_s17,select600,40,native,native,auc,0.9685111111111111
+F1024_H_MS_s17,select600,20,native,native,balanced_accuracy,0.9216666666666666
+F1024_H_MS_s17,select600,30,native,native,balanced_accuracy,0.9183333333333333
+F1024_H_MS_s17,select600,35,native,native,balanced_accuracy,0.9199999999999999
+F1024_H_MS_s17,select600,40,native,native,balanced_accuracy,0.9199999999999999
+F1024_H_MS_s17,select600,20,native,native,bce,0.44412898419365177
+F1024_H_MS_s17,select600,30,native,native,bce,0.5168285828109604
+F1024_H_MS_s17,select600,35,native,native,bce,0.48809875265433156
+F1024_H_MS_s17,select600,40,native,native,bce,0.39246289727684047
+F1024_H_MS_s17,select600,20,native,pressure macro,auc,0.9379333333333334
+F1024_H_MS_s17,select600,30,native,pressure macro,auc,0.9307629629629629
+F1024_H_MS_s17,select600,35,native,pressure macro,auc,0.9393148148148148
+F1024_H_MS_s17,select600,40,native,pressure macro,auc,0.9445185185185184
+F1024_H_MS_s17,select600,20,native,pressure macro,balanced_accuracy,0.8727777777777778
+F1024_H_MS_s17,select600,30,native,pressure macro,balanced_accuracy,0.7788888888888889
+F1024_H_MS_s17,select600,35,native,pressure macro,balanced_accuracy,0.805
+F1024_H_MS_s17,select600,40,native,pressure macro,balanced_accuracy,0.8827777777777778
+F1024_H_MS_s17,select600,20,native,pressure macro,bce,0.4035572496955324
+F1024_H_MS_s17,select600,30,native,pressure macro,bce,0.9184861848798432
+F1024_H_MS_s17,select600,35,native,pressure macro,bce,0.9678468211067824
+F1024_H_MS_s17,select600,40,native,pressure macro,bce,0.45266599042651096
+F1024_H_MS_s17,select600,20,native,unseen macro,auc,0.9402666666666666
+F1024_H_MS_s17,select600,30,native,unseen macro,auc,0.9410481481481483
+F1024_H_MS_s17,select600,35,native,unseen macro,auc,0.9463425925925925
+F1024_H_MS_s17,select600,40,native,unseen macro,auc,0.9482296296296298
+F1024_H_MS_s17,select600,20,native,unseen macro,balanced_accuracy,0.8483333333333333
+F1024_H_MS_s17,select600,30,native,unseen macro,balanced_accuracy,0.8025000000000001
+F1024_H_MS_s17,select600,35,native,unseen macro,balanced_accuracy,0.8366666666666668
+F1024_H_MS_s17,select600,40,native,unseen macro,balanced_accuracy,0.8808333333333334
+F1024_H_MS_s17,select600,20,native,unseen macro,bce,0.6523739483895186
+F1024_H_MS_s17,select600,30,native,unseen macro,bce,0.9693323740564589
+F1024_H_MS_s17,select600,35,native,unseen macro,bce,0.960454316019947
+F1024_H_MS_s17,select600,40,native,unseen macro,bce,0.581176084097788
+F1024_P00_s17,select600,20,native,native,auc,0.9696333333333332
+F1024_P00_s17,select600,30,native,native,auc,0.9629777777777778
+F1024_P00_s17,select600,35,native,native,auc,0.9697444444444446
+F1024_P00_s17,select600,40,native,native,auc,0.9665555555555556
+F1024_P00_s17,select600,20,native,native,balanced_accuracy,0.9199999999999999
+F1024_P00_s17,select600,30,native,native,balanced_accuracy,0.9299999999999999
+F1024_P00_s17,select600,35,native,native,balanced_accuracy,0.925
+F1024_P00_s17,select600,40,native,native,balanced_accuracy,0.9216666666666666
+F1024_P00_s17,select600,20,native,native,bce,0.3302576548044619
+F1024_P00_s17,select600,30,native,native,bce,0.6232003434467268
+F1024_P00_s17,select600,35,native,native,bce,0.40925056740692367
+F1024_P00_s17,select600,40,native,native,bce,0.4708288594318852
+F1024_P00_s17,select600,20,native,pressure macro,auc,0.9330333333333334
+F1024_P00_s17,select600,30,native,pressure macro,auc,0.928925925925926
+F1024_P00_s17,select600,35,native,pressure macro,auc,0.9435925925925925
+F1024_P00_s17,select600,40,native,pressure macro,auc,0.9419666666666666
+F1024_P00_s17,select600,20,native,pressure macro,balanced_accuracy,0.8516666666666667
+F1024_P00_s17,select600,30,native,pressure macro,balanced_accuracy,0.7672222222222222
+F1024_P00_s17,select600,35,native,pressure macro,balanced_accuracy,0.8261111111111111
+F1024_P00_s17,select600,40,native,pressure macro,balanced_accuracy,0.8616666666666667
+F1024_P00_s17,select600,20,native,pressure macro,bce,0.47770754724159153
+F1024_P00_s17,select600,30,native,pressure macro,bce,1.1189115900613633
+F1024_P00_s17,select600,35,native,pressure macro,bce,0.804894648550235
+F1024_P00_s17,select600,40,native,pressure macro,bce,0.6673163214735839
+F1024_P00_s17,select600,20,native,unseen macro,auc,0.9445555555555556
+F1024_P00_s17,select600,30,native,unseen macro,auc,0.9382740740740743
+F1024_P00_s17,select600,35,native,unseen macro,auc,0.9466296296296296
+F1024_P00_s17,select600,40,native,unseen macro,auc,0.9464166666666666
+F1024_P00_s17,select600,20,native,unseen macro,balanced_accuracy,0.8580555555555556
+F1024_P00_s17,select600,30,native,unseen macro,balanced_accuracy,0.8055555555555555
+F1024_P00_s17,select600,35,native,unseen macro,balanced_accuracy,0.8486111111111111
+F1024_P00_s17,select600,40,native,unseen macro,balanced_accuracy,0.8677777777777779
+F1024_P00_s17,select600,20,native,unseen macro,bce,0.5894383243005513
+F1024_P00_s17,select600,30,native,unseen macro,bce,1.2011103962934186
+F1024_P00_s17,select600,35,native,unseen macro,bce,0.7925118159677761
+F1024_P00_s17,select600,40,native,unseen macro,bce,0.7752777332998252
+F1024_P01_s17,select600,20,native,native,auc,0.9718333333333333
+F1024_P01_s17,select600,30,native,native,auc,0.966011111111111
+F1024_P01_s17,select600,35,native,native,auc,0.9715111111111111
+F1024_P01_s17,select600,40,native,native,auc,0.9676444444444443
+F1024_P01_s17,select600,20,native,native,balanced_accuracy,0.9199999999999999
+F1024_P01_s17,select600,30,native,native,balanced_accuracy,0.925
+F1024_P01_s17,select600,35,native,native,balanced_accuracy,0.9366666666666668
+F1024_P01_s17,select600,40,native,native,balanced_accuracy,0.9316666666666666
+F1024_P01_s17,select600,20,native,native,bce,0.3897381127624133
+F1024_P01_s17,select600,30,native,native,bce,1.015903877524534
+F1024_P01_s17,select600,35,native,native,bce,0.7063484588005767
+F1024_P01_s17,select600,40,native,native,bce,0.8253223044523943
+F1024_P01_s17,select600,20,native,pressure macro,auc,0.9243259259259259
+F1024_P01_s17,select600,30,native,pressure macro,auc,0.9137333333333334
+F1024_P01_s17,select600,35,native,pressure macro,auc,0.9372518518518519
+F1024_P01_s17,select600,40,native,pressure macro,auc,0.9334222222222222
+F1024_P01_s17,select600,20,native,pressure macro,balanced_accuracy,0.8361111111111111
+F1024_P01_s17,select600,30,native,pressure macro,balanced_accuracy,0.6216666666666667
+F1024_P01_s17,select600,35,native,pressure macro,balanced_accuracy,0.7188888888888888
+F1024_P01_s17,select600,40,native,pressure macro,balanced_accuracy,0.7533333333333333
+F1024_P01_s17,select600,20,native,pressure macro,bce,0.6567760084005975
+F1024_P01_s17,select600,30,native,pressure macro,bce,3.0692809267636303
+F1024_P01_s17,select600,35,native,pressure macro,bce,1.7904412677345611
+F1024_P01_s17,select600,40,native,pressure macro,bce,1.6152410184453405
+F1024_P01_s17,select600,20,native,unseen macro,auc,0.9395388888888889
+F1024_P01_s17,select600,30,native,unseen macro,auc,0.932625925925926
+F1024_P01_s17,select600,35,native,unseen macro,auc,0.944387037037037
+F1024_P01_s17,select600,40,native,unseen macro,auc,0.9424759259259258
+F1024_P01_s17,select600,20,native,unseen macro,balanced_accuracy,0.8377777777777777
+F1024_P01_s17,select600,30,native,unseen macro,balanced_accuracy,0.6677777777777778
+F1024_P01_s17,select600,35,native,unseen macro,balanced_accuracy,0.7691666666666666
+F1024_P01_s17,select600,40,native,unseen macro,balanced_accuracy,0.7705555555555557
+F1024_P01_s17,select600,20,native,unseen macro,bce,0.790095062901386
+F1024_P01_s17,select600,30,native,unseen macro,bce,2.8407761927142197
+F1024_P01_s17,select600,35,native,unseen macro,bce,1.6467182053251423
+F1024_P01_s17,select600,40,native,unseen macro,bce,1.7270054694105268
+F1024_P01_s17,select600,20,encoded,native,auc,0.968622222222222
+F1024_P01_s17,select600,30,encoded,native,auc,0.9664555555555555
+F1024_P01_s17,select600,35,encoded,native,auc,0.9694333333333334
+F1024_P01_s17,select600,40,encoded,native,auc,0.9671666666666666
+F1024_P01_s17,select600,20,encoded,native,balanced_accuracy,0.8833333333333333
+F1024_P01_s17,select600,30,encoded,native,balanced_accuracy,0.9316666666666666
+F1024_P01_s17,select600,35,encoded,native,balanced_accuracy,0.915
+F1024_P01_s17,select600,40,encoded,native,balanced_accuracy,0.915
+F1024_P01_s17,select600,20,encoded,native,bce,0.3677656554043742
+F1024_P01_s17,select600,30,encoded,native,bce,0.5551592311969684
+F1024_P01_s17,select600,35,encoded,native,bce,0.32345884105638656
+F1024_P01_s17,select600,40,encoded,native,bce,0.3957744330935047
+F1024_P01_s17,select600,20,encoded,pressure macro,auc,0.934774074074074
+F1024_P01_s17,select600,30,encoded,pressure macro,auc,0.9305444444444445
+F1024_P01_s17,select600,35,encoded,pressure macro,auc,0.9431444444444445
+F1024_P01_s17,select600,40,encoded,pressure macro,auc,0.9436814814814815
+F1024_P01_s17,select600,20,encoded,pressure macro,balanced_accuracy,0.8455555555555555
+F1024_P01_s17,select600,30,encoded,pressure macro,balanced_accuracy,0.7855555555555555
+F1024_P01_s17,select600,35,encoded,pressure macro,balanced_accuracy,0.8733333333333334
+F1024_P01_s17,select600,40,encoded,pressure macro,balanced_accuracy,0.8799999999999999
+F1024_P01_s17,select600,20,encoded,pressure macro,bce,0.48900178213167284
+F1024_P01_s17,select600,30,encoded,pressure macro,bce,1.0158051966026729
+F1024_P01_s17,select600,35,encoded,pressure macro,bce,0.5376132030383407
+F1024_P01_s17,select600,40,encoded,pressure macro,bce,0.5305920132388002
+F1024_P01_s17,select600,20,encoded,unseen macro,auc,0.9432648148148148
+F1024_P01_s17,select600,30,encoded,unseen macro,auc,0.9407925925925924
+F1024_P01_s17,select600,35,encoded,unseen macro,auc,0.9458333333333334
+F1024_P01_s17,select600,40,encoded,unseen macro,auc,0.9472722222222222
+F1024_P01_s17,select600,20,encoded,unseen macro,balanced_accuracy,0.8638888888888889
+F1024_P01_s17,select600,30,encoded,unseen macro,balanced_accuracy,0.8216666666666667
+F1024_P01_s17,select600,35,encoded,unseen macro,balanced_accuracy,0.876111111111111
+F1024_P01_s17,select600,40,encoded,unseen macro,balanced_accuracy,0.880277777777778
+F1024_P01_s17,select600,20,encoded,unseen macro,bce,0.561594672741974
+F1024_P01_s17,select600,30,encoded,unseen macro,bce,1.04017312011972
+F1024_P01_s17,select600,35,encoded,unseen macro,bce,0.6074574518585205
+F1024_P01_s17,select600,40,encoded,unseen macro,bce,0.6650801700299244
+F1024_P10_s17,select600,20,native,native,auc,0.9681111111111113
+F1024_P10_s17,select600,30,native,native,auc,0.9608555555555556
+F1024_P10_s17,select600,35,native,native,auc,0.9692777777777778
+F1024_P10_s17,select600,40,native,native,auc,0.9659333333333333
+F1024_P10_s17,select600,20,native,native,balanced_accuracy,0.9083333333333333
+F1024_P10_s17,select600,30,native,native,balanced_accuracy,0.9183333333333333
+F1024_P10_s17,select600,35,native,native,balanced_accuracy,0.9233333333333333
+F1024_P10_s17,select600,40,native,native,balanced_accuracy,0.9166666666666666
+F1024_P10_s17,select600,20,native,native,bce,0.34003632638950365
+F1024_P10_s17,select600,30,native,native,bce,0.40885857299986045
+F1024_P10_s17,select600,35,native,native,bce,0.42658592928182043
+F1024_P10_s17,select600,40,native,native,bce,0.46708665115039993
+F1024_P10_s17,select600,20,native,pressure macro,auc,0.9329222222222223
+F1024_P10_s17,select600,30,native,pressure macro,auc,0.9249888888888887
+F1024_P10_s17,select600,35,native,pressure macro,auc,0.9430148148148149
+F1024_P10_s17,select600,40,native,pressure macro,auc,0.9405777777777778
+F1024_P10_s17,select600,20,native,pressure macro,balanced_accuracy,0.8561111111111112
+F1024_P10_s17,select600,30,native,pressure macro,balanced_accuracy,0.8322222222222222
+F1024_P10_s17,select600,35,native,pressure macro,balanced_accuracy,0.8272222222222222
+F1024_P10_s17,select600,40,native,pressure macro,balanced_accuracy,0.8566666666666668
+F1024_P10_s17,select600,20,native,pressure macro,bce,0.4819800500301297
+F1024_P10_s17,select600,30,native,pressure macro,bce,0.6525679289537479
+F1024_P10_s17,select600,35,native,pressure macro,bce,0.8224641121080442
+F1024_P10_s17,select600,40,native,pressure macro,bce,0.7178116608884207
+F1024_P10_s17,select600,20,native,unseen macro,auc,0.9440962962962963
+F1024_P10_s17,select600,30,native,unseen macro,auc,0.9364537037037036
+F1024_P10_s17,select600,35,native,unseen macro,auc,0.9464092592592591
+F1024_P10_s17,select600,40,native,unseen macro,auc,0.9455759259259259
+F1024_P10_s17,select600,20,native,unseen macro,balanced_accuracy,0.8619444444444445
+F1024_P10_s17,select600,30,native,unseen macro,balanced_accuracy,0.8488888888888889
+F1024_P10_s17,select600,35,native,unseen macro,balanced_accuracy,0.8477777777777779
+F1024_P10_s17,select600,40,native,unseen macro,balanced_accuracy,0.8641666666666667
+F1024_P10_s17,select600,20,native,unseen macro,bce,0.5648727734809218
+F1024_P10_s17,select600,30,native,unseen macro,bce,0.7179387037230335
+F1024_P10_s17,select600,35,native,unseen macro,bce,0.8146478914427062
+F1024_P10_s17,select600,40,native,unseen macro,bce,0.791330097889313
+F1024_P11_s17,select600,20,native,native,auc,0.9704777777777777
+F1024_P11_s17,select600,30,native,native,auc,0.9656222222222223
+F1024_P11_s17,select600,35,native,native,auc,0.9701666666666666
+F1024_P11_s17,select600,40,native,native,auc,0.9661444444444445
+F1024_P11_s17,select600,20,native,native,balanced_accuracy,0.9216666666666666
+F1024_P11_s17,select600,30,native,native,balanced_accuracy,0.9166666666666667
+F1024_P11_s17,select600,35,native,native,balanced_accuracy,0.935
+F1024_P11_s17,select600,40,native,native,balanced_accuracy,0.9316666666666666
+F1024_P11_s17,select600,20,native,native,bce,0.37449471432365994
+F1024_P11_s17,select600,30,native,native,bce,1.0621081032015485
+F1024_P11_s17,select600,35,native,native,bce,0.7001343356156352
+F1024_P11_s17,select600,40,native,native,bce,0.8057381285744465
+F1024_P11_s17,select600,20,native,pressure macro,auc,0.9240037037037037
+F1024_P11_s17,select600,30,native,pressure macro,auc,0.9118037037037038
+F1024_P11_s17,select600,35,native,pressure macro,auc,0.9351185185185186
+F1024_P11_s17,select600,40,native,pressure macro,auc,0.9324666666666667
+F1024_P11_s17,select600,20,native,pressure macro,balanced_accuracy,0.8449999999999999
+F1024_P11_s17,select600,30,native,pressure macro,balanced_accuracy,0.6077777777777778
+F1024_P11_s17,select600,35,native,pressure macro,balanced_accuracy,0.7377777777777778
+F1024_P11_s17,select600,40,native,pressure macro,balanced_accuracy,0.765
+F1024_P11_s17,select600,20,native,pressure macro,bce,0.5727275326971643
+F1024_P11_s17,select600,30,native,pressure macro,bce,3.2733939671745085
+F1024_P11_s17,select600,35,native,pressure macro,bce,1.693740387518848
+F1024_P11_s17,select600,40,native,pressure macro,bce,1.4594517962106563
+F1024_P11_s17,select600,20,native,unseen macro,auc,0.9378962962962962
+F1024_P11_s17,select600,30,native,unseen macro,auc,0.9320407407407408
+F1024_P11_s17,select600,35,native,unseen macro,auc,0.9431759259259258
+F1024_P11_s17,select600,40,native,unseen macro,auc,0.9418111111111113
+F1024_P11_s17,select600,20,native,unseen macro,balanced_accuracy,0.8466666666666667
+F1024_P11_s17,select600,30,native,unseen macro,balanced_accuracy,0.648888888888889
+F1024_P11_s17,select600,35,native,unseen macro,balanced_accuracy,0.77
+F1024_P11_s17,select600,40,native,unseen macro,balanced_accuracy,0.778888888888889
+F1024_P11_s17,select600,20,native,unseen macro,bce,0.7061761517758752
+F1024_P11_s17,select600,30,native,unseen macro,bce,3.053996420110282
+F1024_P11_s17,select600,35,native,unseen macro,bce,1.6244019788244521
+F1024_P11_s17,select600,40,native,unseen macro,bce,1.6316840327434068
+F1024_P11_s17,select600,20,encoded,native,auc,0.9668333333333333
+F1024_P11_s17,select600,30,encoded,native,auc,0.9661222222222221
+F1024_P11_s17,select600,35,encoded,native,auc,0.9679444444444445
+F1024_P11_s17,select600,40,encoded,native,auc,0.966211111111111
+F1024_P11_s17,select600,20,encoded,native,balanced_accuracy,0.8733333333333333
+F1024_P11_s17,select600,30,encoded,native,balanced_accuracy,0.9316666666666666
+F1024_P11_s17,select600,35,encoded,native,balanced_accuracy,0.9183333333333333
+F1024_P11_s17,select600,40,encoded,native,balanced_accuracy,0.9133333333333333
+F1024_P11_s17,select600,20,encoded,native,bce,0.4023859819745949
+F1024_P11_s17,select600,30,encoded,native,bce,0.5984743050532761
+F1024_P11_s17,select600,35,encoded,native,bce,0.3294622533937043
+F1024_P11_s17,select600,40,encoded,native,bce,0.3974734147274884
+F1024_P11_s17,select600,20,encoded,pressure macro,auc,0.9320555555555555
+F1024_P11_s17,select600,30,encoded,pressure macro,auc,0.9300370370370371
+F1024_P11_s17,select600,35,encoded,pressure macro,auc,0.9421185185185186
+F1024_P11_s17,select600,40,encoded,pressure macro,auc,0.9425814814814815
+F1024_P11_s17,select600,20,encoded,pressure macro,balanced_accuracy,0.813888888888889
+F1024_P11_s17,select600,30,encoded,pressure macro,balanced_accuracy,0.7561111111111111
+F1024_P11_s17,select600,35,encoded,pressure macro,balanced_accuracy,0.8811111111111112
+F1024_P11_s17,select600,40,encoded,pressure macro,balanced_accuracy,0.8822222222222221
+F1024_P11_s17,select600,20,encoded,pressure macro,bce,0.5550075443254925
+F1024_P11_s17,select600,30,encoded,pressure macro,bce,1.1775118277133652
+F1024_P11_s17,select600,35,encoded,pressure macro,bce,0.5121067973669865
+F1024_P11_s17,select600,40,encoded,pressure macro,bce,0.48529349627441337
+F1024_P11_s17,select600,20,encoded,unseen macro,auc,0.94225
+F1024_P11_s17,select600,30,encoded,unseen macro,auc,0.9412537037037035
+F1024_P11_s17,select600,35,encoded,unseen macro,auc,0.9450796296296299
+F1024_P11_s17,select600,40,encoded,unseen macro,auc,0.9465222222222223
+F1024_P11_s17,select600,20,encoded,unseen macro,balanced_accuracy,0.8602777777777778
+F1024_P11_s17,select600,30,encoded,unseen macro,balanced_accuracy,0.8052777777777779
+F1024_P11_s17,select600,35,encoded,unseen macro,balanced_accuracy,0.873888888888889
+F1024_P11_s17,select600,40,encoded,unseen macro,balanced_accuracy,0.8808333333333332
+F1024_P11_s17,select600,20,encoded,unseen macro,bce,0.5573506992633049
+F1024_P11_s17,select600,30,encoded,unseen macro,bce,1.169507301122221
+F1024_P11_s17,select600,35,encoded,unseen macro,bce,0.609304880717482
+F1024_P11_s17,select600,40,encoded,unseen macro,bce,0.6464485183759269
+F128_CANDIDATE_s17,select600,20,native,native,auc,0.9809111111111112
+F128_CANDIDATE_s17,select600,30,native,native,auc,0.9570000000000001
+F128_CANDIDATE_s17,select600,35,native,native,auc,0.9649666666666666
+F128_CANDIDATE_s17,select600,40,native,native,auc,0.9549
+F128_CANDIDATE_s17,select600,20,native,native,balanced_accuracy,0.9199999999999999
+F128_CANDIDATE_s17,select600,30,native,native,balanced_accuracy,0.9166666666666667
+F128_CANDIDATE_s17,select600,35,native,native,balanced_accuracy,0.925
+F128_CANDIDATE_s17,select600,40,native,native,balanced_accuracy,0.8466666666666667
+F128_CANDIDATE_s17,select600,20,native,native,bce,0.24859200095267014
+F128_CANDIDATE_s17,select600,30,native,native,bce,0.37712904738820946
+F128_CANDIDATE_s17,select600,35,native,native,bce,0.37496123161495754
+F128_CANDIDATE_s17,select600,40,native,native,bce,0.5659691963737375
+F128_CANDIDATE_s17,select600,20,native,pressure macro,auc,0.9252592592592591
+F128_CANDIDATE_s17,select600,30,native,pressure macro,auc,0.9229481481481482
+F128_CANDIDATE_s17,select600,35,native,pressure macro,auc,0.9202296296296297
+F128_CANDIDATE_s17,select600,40,native,pressure macro,auc,0.9039666666666667
+F128_CANDIDATE_s17,select600,20,native,pressure macro,balanced_accuracy,0.7627777777777777
+F128_CANDIDATE_s17,select600,30,native,pressure macro,balanced_accuracy,0.7105555555555556
+F128_CANDIDATE_s17,select600,35,native,pressure macro,balanced_accuracy,0.7805555555555556
+F128_CANDIDATE_s17,select600,40,native,pressure macro,balanced_accuracy,0.831111111111111
+F128_CANDIDATE_s17,select600,20,native,pressure macro,bce,0.6713336223705767
+F128_CANDIDATE_s17,select600,30,native,pressure macro,bce,0.9870463180245316
+F128_CANDIDATE_s17,select600,35,native,pressure macro,bce,0.849606565984716
+F128_CANDIDATE_s17,select600,40,native,pressure macro,bce,0.5849993551675271
+F128_CANDIDATE_s17,select600,20,native,unseen macro,auc,0.9432685185185185
+F128_CANDIDATE_s17,select600,30,native,unseen macro,auc,0.9366518518518517
+F128_CANDIDATE_s17,select600,35,native,unseen macro,auc,0.9404796296296296
+F128_CANDIDATE_s17,select600,40,native,unseen macro,auc,0.9207296296296296
+F128_CANDIDATE_s17,select600,20,native,unseen macro,balanced_accuracy,0.8147222222222222
+F128_CANDIDATE_s17,select600,30,native,unseen macro,balanced_accuracy,0.8247222222222222
+F128_CANDIDATE_s17,select600,35,native,unseen macro,balanced_accuracy,0.8538888888888888
+F128_CANDIDATE_s17,select600,40,native,unseen macro,balanced_accuracy,0.8083333333333335
+F128_CANDIDATE_s17,select600,20,native,unseen macro,bce,0.5564107598535116
+F128_CANDIDATE_s17,select600,30,native,unseen macro,bce,0.5524679874819586
+F128_CANDIDATE_s17,select600,35,native,unseen macro,bce,0.5359846035550554
+F128_CANDIDATE_s17,select600,40,native,unseen macro,bce,0.7478802621189287
+F128_FS_s17,select600,20,native,native,auc,0.9751777777777777
+F128_FS_s17,select600,30,native,native,auc,0.9575666666666668
+F128_FS_s17,select600,35,native,native,auc,0.9677
+F128_FS_s17,select600,40,native,native,auc,0.9572777777777778
+F128_FS_s17,select600,20,native,native,balanced_accuracy,0.9183333333333333
+F128_FS_s17,select600,30,native,native,balanced_accuracy,0.9166666666666667
+F128_FS_s17,select600,35,native,native,balanced_accuracy,0.935
+F128_FS_s17,select600,40,native,native,balanced_accuracy,0.8816666666666666
+F128_FS_s17,select600,20,native,native,bce,0.2767507288429912
+F128_FS_s17,select600,30,native,native,bce,0.43541946777235513
+F128_FS_s17,select600,35,native,native,bce,0.3597754244664407
+F128_FS_s17,select600,40,native,native,bce,0.4290850920303826
+F128_FS_s17,select600,20,native,pressure macro,auc,0.9243740740740741
+F128_FS_s17,select600,30,native,pressure macro,auc,0.8997222222222222
+F128_FS_s17,select600,35,native,pressure macro,auc,0.9221592592592591
+F128_FS_s17,select600,40,native,pressure macro,auc,0.8939555555555557
+F128_FS_s17,select600,20,native,pressure macro,balanced_accuracy,0.7772222222222221
+F128_FS_s17,select600,30,native,pressure macro,balanced_accuracy,0.7344444444444443
+F128_FS_s17,select600,35,native,pressure macro,balanced_accuracy,0.813888888888889
+F128_FS_s17,select600,40,native,pressure macro,balanced_accuracy,0.8116666666666666
+F128_FS_s17,select600,20,native,pressure macro,bce,0.6021715684779151
+F128_FS_s17,select600,30,native,pressure macro,bce,0.9867792484445773
+F128_FS_s17,select600,35,native,pressure macro,bce,0.6926964116899968
+F128_FS_s17,select600,40,native,pressure macro,bce,0.5905814460904977
+F128_FS_s17,select600,20,native,unseen macro,auc,0.9424018518518519
+F128_FS_s17,select600,30,native,unseen macro,auc,0.9315333333333334
+F128_FS_s17,select600,35,native,unseen macro,auc,0.9417203703703704
+F128_FS_s17,select600,40,native,unseen macro,auc,0.9232537037037037
+F128_FS_s17,select600,20,native,unseen macro,balanced_accuracy,0.8272222222222222
+F128_FS_s17,select600,30,native,unseen macro,balanced_accuracy,0.8047222222222222
+F128_FS_s17,select600,35,native,unseen macro,balanced_accuracy,0.8508333333333332
+F128_FS_s17,select600,40,native,unseen macro,balanced_accuracy,0.8269444444444444
+F128_FS_s17,select600,20,native,unseen macro,bce,0.5299254409499724
+F128_FS_s17,select600,30,native,unseen macro,bce,0.6478676090479447
+F128_FS_s17,select600,35,native,unseen macro,bce,0.5328051907338625
+F128_FS_s17,select600,40,native,unseen macro,bce,0.628732463400994
+F128_PARENT_s17,select600,20,native,native,auc,0.9804222222222223
+F128_PARENT_s17,select600,30,native,native,auc,0.9511777777777778
+F128_PARENT_s17,select600,35,native,native,auc,0.9640666666666666
+F128_PARENT_s17,select600,40,native,native,auc,0.9509333333333333
+F128_PARENT_s17,select600,20,native,native,balanced_accuracy,0.9299999999999999
+F128_PARENT_s17,select600,30,native,native,balanced_accuracy,0.91
+F128_PARENT_s17,select600,35,native,native,balanced_accuracy,0.9233333333333333
+F128_PARENT_s17,select600,40,native,native,balanced_accuracy,0.855
+F128_PARENT_s17,select600,20,native,native,bce,0.22397863596968562
+F128_PARENT_s17,select600,30,native,native,bce,0.4534497395232005
+F128_PARENT_s17,select600,35,native,native,bce,0.38595907165099635
+F128_PARENT_s17,select600,40,native,native,bce,0.553733784505604
+F128_PARENT_s17,select600,20,native,pressure macro,auc,0.9222074074074075
+F128_PARENT_s17,select600,30,native,pressure macro,auc,0.9049037037037038
+F128_PARENT_s17,select600,35,native,pressure macro,auc,0.9156111111111112
+F128_PARENT_s17,select600,40,native,pressure macro,auc,0.8938962962962963
+F128_PARENT_s17,select600,20,native,pressure macro,balanced_accuracy,0.7722222222222221
+F128_PARENT_s17,select600,30,native,pressure macro,balanced_accuracy,0.6722222222222222
+F128_PARENT_s17,select600,35,native,pressure macro,balanced_accuracy,0.7749999999999999
+F128_PARENT_s17,select600,40,native,pressure macro,balanced_accuracy,0.8266666666666667
+F128_PARENT_s17,select600,20,native,pressure macro,bce,0.6105948115805268
+F128_PARENT_s17,select600,30,native,pressure macro,bce,1.3229456833380138
+F128_PARENT_s17,select600,35,native,pressure macro,bce,0.8926406512559041
+F128_PARENT_s17,select600,40,native,pressure macro,bce,0.6160845178428535
+F128_PARENT_s17,select600,20,native,unseen macro,auc,0.9411296296296298
+F128_PARENT_s17,select600,30,native,unseen macro,auc,0.9296481481481482
+F128_PARENT_s17,select600,35,native,unseen macro,auc,0.9385074074074073
+F128_PARENT_s17,select600,40,native,unseen macro,auc,0.9157388888888889
+F128_PARENT_s17,select600,20,native,unseen macro,balanced_accuracy,0.8255555555555555
+F128_PARENT_s17,select600,30,native,unseen macro,balanced_accuracy,0.7955555555555556
+F128_PARENT_s17,select600,35,native,unseen macro,balanced_accuracy,0.8486111111111111
+F128_PARENT_s17,select600,40,native,unseen macro,balanced_accuracy,0.8161111111111112
+F128_PARENT_s17,select600,20,native,unseen macro,bce,0.4979961459191376
+F128_PARENT_s17,select600,30,native,unseen macro,bce,0.6902748137877391
+F128_PARENT_s17,select600,35,native,unseen macro,bce,0.5637492076022949
+F128_PARENT_s17,select600,40,native,unseen macro,bce,0.7181319940009692
+H_MIX_s17,select600,20,native,native,auc,0.9937
+H_MIX_s17,select600,30,native,native,auc,0.9932555555555556
+H_MIX_s17,select600,35,native,native,auc,0.9944222222222223
+H_MIX_s17,select600,40,native,native,auc,0.9938666666666667
+H_MIX_s17,select600,20,native,native,balanced_accuracy,0.9583333333333333
+H_MIX_s17,select600,30,native,native,balanced_accuracy,0.9683333333333334
+H_MIX_s17,select600,35,native,native,balanced_accuracy,0.965
+H_MIX_s17,select600,40,native,native,balanced_accuracy,0.9733333333333334
+H_MIX_s17,select600,20,native,native,bce,0.10762839661550722
+H_MIX_s17,select600,30,native,native,bce,0.1011883716895954
+H_MIX_s17,select600,35,native,native,bce,0.10794570411991371
+H_MIX_s17,select600,40,native,native,bce,0.11723304114455312
+H_MIX_s17,select600,20,native,pressure macro,auc,0.9519037037037036
+H_MIX_s17,select600,30,native,pressure macro,auc,0.9442444444444443
+H_MIX_s17,select600,35,native,pressure macro,auc,0.9602370370370371
+H_MIX_s17,select600,40,native,pressure macro,auc,0.9587111111111112
+H_MIX_s17,select600,20,native,pressure macro,balanced_accuracy,0.8116666666666666
+H_MIX_s17,select600,30,native,pressure macro,balanced_accuracy,0.7822222222222223
+H_MIX_s17,select600,35,native,pressure macro,balanced_accuracy,0.8366666666666666
+H_MIX_s17,select600,40,native,pressure macro,balanced_accuracy,0.8994444444444444
+H_MIX_s17,select600,20,native,pressure macro,bce,0.4609332782596555
+H_MIX_s17,select600,30,native,pressure macro,bce,0.5948564109280329
+H_MIX_s17,select600,35,native,pressure macro,bce,0.46561634337238783
+H_MIX_s17,select600,40,native,pressure macro,bce,0.2810494738671135
+H_MIX_s17,select600,20,native,unseen macro,auc,0.9640148148148148
+H_MIX_s17,select600,30,native,unseen macro,auc,0.9646222222222223
+H_MIX_s17,select600,35,native,unseen macro,auc,0.9677444444444444
+H_MIX_s17,select600,40,native,unseen macro,auc,0.9696629629629628
+H_MIX_s17,select600,20,native,unseen macro,balanced_accuracy,0.8313888888888888
+H_MIX_s17,select600,30,native,unseen macro,balanced_accuracy,0.8391666666666667
+H_MIX_s17,select600,35,native,unseen macro,balanced_accuracy,0.8594444444444443
+H_MIX_s17,select600,40,native,unseen macro,balanced_accuracy,0.8874999999999998
+H_MIX_s17,select600,20,native,unseen macro,bce,0.46551499754739883
+H_MIX_s17,select600,30,native,unseen macro,bce,0.4648183941456285
+H_MIX_s17,select600,35,native,unseen macro,bce,0.44247290846847037
+H_MIX_s17,select600,40,native,unseen macro,bce,0.3368757795918862
+H_MS_s17,select600,20,native,native,auc,0.9869444444444445
+H_MS_s17,select600,30,native,native,auc,0.9918888888888889
+H_MS_s17,select600,35,native,native,auc,0.9942444444444444
+H_MS_s17,select600,40,native,native,auc,0.9934666666666667
+H_MS_s17,select600,20,native,native,balanced_accuracy,0.9299999999999999
+H_MS_s17,select600,30,native,native,balanced_accuracy,0.9450000000000001
+H_MS_s17,select600,35,native,native,balanced_accuracy,0.96
+H_MS_s17,select600,40,native,native,balanced_accuracy,0.9633333333333334
+H_MS_s17,select600,20,native,native,bce,0.27201568191789194
+H_MS_s17,select600,30,native,native,bce,0.14621748881199023
+H_MS_s17,select600,35,native,native,bce,0.10723845242321564
+H_MS_s17,select600,40,native,native,bce,0.11229255508356313
+H_MS_s17,select600,20,native,pressure macro,auc,0.9274407407407409
+H_MS_s17,select600,30,native,pressure macro,auc,0.927911111111111
+H_MS_s17,select600,35,native,pressure macro,auc,0.9559333333333333
+H_MS_s17,select600,40,native,pressure macro,auc,0.9541777777777778
+H_MS_s17,select600,20,native,pressure macro,balanced_accuracy,0.6538888888888889
+H_MS_s17,select600,30,native,pressure macro,balanced_accuracy,0.6738888888888889
+H_MS_s17,select600,35,native,pressure macro,balanced_accuracy,0.7866666666666667
+H_MS_s17,select600,40,native,pressure macro,balanced_accuracy,0.8561111111111112
+H_MS_s17,select600,20,native,pressure macro,bce,1.064264298888607
+H_MS_s17,select600,30,native,pressure macro,bce,1.0821323361946626
+H_MS_s17,select600,35,native,pressure macro,bce,0.6240318756328344
+H_MS_s17,select600,40,native,pressure macro,bce,0.40682988221760424
+H_MS_s17,select600,20,native,unseen macro,auc,0.948038888888889
+H_MS_s17,select600,30,native,unseen macro,auc,0.9554648148148148
+H_MS_s17,select600,35,native,unseen macro,auc,0.9632333333333335
+H_MS_s17,select600,40,native,unseen macro,auc,0.9641907407407407
+H_MS_s17,select600,20,native,unseen macro,balanced_accuracy,0.7636111111111111
+H_MS_s17,select600,30,native,unseen macro,balanced_accuracy,0.8027777777777777
+H_MS_s17,select600,35,native,unseen macro,balanced_accuracy,0.8580555555555556
+H_MS_s17,select600,40,native,unseen macro,balanced_accuracy,0.8819444444444443
+H_MS_s17,select600,20,native,unseen macro,bce,0.8260014410397131
+H_MS_s17,select600,30,native,unseen macro,bce,0.6162006036526189
+H_MS_s17,select600,35,native,unseen macro,bce,0.4284272601762065
+H_MS_s17,select600,40,native,unseen macro,bce,0.3650914238782312
+P00_s17,select600,20,native,native,auc,0.9854333333333333
+P00_s17,select600,30,native,native,auc,0.9919666666666667
+P00_s17,select600,35,native,native,auc,0.9945666666666667
+P00_s17,select600,40,native,native,auc,0.993
+P00_s17,select600,20,native,native,balanced_accuracy,0.9366666666666666
+P00_s17,select600,30,native,native,balanced_accuracy,0.9433333333333334
+P00_s17,select600,35,native,native,balanced_accuracy,0.9650000000000001
+P00_s17,select600,40,native,native,balanced_accuracy,0.96
+P00_s17,select600,20,native,native,bce,0.17898320361964362
+P00_s17,select600,30,native,native,bce,0.22105739461520946
+P00_s17,select600,35,native,native,bce,0.11521882242148644
+P00_s17,select600,40,native,native,bce,0.12686181466194174
+P00_s17,select600,20,native,pressure macro,auc,0.9190703703703704
+P00_s17,select600,30,native,pressure macro,auc,0.9453851851851852
+P00_s17,select600,35,native,pressure macro,auc,0.9536481481481481
+P00_s17,select600,40,native,pressure macro,auc,0.9600148148148148
+P00_s17,select600,20,native,pressure macro,balanced_accuracy,0.8022222222222223
+P00_s17,select600,30,native,pressure macro,balanced_accuracy,0.63
+P00_s17,select600,35,native,pressure macro,balanced_accuracy,0.8166666666666668
+P00_s17,select600,40,native,pressure macro,balanced_accuracy,0.86
+P00_s17,select600,20,native,pressure macro,bce,0.5422280040269546
+P00_s17,select600,30,native,pressure macro,bce,1.536310292631988
+P00_s17,select600,35,native,pressure macro,bce,0.5399418146422518
+P00_s17,select600,40,native,pressure macro,bce,0.40193975583723884
+P00_s17,select600,20,native,unseen macro,auc,0.9408333333333333
+P00_s17,select600,30,native,unseen macro,auc,0.9541870370370371
+P00_s17,select600,35,native,unseen macro,auc,0.9611462962962962
+P00_s17,select600,40,native,unseen macro,auc,0.963674074074074
+P00_s17,select600,20,native,unseen macro,balanced_accuracy,0.8161111111111111
+P00_s17,select600,30,native,unseen macro,balanced_accuracy,0.7538888888888889
+P00_s17,select600,35,native,unseen macro,balanced_accuracy,0.868611111111111
+P00_s17,select600,40,native,unseen macro,balanced_accuracy,0.8816666666666667
+P00_s17,select600,20,native,unseen macro,bce,0.5625209037513118
+P00_s17,select600,30,native,unseen macro,bce,0.9682270145480777
+P00_s17,select600,35,native,unseen macro,bce,0.41244139986345574
+P00_s17,select600,40,native,unseen macro,bce,0.379940560147306
+P01_s17,select600,20,native,native,auc,0.9883
+P01_s17,select600,30,native,native,auc,0.9937666666666667
+P01_s17,select600,35,native,native,auc,0.9975666666666666
+P01_s17,select600,40,native,native,auc,0.9968111111111111
+P01_s17,select600,20,native,native,balanced_accuracy,0.9466666666666667
+P01_s17,select600,30,native,native,balanced_accuracy,0.9133333333333333
+P01_s17,select600,35,native,native,balanced_accuracy,0.9733333333333334
+P01_s17,select600,40,native,native,balanced_accuracy,0.97
+P01_s17,select600,20,native,native,bce,0.19106268347030894
+P01_s17,select600,30,native,native,bce,0.36600239992046485
+P01_s17,select600,35,native,native,bce,0.07359211025118606
+P01_s17,select600,40,native,native,bce,0.08862899576684327
+P01_s17,select600,20,native,pressure macro,auc,0.9061074074074074
+P01_s17,select600,30,native,pressure macro,auc,0.8835851851851851
+P01_s17,select600,35,native,pressure macro,auc,0.8976555555555555
+P01_s17,select600,40,native,pressure macro,auc,0.9444592592592592
+P01_s17,select600,20,native,pressure macro,balanced_accuracy,0.6422222222222222
+P01_s17,select600,30,native,pressure macro,balanced_accuracy,0.5466666666666667
+P01_s17,select600,35,native,pressure macro,balanced_accuracy,0.6377777777777779
+P01_s17,select600,40,native,pressure macro,balanced_accuracy,0.6505555555555556
+P01_s17,select600,20,native,pressure macro,bce,1.2208677637721705
+P01_s17,select600,30,native,pressure macro,bce,3.6509327626102053
+P01_s17,select600,35,native,pressure macro,bce,1.9803035140425802
+P01_s17,select600,40,native,pressure macro,bce,1.5137680869046681
+P01_s17,select600,20,native,unseen macro,auc,0.9338185185185185
+P01_s17,select600,30,native,unseen macro,auc,0.9354833333333334
+P01_s17,select600,35,native,unseen macro,auc,0.9498296296296296
+P01_s17,select600,40,native,unseen macro,auc,0.9614518518518519
+P01_s17,select600,20,native,unseen macro,balanced_accuracy,0.7408333333333333
+P01_s17,select600,30,native,unseen macro,balanced_accuracy,0.65
+P01_s17,select600,35,native,unseen macro,balanced_accuracy,0.7963888888888889
+P01_s17,select600,40,native,unseen macro,balanced_accuracy,0.8105555555555556
+P01_s17,select600,20,native,unseen macro,bce,0.9073173811475579
+P01_s17,select600,30,native,unseen macro,bce,2.0422285045250206
+P01_s17,select600,35,native,unseen macro,bce,0.8150723255354454
+P01_s17,select600,40,native,unseen macro,bce,0.677562019388758
+P01_s17,select600,20,encoded,native,auc,0.9859333333333333
+P01_s17,select600,30,encoded,native,auc,0.9909555555555556
+P01_s17,select600,35,encoded,native,auc,0.9930555555555556
+P01_s17,select600,40,encoded,native,auc,0.992
+P01_s17,select600,20,encoded,native,balanced_accuracy,0.94
+P01_s17,select600,30,encoded,native,balanced_accuracy,0.9416666666666667
+P01_s17,select600,35,encoded,native,balanced_accuracy,0.9416666666666667
+P01_s17,select600,40,encoded,native,balanced_accuracy,0.965
+P01_s17,select600,20,encoded,native,bce,0.18424466535962924
+P01_s17,select600,30,encoded,native,bce,0.23444405968196108
+P01_s17,select600,35,encoded,native,bce,0.1810122563089714
+P01_s17,select600,40,encoded,native,bce,0.14291553612600952
+P01_s17,select600,20,encoded,pressure macro,auc,0.9170555555555554
+P01_s17,select600,30,encoded,pressure macro,auc,0.9411518518518518
+P01_s17,select600,35,encoded,pressure macro,auc,0.9594777777777778
+P01_s17,select600,40,encoded,pressure macro,auc,0.96
+P01_s17,select600,20,encoded,pressure macro,balanced_accuracy,0.7949999999999999
+P01_s17,select600,30,encoded,pressure macro,balanced_accuracy,0.6261111111111112
+P01_s17,select600,35,encoded,pressure macro,balanced_accuracy,0.89
+P01_s17,select600,40,encoded,pressure macro,balanced_accuracy,0.8833333333333333
+P01_s17,select600,20,encoded,pressure macro,bce,0.5708351005598257
+P01_s17,select600,30,encoded,pressure macro,bce,1.5462657198649572
+P01_s17,select600,35,encoded,pressure macro,bce,0.30640205926227443
+P01_s17,select600,40,encoded,pressure macro,bce,0.33594515206106784
+P01_s17,select600,20,encoded,unseen macro,auc,0.9399703703703702
+P01_s17,select600,30,encoded,unseen macro,auc,0.9531055555555555
+P01_s17,select600,35,encoded,unseen macro,auc,0.9604148148148147
+P01_s17,select600,40,encoded,unseen macro,auc,0.9625925925925926
+P01_s17,select600,20,encoded,unseen macro,balanced_accuracy,0.8091666666666666
+P01_s17,select600,30,encoded,unseen macro,balanced_accuracy,0.7480555555555556
+P01_s17,select600,35,encoded,unseen macro,balanced_accuracy,0.8802777777777777
+P01_s17,select600,40,encoded,unseen macro,balanced_accuracy,0.8855555555555555
+P01_s17,select600,20,encoded,unseen macro,bce,0.5941181989201594
+P01_s17,select600,30,encoded,unseen macro,bce,0.9953790788345579
+P01_s17,select600,35,encoded,unseen macro,bce,0.41067262206467786
+P01_s17,select600,40,encoded,unseen macro,bce,0.38211566679082115
+P10_s17,select600,20,native,native,auc,0.9825444444444444
+P10_s17,select600,30,native,native,auc,0.9902
+P10_s17,select600,35,native,native,auc,0.9930222222222223
+P10_s17,select600,40,native,native,auc,0.9915444444444443
+P10_s17,select600,20,native,native,balanced_accuracy,0.935
+P10_s17,select600,30,native,native,balanced_accuracy,0.9266666666666667
+P10_s17,select600,35,native,native,balanced_accuracy,0.9616666666666667
+P10_s17,select600,40,native,native,balanced_accuracy,0.9566666666666667
+P10_s17,select600,20,native,native,bce,0.2231623848953672
+P10_s17,select600,30,native,native,bce,0.31930107180468853
+P10_s17,select600,35,native,native,bce,0.1375865161094069
+P10_s17,select600,40,native,native,bce,0.13226651786842722
+P10_s17,select600,20,native,pressure macro,auc,0.9116666666666666
+P10_s17,select600,30,native,pressure macro,auc,0.9381703703703703
+P10_s17,select600,35,native,pressure macro,auc,0.9554111111111111
+P10_s17,select600,40,native,pressure macro,auc,0.9597814814814815
+P10_s17,select600,20,native,pressure macro,balanced_accuracy,0.7633333333333333
+P10_s17,select600,30,native,pressure macro,balanced_accuracy,0.5877777777777777
+P10_s17,select600,35,native,pressure macro,balanced_accuracy,0.8444444444444444
+P10_s17,select600,40,native,pressure macro,balanced_accuracy,0.8449999999999999
+P10_s17,select600,20,native,pressure macro,bce,0.6913580801751738
+P10_s17,select600,30,native,pressure macro,bce,2.1038965758198125
+P10_s17,select600,35,native,pressure macro,bce,0.4569838055237773
+P10_s17,select600,40,native,pressure macro,bce,0.4564761164095492
+P10_s17,select600,20,native,unseen macro,auc,0.9354277777777776
+P10_s17,select600,30,native,unseen macro,auc,0.9528537037037038
+P10_s17,select600,35,native,unseen macro,auc,0.9611555555555555
+P10_s17,select600,40,native,unseen macro,auc,0.962787037037037
+P10_s17,select600,20,native,unseen macro,balanced_accuracy,0.7941666666666666
+P10_s17,select600,30,native,unseen macro,balanced_accuracy,0.7086111111111112
+P10_s17,select600,35,native,unseen macro,balanced_accuracy,0.875
+P10_s17,select600,40,native,unseen macro,balanced_accuracy,0.8780555555555556
+P10_s17,select600,20,native,unseen macro,bce,0.6947248421688755
+P10_s17,select600,30,native,unseen macro,bce,1.284817422371333
+P10_s17,select600,35,native,unseen macro,bce,0.3984310223070066
+P10_s17,select600,40,native,unseen macro,bce,0.40950074063559333
+P11_s17,select600,20,native,native,auc,0.9876888888888888
+P11_s17,select600,30,native,native,auc,0.9925222222222222
+P11_s17,select600,35,native,native,auc,0.9972555555555556
+P11_s17,select600,40,native,native,auc,0.9963666666666667
+P11_s17,select600,20,native,native,balanced_accuracy,0.9383333333333332
+P11_s17,select600,30,native,native,balanced_accuracy,0.8883333333333333
+P11_s17,select600,35,native,native,balanced_accuracy,0.9733333333333334
+P11_s17,select600,40,native,native,balanced_accuracy,0.9666666666666667
+P11_s17,select600,20,native,native,bce,0.18675743377599796
+P11_s17,select600,30,native,native,bce,0.4461128680032251
+P11_s17,select600,35,native,native,bce,0.07472516710895452
+P11_s17,select600,40,native,native,bce,0.09617033577845684
+P11_s17,select600,20,native,pressure macro,auc,0.9115222222222222
+P11_s17,select600,30,native,pressure macro,auc,0.8893481481481481
+P11_s17,select600,35,native,pressure macro,auc,0.8955222222222222
+P11_s17,select600,40,native,pressure macro,auc,0.9394296296296297
+P11_s17,select600,20,native,pressure macro,balanced_accuracy,0.6677777777777777
+P11_s17,select600,30,native,pressure macro,balanced_accuracy,0.535
+P11_s17,select600,35,native,pressure macro,balanced_accuracy,0.648888888888889
+P11_s17,select600,40,native,pressure macro,balanced_accuracy,0.6288888888888889
+P11_s17,select600,20,native,pressure macro,bce,1.051254503733914
+P11_s17,select600,30,native,pressure macro,bce,3.642656790416995
+P11_s17,select600,35,native,pressure macro,bce,1.7840311274672989
+P11_s17,select600,40,native,pressure macro,bce,1.7800585971597898
+P11_s17,select600,20,native,unseen macro,auc,0.9356666666666666
+P11_s17,select600,30,native,unseen macro,auc,0.938487037037037
+P11_s17,select600,35,native,unseen macro,auc,0.9496814814814815
+P11_s17,select600,40,native,unseen macro,auc,0.9601962962962963
+P11_s17,select600,20,native,unseen macro,balanced_accuracy,0.7625000000000001
+P11_s17,select600,30,native,unseen macro,balanced_accuracy,0.6288888888888889
+P11_s17,select600,35,native,unseen macro,balanced_accuracy,0.8105555555555556
+P11_s17,select600,40,native,unseen macro,balanced_accuracy,0.7963888888888887
+P11_s17,select600,20,native,unseen macro,bce,0.7956305900907269
+P11_s17,select600,30,native,unseen macro,bce,2.1261553301876397
+P11_s17,select600,35,native,unseen macro,bce,0.7250165851086038
+P11_s17,select600,40,native,unseen macro,bce,0.7645321514887721
+P11_s17,select600,20,encoded,native,auc,0.985488888888889
+P11_s17,select600,30,encoded,native,auc,0.9902333333333333
+P11_s17,select600,35,encoded,native,auc,0.9921888888888888
+P11_s17,select600,40,encoded,native,auc,0.9916333333333334
+P11_s17,select600,20,encoded,native,balanced_accuracy,0.9416666666666667
+P11_s17,select600,30,encoded,native,balanced_accuracy,0.9366666666666668
+P11_s17,select600,35,encoded,native,balanced_accuracy,0.9316666666666666
+P11_s17,select600,40,encoded,native,balanced_accuracy,0.96
+P11_s17,select600,20,encoded,native,bce,0.18563061204370884
+P11_s17,select600,30,encoded,native,bce,0.27332154531904046
+P11_s17,select600,35,encoded,native,bce,0.21265680675351684
+P11_s17,select600,40,encoded,native,bce,0.14064170745587476
+P11_s17,select600,20,encoded,pressure macro,auc,0.9210777777777777
+P11_s17,select600,30,encoded,pressure macro,auc,0.937037037037037
+P11_s17,select600,35,encoded,pressure macro,auc,0.956137037037037
+P11_s17,select600,40,encoded,pressure macro,auc,0.9608407407407409
+P11_s17,select600,20,encoded,pressure macro,balanced_accuracy,0.8105555555555556
+P11_s17,select600,30,encoded,pressure macro,balanced_accuracy,0.6044444444444445
+P11_s17,select600,35,encoded,pressure macro,balanced_accuracy,0.8827777777777778
+P11_s17,select600,40,encoded,pressure macro,balanced_accuracy,0.8716666666666667
+P11_s17,select600,20,encoded,pressure macro,bce,0.5139023157842256
+P11_s17,select600,30,encoded,pressure macro,bce,1.780884325770841
+P11_s17,select600,35,encoded,pressure macro,bce,0.32094070597631025
+P11_s17,select600,40,encoded,pressure macro,bce,0.3678597147567007
+P11_s17,select600,20,encoded,unseen macro,auc,0.9418925925925926
+P11_s17,select600,30,encoded,unseen macro,auc,0.9532129629629629
+P11_s17,select600,35,encoded,unseen macro,auc,0.9585574074074076
+P11_s17,select600,40,encoded,unseen macro,auc,0.9626222222222222
+P11_s17,select600,20,encoded,unseen macro,balanced_accuracy,0.8227777777777777
+P11_s17,select600,30,encoded,unseen macro,balanced_accuracy,0.7294444444444445
+P11_s17,select600,35,encoded,unseen macro,balanced_accuracy,0.8775
+P11_s17,select600,40,encoded,unseen macro,balanced_accuracy,0.8863888888888889
+P11_s17,select600,20,encoded,unseen macro,bce,0.5417154147141553
+P11_s17,select600,30,encoded,unseen macro,bce,1.1156341581413771
+P11_s17,select600,35,encoded,unseen macro,bce,0.4212447599507163
+P11_s17,select600,40,encoded,unseen macro,bce,0.3797225758106663
+P_SYM_s17,select600,20,native,native,auc,0.9859333333333334
+P_SYM_s17,select600,30,native,native,auc,0.9913444444444444
+P_SYM_s17,select600,35,native,native,auc,0.9943333333333333
+P_SYM_s17,select600,40,native,native,auc,0.9927555555555556
+P_SYM_s17,select600,20,native,native,balanced_accuracy,0.9416666666666667
+P_SYM_s17,select600,30,native,native,balanced_accuracy,0.9433333333333334
+P_SYM_s17,select600,35,native,native,balanced_accuracy,0.965
+P_SYM_s17,select600,40,native,native,balanced_accuracy,0.9616666666666667
+P_SYM_s17,select600,20,native,native,bce,0.17608577998077435
+P_SYM_s17,select600,30,native,native,bce,0.2330024907913719
+P_SYM_s17,select600,35,native,native,bce,0.12449990760391347
+P_SYM_s17,select600,40,native,native,bce,0.13140247074192427
+P_SYM_s17,select600,20,native,pressure macro,auc,0.9222074074074075
+P_SYM_s17,select600,30,native,pressure macro,auc,0.9441740740740742
+P_SYM_s17,select600,35,native,pressure macro,auc,0.956314814814815
+P_SYM_s17,select600,40,native,pressure macro,auc,0.9599222222222222
+P_SYM_s17,select600,20,native,pressure macro,balanced_accuracy,0.7983333333333333
+P_SYM_s17,select600,30,native,pressure macro,balanced_accuracy,0.6283333333333333
+P_SYM_s17,select600,35,native,pressure macro,balanced_accuracy,0.84
+P_SYM_s17,select600,40,native,pressure macro,balanced_accuracy,0.8644444444444445
+P_SYM_s17,select600,20,native,pressure macro,bce,0.5474917703379137
+P_SYM_s17,select600,30,native,pressure macro,bce,1.5282613611091407
+P_SYM_s17,select600,35,native,pressure macro,bce,0.452718232829676
+P_SYM_s17,select600,40,native,pressure macro,bce,0.3904804841340277
+P_SYM_s17,select600,20,native,unseen macro,auc,0.9429055555555556
+P_SYM_s17,select600,30,native,unseen macro,auc,0.9536555555555556
+P_SYM_s17,select600,35,native,unseen macro,auc,0.9622907407407406
+P_SYM_s17,select600,40,native,unseen macro,auc,0.9635037037037036
+P_SYM_s17,select600,20,native,unseen macro,balanced_accuracy,0.8169444444444443
+P_SYM_s17,select600,30,native,unseen macro,balanced_accuracy,0.7525
+P_SYM_s17,select600,35,native,unseen macro,balanced_accuracy,0.8724999999999999
+P_SYM_s17,select600,40,native,unseen macro,balanced_accuracy,0.8819444444444445
+P_SYM_s17,select600,20,native,unseen macro,bce,0.557717494532942
+P_SYM_s17,select600,30,native,unseen macro,bce,0.9805226031477741
+P_SYM_s17,select600,35,native,unseen macro,bce,0.387273355537849
+P_SYM_s17,select600,40,native,unseen macro,bce,0.3734176888558797

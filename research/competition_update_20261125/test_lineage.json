@@ -1,0 +1,15 @@
+{
+  "new_test_images": 1000,
+  "uniquely_matched_to_old_test": 1000,
+  "unique_old_test_matches": 1000,
+  "historical_codecs_of_matched_images": {
+    "JPEG": 965,
+    "PNG": 30,
+    "WEBP": 5
+  },
+  "matching_rule": "Unlabeled image content only; pHash <=6, dHash <=8, 64x64 thumbnail MAE <=0.02; full-frame or center-square",
+  "full_pixel_equivalence_claimed": false,
+  "test_labels_accessed_or_inferred": false,
+  "used_for_training_or_model_selection": false,
+  "current_model_configuration_remains_raw_without_JPEG": true
+}

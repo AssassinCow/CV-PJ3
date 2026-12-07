@@ -1,0 +1,112 @@
+{
+  "at": "2026-12-07T19:34:59.208287+08:00",
+  "passed": true,
+  "scope": "stage3 prototypes and stage4 ten-main-slide draft, not final14-slide acceptance",
+  "page_id": "page_561301d1f5648191b6d0e67f5427d538",
+  "artifact_ref": "artifact_external_d57cb894-76a3-4087-9391-47289aa13288",
+  "original_source_hashes_verified": 114,
+  "stage1_artifact_hashes_verified": 10,
+  "main_count": 10,
+  "prototype_count": 2,
+  "transitions": 9,
+  "slides": [
+    {
+      "page": "P1",
+      "model_anchor": "FS40",
+      "native_tables": 0,
+      "native_text_shapes": 4,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P2",
+      "model_anchor": "FI1_e31",
+      "native_tables": 0,
+      "native_text_shapes": 10,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P3",
+      "model_anchor": "FI1_e31",
+      "native_tables": 0,
+      "native_text_shapes": 13,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P4",
+      "model_anchor": "B0_40",
+      "native_tables": 0,
+      "native_text_shapes": 12,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P5",
+      "model_anchor": "FS40",
+      "native_tables": 0,
+      "native_text_shapes": 29,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P6",
+      "model_anchor": "FS40",
+      "native_tables": 0,
+      "native_text_shapes": 27,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P7",
+      "model_anchor": "FS40",
+      "native_tables": 1,
+      "native_text_shapes": 7,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P8",
+      "model_anchor": "FS40",
+      "native_tables": 1,
+      "native_text_shapes": 6,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P9",
+      "model_anchor": "FS40",
+      "native_tables": 1,
+      "native_text_shapes": 12,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    },
+    {
+      "page": "P10",
+      "model_anchor": "FS40",
+      "native_tables": 0,
+      "native_text_shapes": 16,
+      "sources_and_transition": true,
+      "bounds": "passed",
+      "visual_review": "opened_actual_1280x720_png"
+    }
+  ],
+  "not_performed": [
+    "full_script_or_actual_rehearsal",
+    "four_backup_slides",
+    "PowerPoint_export_check",
+    "final14_slide_freeze",
+    "new_training_or_inference",
+    "live_leaderboard_fetch"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "metadata_sha256": "fd288433577831f2f6e75e5ae6ddbd8fe229a260a4af98747c2f373fa3fb27fb",
+  "cache_sha256": "e775ca730f7aeb5ed5bc9cd23c891b81dc67ad96b14b04c1721d5a6ca0f2ca25",
+  "shape": [
+    8000,
+    512,
+    512,
+    3
+  ],
+  "dtype": "uint8",
+  "pixels_verified": 8000,
+  "operation": "Lossless decoded RGB cache only; no resizing, JPEG, normalization fitting or label use"
+}
