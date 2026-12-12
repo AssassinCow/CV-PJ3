@@ -1,0 +1,160 @@
+{
+  "run": "V26_LOCAL_RGB_BAG_s17",
+  "configuration": {
+    "queue": {
+      "version": "V26.1",
+      "run": "V26_LOCAL_RGB_BAG_s17",
+      "objective": "Score-first single-model local RGB bag learning; external accuracy pending feedback",
+      "training_role": "fit6800",
+      "selection_role": "select600",
+      "delayed_review_role": "cal600",
+      "formal_runs": 1,
+      "seed": 17,
+      "updates": 12000,
+      "blocks": 60,
+      "updates_per_block": 200,
+      "effective_image_batch": 32,
+      "train_patches_per_image": 4,
+      "test_patches_per_image": 16,
+      "patch_size": 128,
+      "aggregation": "mean_patch_logit_then_image_BCE",
+      "model": "halfwidth_ResNet18_RGB_small_stem_stride8",
+      "pretrained": false,
+      "external_training_images": false,
+      "full8000_refit": false,
+      "EMA": false,
+      "SWA": false,
+      "raw_fraction": 0.0,
+      "JPEG_quality": [
+        75,
+        98
+      ],
+      "high_quality_probability": 0.2,
+      "second_JPEG": false,
+      "scale": [
+        0.8,
+        1.0
+      ],
+      "strong_ColorJitter": false,
+      "FFT_chroma_branches": false,
+      "optimizer": "AdamW",
+      "lr_peak": 0.0003,
+      "lr_min": 2e-05,
+      "warmup_updates": 400,
+      "weight_decay_conv_linear": 0.01,
+      "BN_momentum": 0.01,
+      "dropout": 0.2,
+      "label_smoothing": 0.05,
+      "gradient_clip": 10,
+      "pressure_conditions": [
+        "P1_J75",
+        "P2_PRE384",
+        "P3_MID384",
+        "U4",
+        "U6"
+      ],
+      "WebP_diagnostic_only": true,
+      "candidate_roles": [
+        "RAW_BCE",
+        "RAW_ACC",
+        "PRESSURE",
+        "ENDPOINT"
+      ],
+      "deployment_states": [
+        "raw_grid16",
+        "CMA_grid16"
+      ],
+      "BN_calibration": {
+        "images": 2560,
+        "patches_per_image": 4,
+        "micro_images": 8,
+        "method": "cumulative_batch_statistics_not_layerwise_Welford"
+      },
+      "main_single_candidates_max": 2,
+      "main_priority": "raw_BCE_best_then_pressure_Pareto_best_with_distinct_predictions",
+      "delayed_review_swap": "only_if_second_dominates_raw_and_pressure_BA",
+      "fusion": {
+        "parent": "frozen_FS_b40",
+        "new_candidate": "final_priority_1",
+        "probability_weights": [
+          0.5,
+          0.5
+        ],
+        "search": false
+      },
+      "threshold": 0.5,
+      "test_count_selection": false,
+      "automatic_upload": false,
+      "V25_extension": false,
+      "monitor_minutes": 20
+    },
+    "resources": {
+      "passed": true,
+      "microbatch": 32,
+      "workers": 4,
+      "GPU_trial": {
+        "passed": true,
+        "microbatch": 32,
+        "seconds_per_update": 0.17118645000005017,
+        "parameters": 2795297,
+        "peak_allocated_bytes": 2552648704,
+        "peak_reserved_bytes": 4198498304,
+        "free_bytes": 7338983424,
+        "engineering_updates": 3,
+        "first_objective": 0.701590895652771,
+        "first_stem_gradient": 0.6542868614196777
+      },
+      "loader_trial": {
+        "workers": 4,
+        "steady_images_per_second": 396.1477519698245,
+        "seconds_per_batch": 0.08077794166666763,
+        "total_seconds": 21.12088830000016,
+        "available_RAM_bytes": 8812650496
+      },
+      "estimated_training_seconds": 2054.237400000602,
+      "formal_updates": 0,
+      "time": "2026-12-09T19:45:12.262577+08:00",
+      "environment": {
+        "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+        "torch": "2.14.0+cu132",
+        "numpy": "2.4.6",
+        "Pillow": "12.3.0",
+        "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "platform": "Windows-11-10.0.26300-SP0"
+      }
+    },
+    "preflight_sha256": "17306ca2339ac8f4011f9a39e90c5e08d62a08217c57794d0b80f4843e07a1d1"
+  },
+  "ordinary_only": true,
+  "formal_training_runs": 1,
+  "updates": 12000,
+  "no_full8000_refit": true,
+  "sources_sha256": {
+    "实验规划/PJ3_v26_局部RGB图像级聚合_实施方案_20261209.md": "c85d03419f61bc2ad79e138086e0637a19b629821a90b94fdbc63ac373f5f4cf",
+    "实验规划/PJ3_v26_执行队列_20261209.json": "bcc205b4d00d020bc165cbfdb66b992bab2c2b394f0363ed010027a2adb1ab92",
+    "AGENTS.md": "a9b179de62cd624b4c1e7a997d1347ceed536cc2a08343ecf362e69c43b7575f",
+    "research/competition_update_20261125/train_metadata.json": "fd288433577831f2f6e75e5ae6ddbd8fe229a260a4af98747c2f373fa3fb27fb",
+    "research/competition_update_20261125/rgb_cache.json": "696f945df5dcc408a8e244ed573954d80128ea0f24c88cfe7808861a337bcbac",
+    "research/local_bag_v26_20261209/checks/identity.json": "dccf62997bb56f930af2771a27e74c5628eea062bf74e157f47fa04b8eb4394a",
+    "research/local_bag_v26_20261209/checks/runtime.json": "83880e12125b1abec23e12e0a8b68353756a7c9ccb3d5d04daefaeaa444ae093",
+    "scripts/history_control_v22/data.py": "b833bcd428fecd5d4e0a68336c8b1980c004222846705547e1ff050b366b26ba",
+    "data/versions/ai_detection_20261125/train_labels.csv": "5d69f69e2e883def18bb99869f613bd87589f8017f5b8642aacbc4bf3462ed69",
+    "data/versions/ai_detection_20261125/sample_submission.csv": "d93b03eb5946dc298b711340559911633ef36d8932b9b152aaa794f6fd05b934",
+    "runs/V22_M_OLD_s17/predictions/test1000/block040.csv": "34bd45ad0050bb8612a54cf4ede32e9283b8ae9d7d4cb324c7f8585f388952eb",
+    "runs/V22_M_OLD_s17/predictions/select600/block040.csv": "338540110f17d7b2c7e3622a50423cd6bbde587b20b42db22d37d50b5d3df246",
+    "scripts/local_bag_v26/__init__.py": "d6662d2d1131db44c194f7099f40be37f141ea32aa649133dad94993d3f1e602",
+    "scripts/local_bag_v26/audit.py": "5e824ae8984b912b91cc069565d6492493fc490deff56085c89eeb7d86e32a60",
+    "scripts/local_bag_v26/common.py": "d55d25742de6728bcbdb981eb7af886dbcea8b23dd1a591a527a1c1072932d7d",
+    "scripts/local_bag_v26/data.py": "95f8f6eb0b48c0556d1404828e094f02c16015bf4c5c1c26b33755f919561ee8",
+    "scripts/local_bag_v26/delivery.py": "0d7e624cbc1ff6c7ad51a26acf3c5acdc234fb6edfe71906023c7e4cb83774b9",
+    "scripts/local_bag_v26/entry.py": "c379084fbece31e32189640c369ea29866490f7af3df84a643c282d88deb88dc",
+    "scripts/local_bag_v26/evaluation.py": "c9ca331089495b3ff10843c12507f45050e8517e6fc86274ed6cbef749742903",
+    "scripts/local_bag_v26/models.py": "2377fca92faba12987163fd087fb7c16708bcbfd53a3d03a402c481decb08623",
+    "scripts/local_bag_v26/preflight.py": "5529f3c8da5fef11c5c7d5441d735b6edfd8683adfb1dd6450f0cf9bd8a83ab7",
+    "scripts/local_bag_v26/training.py": "962ba506e547388bf0dcb8c393abfbb2c8a9b0d858de0aee48476fcce92b036b",
+    "research/complementary_residual_v23_20261207/roles/fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research/complementary_residual_v23_20261207/roles/select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research/complementary_residual_v23_20261207/roles/cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271",
+    "research/complementary_residual_v23_20261207/roles/test1000.csv": "b9701c80be4e29e5a7f376b7b61cf2b6a1b8e5c38d1c44915d8be8f7a15e4139"
+  }
+}

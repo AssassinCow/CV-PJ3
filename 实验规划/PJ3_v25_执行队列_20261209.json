@@ -1,0 +1,82 @@
+{
+  "version": "V25.1",
+  "status": "planned_not_started",
+  "date": "2026-12-09",
+  "objective": "Single-model score-first combined recipe; checkpoint selection over the entire trajectory",
+  "user_constraints": {
+    "remaining_days": 6,
+    "reported_available_submissions": 5,
+    "full8000_refit": false,
+    "formal_training_runs": 1,
+    "pretrained": false,
+    "external_images": false,
+    "EMA": false,
+    "SWA": false,
+    "test_fitting": false
+  },
+  "run": "V25_RGB_MED_R18_s17",
+  "roles_source": "research/complementary_residual_v23_20261207/roles",
+  "roles": {"training": "fit6800", "selection": "select600", "delayed_review": "cal600"},
+  "model": {
+    "backbone": "resnet18_from_scratch",
+    "rgb_branch": [3, 32, 3, 1],
+    "median_branch": [3, 32, 3, 1],
+    "fusion": [64, 64, 3, 2],
+    "maxpool": false,
+    "BN_momentum": 0.01,
+    "dropout": 0.25,
+    "input": [3, 512, 512],
+    "formal_preflight_only_fallback": "branch stride2; fusion stride1; layer1 remains256x256"
+  },
+  "training": {
+    "seed": 17, "updates": 7000, "blocks": 40, "updates_per_block": 175,
+    "effective_batch": 32, "real_AI": [16, 16],
+    "microbatch_preflight_order": [32, 16, 8],
+    "optimizer": "AdamW", "betas": [0.9, 0.999],
+    "lr_peak": 0.0003, "lr_min": 0.00002, "warmup_updates": 350,
+    "cosine_end_update": 7000, "weight_decay": 0.01,
+    "zero_decay": ["BN_affine", "bias"], "smoothing": 0.05,
+    "target_formula": "0.95*y+0.025", "gradient_clip": 10,
+    "precision": "BF16", "Mixup": false, "CutMix": false,
+    "save_every_block": true, "save_full_resume_last": true
+  },
+  "augmentation": {
+    "raw_fraction": 0.0, "direct_pre_mid": [0.4, 0.3, 0.3],
+    "jpeg_quality_mixture": [{"probability": 0.85, "integer_range": [70, 98]}, {"probability": 0.15, "integer_range": [50, 69]}],
+    "subsampling_420_422_444": [0.8, 0.1, 0.1],
+    "extra_JPEG_probability": 0.3, "extra_JPEG_quality": [70, 98],
+    "quality_draws_independent": true, "scale": [0.7, 1.0],
+    "downsample_kernels": ["bilinear", "bicubic", "lanczos", "area"],
+    "upsample_kernels": ["bilinear", "bicubic", "lanczos"],
+    "D4_training": true, "parameter_tickets_matched_between_classes": true
+  },
+  "checkpoint_selection": {
+    "default_last": false,
+    "review_every_block": true,
+    "conditions": ["P0_RAW", "P1_J75", "P2_PRE384", "P3_MID384", "U1", "U4", "U6"],
+    "pressure_conditions": ["P1_J75", "P2_PRE384", "P3_MID384", "U1", "U4", "U6"],
+    "candidate_roles": ["RAW_BCE", "RAW_ACC", "PRESSURE", "ENDPOINT"],
+    "candidate_checkpoint_limit_after_deduplication": 4,
+    "deployment_states": ["raw_single", "raw_D4", "CMA_single", "CMA_D4"],
+    "TTA": "mean of 8 sigmoid probabilities, then threshold0.5",
+    "recompute_residual_after_each_RGB_transform": true,
+    "final_paths": ["pressure_BA_best_on_RAW_BA_pressure_BA_Pareto_front", "remaining_RAW_BCE_best"],
+    "finalist_limit": 2,
+    "cal600": "single delayed review of frozen finalists; swap order only on RAW_BA/pressure_BA dominance",
+    "AI_count_balance_penalty": false,
+    "test_disagreement_selection": false
+  },
+  "BN_derivation": {
+    "method": "cumulative_microbatch_train_statistics",
+    "training_role": "fit6800", "exposures": 2560,
+    "microbatch": 8, "real_AI": [4, 4], "updates": 320,
+    "momentum": null, "same_calibration_pixels_for_candidates": true,
+    "parameters_frozen": true, "Dropout": false,
+    "save_derived_checkpoint": true, "save_exposure_manifest": true,
+    "not_Welford_population_moments": true,
+    "automatic_priority_over_raw_BN": false
+  },
+  "queue": ["identity_and_throughput_preflight", "single_formal_7000_update_training", "candidate_BN_TTA_review", "freeze_finalists", "delayed_cal600_review", "export_official_CSVs"],
+  "submission_allocation": {"main_paths_max": 2, "informative_BN_or_TTA_control_max": 1, "reserve": 2},
+  "monitor_minutes_when_running": 20
+}

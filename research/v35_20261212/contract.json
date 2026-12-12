@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "scripts/v35_train.py": "615b7579c7cce69c9a077a428f90fcb8ee6e1e84a26c80cbca95b3d10cc47d59",
+    "实验规划/PJ3_v35_最后一轮_FS处理链与前置双尺度_执行方案_20261212.md": "2acc78022f7d05abd47e0465480708ce05f94a4b18b500fe026a58a9e67b6bef",
+    "scripts/v34_train.py": "a38fc236e2cd6470747e785f16557a5921b4e7a87a073b1604b2b7059187f968",
+    "scripts/architecture_methods_models_v1.py": "340b6ea3000c0850cfd4043d16a11068bbfe6763abed167accb060daa72c93a2",
+    "scripts/cross_scale_v28/data.py": "78b5efd4c6430876e1c47c03583b0e7a49bbf6fa93af83e91f2509c4c18e632a",
+    "scripts/cross_scale_v28/common.py": "37027759c7f906f361b7b5d7e7d0f868fded46b84bd96d9fabfd11eeef6776c6",
+    "scripts/hypotheses_v16/runner.py": "594d0ccdb0532442ce3debd43f181af74505ae587eca42355585492be4dbda0f",
+    "scripts/hypotheses_v16/common.py": "c2afa56cc36b4e912c78e1c99b599c13c40be2030ed50e0c001b9c3a85957d11",
+    "scripts/domain_v15/common.py": "5c7d2b459ef11a699aeee02b19d0618a0bfeae258c0d35bfc5f249ca8aca82d0",
+    "src/data.py": "2ae932c969abc6019741edc1a14ac7f0e841c9d5133d0b0a11a1619b204657b5",
+    "research/v34_20261212/contract.json": "3f8ba84c9d99296fcfee80cdd169fa52a9a2c775a24fb2fb4335b667d95480d8",
+    "AGENTS.md": "a9b179de62cd624b4c1e7a997d1347ceed536cc2a08343ecf362e69c43b7575f",
+    "research/complementary_residual_v23_20261207/roles/fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research/complementary_residual_v23_20261207/roles/select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research/complementary_residual_v23_20261207/roles/cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271"
+  },
+  "seed": 17,
+  "microbatch": 8,
+  "variants": [
+    "A",
+    "B"
+  ],
+  "updates_per_variant": 7000,
+  "preflight_sha256": "9e3d9205b03ac9c2be354e4d883166fac6412e24b19f65badb3d55557426b59e"
+}

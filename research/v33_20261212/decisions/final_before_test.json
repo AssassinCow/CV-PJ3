@@ -1,0 +1,12 @@
+{
+  "single_candidates": [
+    {
+      "run": "rgb_midlow",
+      "block": 47,
+      "BN": "raw",
+      "threshold": 0.5,
+      "checkpoint_sha256": "6fcfb1b8af3d5ebbceeaec655c93b7dc05fe8d31a5c1c32540fd87c2266b1c2f"
+    }
+  ],
+  "fixed_equal_probability_FS": false
+}

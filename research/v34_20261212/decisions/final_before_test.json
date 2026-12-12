@@ -1,0 +1,33 @@
+{
+  "candidates": [
+    {
+      "variant": "FS48",
+      "block": 32,
+      "state": "raw",
+      "roles": [
+        "raw_BCE",
+        "P3_AUC"
+      ],
+      "checkpoint_sha256": "3972f200d7e4ab39914a7c67a1a14273609cd984594f0a682e424cc0b60a6bd0",
+      "advance": false,
+      "calibration_guard_passed": true,
+      "cal_P3_TPR_gain": 0.00666666666666671,
+      "cal_P0_BCE": 0.055071417255968334
+    },
+    {
+      "variant": "DUAL32",
+      "block": 35,
+      "state": "raw",
+      "roles": [
+        "raw_BA",
+        "P3_TPR10"
+      ],
+      "checkpoint_sha256": "c2b1724d79d38b29dacd7f2eaeb3ba03484066ce01a47a164f4d25c87441cc51",
+      "advance": false,
+      "calibration_guard_passed": true,
+      "cal_P3_TPR_gain": 0.0033333333333332993,
+      "cal_P0_BCE": 0.05725827543918138
+    }
+  ],
+  "threshold": 0.5
+}

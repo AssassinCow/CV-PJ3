@@ -1,0 +1,23 @@
+{
+  "version": "V29.2_COND_pilot_authorized_20261210",
+  "variant": "COND", "run": "V29_COND_s17",
+  "training_enabled": true, "seed": 17,
+  "blocks": 50, "updates_per_block": 175, "updates": 8750,
+  "effective_batch": 32, "microbatch": 8, "workers": 4,
+  "parameters": 208745, "BN_count": 18, "threshold": 0.5,
+  "fit": "fit6800", "select": "select600", "cal": "cal600",
+  "conditions": ["P0_RAW", "P1_J75", "P2_PRE384", "P3_MID384", "U4", "U6"],
+  "W_conditions": ["Dscale_255_mid", "Dscale_256_mid", "Dscale_257_mid"],
+  "W_blocks": [20, 30, 32, 34, 35, 36, 38, 40, 42, 44, 45, 46, 48, 50],
+  "CMA_common_blocks": [20, 30, 35, 40, 45, 50],
+  "CMA_microbatches": 320,
+  "branch_diagnostic_updates": [1, 2, 5, 10, 25, 50],
+  "engineering_optimizer_updates_maximum": 6,
+  "maximum_submission_files": 1,
+  "one_test_export_authorized": true,
+  "automatic_test_export": false, "automatic_upload": false,
+  "automatic_controls": false, "automatic_seed29": false, "automatic_SHIFT": false,
+  "EMA": false, "SWA": false, "D4": false,
+  "pretrained": false, "external_images": false, "full8000_refit": false,
+  "monitor_interval_seconds": 900
+}

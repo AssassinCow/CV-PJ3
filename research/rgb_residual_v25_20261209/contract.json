@@ -1,0 +1,321 @@
+{
+  "run": "V25_RGB_MED_R18_s17",
+  "configuration": {
+    "queue": {
+      "version": "V25.1",
+      "status": "planned_not_started",
+      "date": "2026-12-09",
+      "objective": "Single-model score-first combined recipe; checkpoint selection over the entire trajectory",
+      "user_constraints": {
+        "remaining_days": 6,
+        "reported_available_submissions": 5,
+        "full8000_refit": false,
+        "formal_training_runs": 1,
+        "pretrained": false,
+        "external_images": false,
+        "EMA": false,
+        "SWA": false,
+        "test_fitting": false
+      },
+      "run": "V25_RGB_MED_R18_s17",
+      "roles_source": "research/complementary_residual_v23_20261207/roles",
+      "roles": {
+        "training": "fit6800",
+        "selection": "select600",
+        "delayed_review": "cal600"
+      },
+      "model": {
+        "backbone": "resnet18_from_scratch",
+        "rgb_branch": [
+          3,
+          32,
+          3,
+          1
+        ],
+        "median_branch": [
+          3,
+          32,
+          3,
+          1
+        ],
+        "fusion": [
+          64,
+          64,
+          3,
+          2
+        ],
+        "maxpool": false,
+        "BN_momentum": 0.01,
+        "dropout": 0.25,
+        "input": [
+          3,
+          512,
+          512
+        ],
+        "formal_preflight_only_fallback": "branch stride2; fusion stride1; layer1 remains256x256"
+      },
+      "training": {
+        "seed": 17,
+        "updates": 7000,
+        "blocks": 40,
+        "updates_per_block": 175,
+        "effective_batch": 32,
+        "real_AI": [
+          16,
+          16
+        ],
+        "microbatch_preflight_order": [
+          32,
+          16,
+          8
+        ],
+        "optimizer": "AdamW",
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "lr_peak": 0.0003,
+        "lr_min": 2e-05,
+        "warmup_updates": 350,
+        "cosine_end_update": 7000,
+        "weight_decay": 0.01,
+        "zero_decay": [
+          "BN_affine",
+          "bias"
+        ],
+        "smoothing": 0.05,
+        "target_formula": "0.95*y+0.025",
+        "gradient_clip": 10,
+        "precision": "BF16",
+        "Mixup": false,
+        "CutMix": false,
+        "save_every_block": true,
+        "save_full_resume_last": true
+      },
+      "augmentation": {
+        "raw_fraction": 0.0,
+        "direct_pre_mid": [
+          0.4,
+          0.3,
+          0.3
+        ],
+        "jpeg_quality_mixture": [
+          {
+            "probability": 0.85,
+            "integer_range": [
+              70,
+              98
+            ]
+          },
+          {
+            "probability": 0.15,
+            "integer_range": [
+              50,
+              69
+            ]
+          }
+        ],
+        "subsampling_420_422_444": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "extra_JPEG_probability": 0.3,
+        "extra_JPEG_quality": [
+          70,
+          98
+        ],
+        "quality_draws_independent": true,
+        "scale": [
+          0.7,
+          1.0
+        ],
+        "downsample_kernels": [
+          "bilinear",
+          "bicubic",
+          "lanczos",
+          "area"
+        ],
+        "upsample_kernels": [
+          "bilinear",
+          "bicubic",
+          "lanczos"
+        ],
+        "D4_training": true,
+        "parameter_tickets_matched_between_classes": true
+      },
+      "checkpoint_selection": {
+        "default_last": false,
+        "review_every_block": true,
+        "conditions": [
+          "P0_RAW",
+          "P1_J75",
+          "P2_PRE384",
+          "P3_MID384",
+          "U1",
+          "U4",
+          "U6"
+        ],
+        "pressure_conditions": [
+          "P1_J75",
+          "P2_PRE384",
+          "P3_MID384",
+          "U1",
+          "U4",
+          "U6"
+        ],
+        "candidate_roles": [
+          "RAW_BCE",
+          "RAW_ACC",
+          "PRESSURE",
+          "ENDPOINT"
+        ],
+        "candidate_checkpoint_limit_after_deduplication": 4,
+        "deployment_states": [
+          "raw_single",
+          "raw_D4",
+          "CMA_single",
+          "CMA_D4"
+        ],
+        "TTA": "mean of 8 sigmoid probabilities, then threshold0.5",
+        "recompute_residual_after_each_RGB_transform": true,
+        "final_paths": [
+          "pressure_BA_best_on_RAW_BA_pressure_BA_Pareto_front",
+          "remaining_RAW_BCE_best"
+        ],
+        "finalist_limit": 2,
+        "cal600": "single delayed review of frozen finalists; swap order only on RAW_BA/pressure_BA dominance",
+        "AI_count_balance_penalty": false,
+        "test_disagreement_selection": false
+      },
+      "BN_derivation": {
+        "method": "cumulative_microbatch_train_statistics",
+        "training_role": "fit6800",
+        "exposures": 2560,
+        "microbatch": 8,
+        "real_AI": [
+          4,
+          4
+        ],
+        "updates": 320,
+        "momentum": null,
+        "same_calibration_pixels_for_candidates": true,
+        "parameters_frozen": true,
+        "Dropout": false,
+        "save_derived_checkpoint": true,
+        "save_exposure_manifest": true,
+        "not_Welford_population_moments": true,
+        "automatic_priority_over_raw_BN": false
+      },
+      "queue": [
+        "identity_and_throughput_preflight",
+        "single_formal_7000_update_training",
+        "candidate_BN_TTA_review",
+        "freeze_finalists",
+        "delayed_cal600_review",
+        "export_official_CSVs"
+      ],
+      "submission_allocation": {
+        "main_paths_max": 2,
+        "informative_BN_or_TTA_control_max": 1,
+        "reserve": 2
+      },
+      "monitor_minutes_when_running": 20
+    },
+    "resources": {
+      "passed": true,
+      "microbatch": 16,
+      "fallback": false,
+      "workers": 2,
+      "GPU_trial": {
+        "microbatch": 16,
+        "fallback": false,
+        "passed": true,
+        "two_update_mean_seconds": 0.6738821999970241,
+        "peak_allocated_bytes": 4456013824,
+        "peak_reserved_bytes": 5729419264,
+        "device_free_after_trial_bytes": 5808062464,
+        "parameters": 11206337,
+        "shapes": {
+          "layer1": [
+            16,
+            64,
+            256,
+            256
+          ],
+          "layer4": [
+            16,
+            512,
+            32,
+            32
+          ]
+        },
+        "first_objective": 0.6957535147666931,
+        "gradient": 1.741390585899353,
+        "RGB_gradient": 0.5579214096069336,
+        "median_gradient": 0.1174514889717102,
+        "branch_activations": {
+          "RGB_input_RMS": 1.2284276485443115,
+          "residual_input_RMS": 0.14271442592144012,
+          "RGB_stem_RMS": 0.6983839869499207,
+          "residual_stem_RMS": 0.7040783762931824
+        },
+        "FP32_batch8_repeat_exact": true,
+        "engineering_updates": 2
+      },
+      "loader_trial": {
+        "workers": 2,
+        "steady_batches": 16,
+        "steady_images_per_second": 246.2745798976725,
+        "steady_seconds_per_batch": 0.12993626875049813,
+        "total_seconds_with_startup": 6.611337599999388,
+        "available_RAM_bytes": 8285597696
+      },
+      "estimated_training_seconds": 4717.175399979169,
+      "ordinary_only": true,
+      "new_formal_updates": 0,
+      "time": "2026-12-09T05:59:10.796322+08:00",
+      "environment": {
+        "python": "C:\\Users\\LZX\\anaconda3\\python.exe",
+        "torch": "2.14.0+cu132",
+        "numpy": "2.4.6",
+        "Pillow": "12.3.0",
+        "OpenCV": "4.11.0",
+        "GPU": "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "RAM_total": 33954316288,
+        "platform": "Windows-11-10.0.26300-SP0"
+      }
+    },
+    "preflight_sha256": "b33d5e801bee412a407fd6eac2217d18bfeafe8532fd3c8f0fc5ef65f49fede1"
+  },
+  "ordinary_only": true,
+  "formal_training_runs": 1,
+  "updates": 7000,
+  "no_full8000_refit": true,
+  "sources_sha256": {
+    "实验规划/PJ3_v25_RGB残差单主干_冲分与全程选点方案_20261209.md": "8821db87d92f23ebbf8a989c233f872ecb51e4e5dfe5fecc89280a4424f7973f",
+    "实验规划/PJ3_v25_执行队列_20261209.json": "9b272c4019aa46e6f7264840aed68f0f35f81f544594ccc73cf2a16015baf8e8",
+    "AGENTS.md": "a9b179de62cd624b4c1e7a997d1347ceed536cc2a08343ecf362e69c43b7575f",
+    "research/competition_update_20261125/train_metadata.json": "fd288433577831f2f6e75e5ae6ddbd8fe229a260a4af98747c2f373fa3fb27fb",
+    "research/competition_update_20261125/rgb_cache.json": "696f945df5dcc408a8e244ed573954d80128ea0f24c88cfe7808861a337bcbac",
+    "research/rgb_residual_v25_20261209/checks/identity.json": "d6f5c5fa35e316f40c6e2c7f29f3d340efa9eb00b9f1a9eaa81ed33cfe80be0f",
+    "research/rgb_residual_v25_20261209/checks/runtime.json": "9d6ef4fb50817010f1d86b7de5dba9c05f17d847d92354a779fd27b2ccdfdbdc",
+    "scripts/architecture_methods_models_v1.py": "340b6ea3000c0850cfd4043d16a11068bbfe6763abed167accb060daa72c93a2",
+    "scripts/history_control_v22/data.py": "b833bcd428fecd5d4e0a68336c8b1980c004222846705547e1ff050b366b26ba",
+    "scripts/robust_single_v19/data.py": "a7356b455e52be255eefece4c743284057754a3be4b5578a1f1bb9428c7a30cd",
+    "scripts/rgb_residual_v25/__init__.py": "91fa8c94100a4cc67b3b9070aa2cbc0620c87b9c5495986063df6ac7126fe531",
+    "scripts/rgb_residual_v25/common.py": "7f2e7ca8aae7d5d1ab6c330486c172b97278670d25585482be9038f9088fbdd0",
+    "scripts/rgb_residual_v25/data.py": "e4483214a2fcae4a1b74d00ab5ea97b33ed7fcd7f12ac2f11f239633962a1fc1",
+    "scripts/rgb_residual_v25/delivery.py": "d103429cd9c3c01b8b0d2833d4b4dd633aabd704b4c699194039f9f7974a1341",
+    "scripts/rgb_residual_v25/entry.py": "fb4116fff33337055c5a5d112023ea445338f4dff367f5f39d21cd7101281616",
+    "scripts/rgb_residual_v25/evaluation.py": "b35cc4119d0c38f78f408a271120188862dcc65e8561acf86ebc1dd96ac90162",
+    "scripts/rgb_residual_v25/models.py": "ddffbfaa54c1d74e068c22d5c0044d951b62a9c926383262a0486dbb2e4a6e98",
+    "scripts/rgb_residual_v25/preflight.py": "95d73607a3f7cc93a587aaf1e7c04864a164bbd9c1c134b5f4e3334f1ff421f1",
+    "scripts/rgb_residual_v25/runtime_check.py": "7c7e683bb8b002b02d6aa9a5900068eda61a8613dcb54c4e1a78493599120f99",
+    "scripts/rgb_residual_v25/training.py": "41af6ef9e875f6ee8e77723e5f0a1cb6bd3c9821158bf6314b7079871c5f6a00",
+    "research/complementary_residual_v23_20261207/roles/fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research/complementary_residual_v23_20261207/roles/select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research/complementary_residual_v23_20261207/roles/cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271",
+    "research/complementary_residual_v23_20261207/roles/test1000.csv": "b9701c80be4e29e5a7f376b7b61cf2b6a1b8e5c38d1c44915d8be8f7a15e4139"
+  }
+}

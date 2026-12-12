@@ -1,0 +1,10 @@
+{
+  "score": 0.775,
+  "source": "user report in this chat for the most recently delivered b40 raw single CSV",
+  "submission": "research\\cross_scale_v28_20261210\\delivery\\submission_V28_A4_CSR_s17_b40_raw_single_selected_review.csv",
+  "submission_sha256": "60fd948022781a11330595251ee099b0830868c5507d07868b0d3e82d279d994",
+  "checkpoint_sha256": "4321bff7eb8891d46b30d999d85cb3fc5f1d77063e4c2be74612e5bb619a83c0",
+  "independently_fetched_from_leaderboard": false,
+  "full1000_scoring_confirmed": null,
+  "exact500_AI_scoring_confirmed": null
+}

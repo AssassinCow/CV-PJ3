@@ -1,0 +1,15 @@
+{
+  "version": "V30_phase_sampling_v1_20261210",
+  "variants": ["APS", "SHIFT"], "seed": 17,
+  "training_enabled": true, "blocks": 50, "updates_per_block": 175, "updates": 8750,
+  "effective_batch": 32, "microbatch": 8, "workers": 4, "parameters": 126289,
+  "conditions": ["P0_RAW", "P1_J75", "P2_PRE384", "P3_MID384", "U4", "U6"],
+  "W_conditions": ["Dscale_255_mid", "Dscale_256_mid", "Dscale_257_mid"],
+  "diagnostic_blocks": [10, 20, 30, 32, 34, 35, 36, 38, 40, 42, 44, 45, 46, 48, 50],
+  "phases": [[0, 0], [0, 1], [1, 0], [1, 1]],
+  "threshold": 0.5, "CMA_microbatches": 320,
+  "engineering_updates_maximum": 6,
+  "EMA": false, "SWA": false, "pretrained": false, "external_images": false,
+  "full8000_refit": false, "automatic_test_export": false, "automatic_upload": false,
+  "monitor_interval_seconds": 900
+}

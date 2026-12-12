@@ -1,0 +1,73 @@
+{
+  "version": "V31.0_design_only_20261211",
+  "status": "plan_only_no_training_authorization",
+  "training_enabled": false,
+  "preflight_training_enabled": false,
+  "automatic_test_inference": false,
+  "automatic_upload": false,
+  "plan": "实验规划/PJ3_v31_有符号分带主干与幅值对照_具体实验方案_20261211.md",
+  "primary": {"name": "A_SIGNED", "run": "V31_A_SIGNED_s17", "parameters_expected": 365905, "BN_modules_expected": 15},
+  "conditional_models": [
+    {"name": "B_MAG", "requires_review_after": "A_SIGNED", "automatic": false, "parameters_expected": 365905, "BN_modules_expected": 15, "difference": "abs_of_LH_HL_HH_before_shared_encoder_all_paths"},
+    {"name": "C_CAP", "automatic": false, "base": "Ferret_dim56", "parameters_expected": 369517, "difference": "approximate_capacity_control_not_BN_or_FLOP_match"},
+    {"name": "L_LINEAR", "automatic": false, "parameters_expected": 365905, "BN_modules_expected": 15, "difference": "prefusion_ReLU_to_Identity_preserve_BN_and_postfusion_nonlinearity"}
+  ],
+  "architecture": {
+    "input": [3, 512, 512], "frontend": "original_MaskMedian_FP32_after_original_normalization",
+    "haar": {"kernel": 2, "stride": 2, "padding": 0, "fixed_buffer": true, "order": ["LL", "LH", "HL", "HH"], "layout": "band_major", "all_four_bands_retained": true, "AvgPool_before_encoding": false},
+    "prefusion_encoder": {"conv_kernel": 3, "groups": 4, "channels": "4C_to_4C", "bias": false, "BN": true, "activation_A_B": "ReLU"},
+    "shared_encoded_input_for_main_and_shortcut": true,
+    "stages": [{"C": 16, "Cout": 32, "resolution_out": 256}, {"C": 32, "Cout": 64, "resolution_out": 128}, {"C": 64, "Cout": 128, "resolution_out": 64}],
+    "unchanged": ["cbr1", "two_stride1_DSBlocks", "final_pointwise", "GAP", "Dropout0.2", "single_linear_head"],
+    "invariance_guarantee": false,
+    "whole_network_lossless_claim": false
+  },
+  "training": {
+    "fit": "fit6800", "select": "select600", "cal": "cal600_reused_confirmation_only",
+    "seed": 17, "blocks": 50, "updates_per_block": 175, "updates": 8750,
+    "effective_batch": 32, "microbatch": 8, "microbatch_real_AI": [4, 4],
+    "optimizer": "AdamW", "peak_lr": 0.0003, "weight_decay": 0.0001,
+    "schedule": "unchanged_original_rate_for_global_step", "warmup_updates": 875, "cosine_horizon": 26250, "quarter_LR_step": 5250,
+    "BN_momentum": 0.1, "BN_eps": 0.00001, "gradient_clip": 10,
+    "label_smoothing": 0.0, "train_precision": "BF16", "residual_precision": "FP32", "eval_precision": "FP32", "TF32": false,
+    "processing": "original_M", "slots_per_class": {"raw": 6, "direct": 4, "pre": 3, "mid": 3},
+    "EMA": false, "SWA": false, "pretrained": false, "external_images": false, "full8000_refit": false,
+    "D4": false, "phase_shift_augmentation": false,
+    "monitor_interval_seconds": 900
+  },
+  "preflight": {"engineering_optimizer_executions_maximum": 6, "discard_preflight_states": true, "GPU_memory_ceiling_GiB": 10.5, "microbatch_change_requires_versioned_contract": true},
+  "evaluation": {
+    "conditions": ["P0_RAW", "P1_J75", "P2_PRE384", "P3_MID384", "U4", "U6"],
+    "G": "equal_mean_of_five_nonraw_conditions_same600_images",
+    "states_per_block": ["raw", "CMA"], "BN_calibration_blocks": "all_1_to_50_before_candidate_ranking",
+    "CMA_microbatches": 320, "CMA_microbatch": 8, "CMA_dataset": "fit6800_original_M_FP32",
+    "diagnostic_role": "scale128_subset_of_select600",
+    "diagnostic_blocks": [10, 20, 30, 32, 34, 35, 36, 38, 40, 42, 44, 45, 46, 48, 50],
+    "W_conditions": ["Dscale_255_mid", "Dscale_256_mid", "Dscale_257_mid"],
+    "phase_shifts": [[0, 0], [0, 1], [1, 0], [1, 1]],
+    "structure_windows": [[31, 40], [41, 50]], "fixed_anchors": [40, 50],
+    "phase_target_as_hard_gate": false, "G_AUC_09510_as_universal_gate": false
+  },
+  "selection": {
+    "scope": "all50_blocks_raw_and_CMA_together_100_states",
+    "role_coverage": ["RAW_BCE", "RAW_BA", "G_AUC", "G_BALANCE", "WEAK_AI", "EARLY_b10_30", "REFERENCE_b40_raw_CMA", "END_b50_raw_CMA"],
+    "automatic_single_metric_primary": false,
+    "BN_four_metric_dominance_only": false,
+    "raw_BA_05pp_as_automatic_CMA_veto": false,
+    "dev_shortlist_maximum": 3,
+    "shortlist_freeze_before_cal_and_test": true,
+    "cal_may_retune_selection_rules": false,
+    "test_inference_requires_execution_authorization_and_rules_check": true,
+    "test_inference_scope": "once_per_frozen_candidate_maximum3_no_new_pool_after_counts",
+    "test_distribution_review_required_if_test_inference_authorized": true,
+    "distribution_fields": ["AI_Real_counts", "probability_and_logit_quantiles", "near_boundary_count_abslogit_lt05", "old_FS_agreement_and_both_flip_directions", "Spearman", "same_block_BN_changes", "development_class_conditional_recalls"],
+    "test_counts_may_alone_determine_order": false,
+    "test_statistics_assisted_reordering_must_be_disclosed": true,
+    "assume_test_exact500_500": false,
+    "fit_threshold_or_fusion_to_counts": false,
+    "inference": "single_full512_FP32_no_TTA", "threshold": 0.5,
+    "deliver_primary_CSV_maximum": 1, "deliver_alternative_CSV_maximum": 1,
+    "model_review_required_before_next_model": true
+  },
+  "budget": {"primary_formal_updates": 8750, "with_B": 17500, "with_B_C_CAP_L_LINEAR": 35000, "paired_second_seed": "not_automatic_not_included", "per_model_CMA_forward_microbatches": 16000}
+}

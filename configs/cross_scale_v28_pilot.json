@@ -1,0 +1,21 @@
+{
+  "version": "V28.2_A4_pilot_authorized_20261210",
+  "variant": "A4_CSR", "run": "V28_A4_CSR_s17",
+  "training_enabled": true, "automatic_test_export": false,
+  "seed": 17, "updates": 7000, "blocks": 40, "updates_per_block": 175,
+  "fit": "fit6800", "select": "select600", "cal": "cal600",
+  "effective_batch": 32, "microbatch": 8, "workers": 4,
+  "parameters": 141649, "threshold": 0.5,
+  "conditions": ["P0_RAW", "P1_J75", "P2_PRE384", "P3_MID384", "U4", "U6"],
+  "W_conditions": ["Dscale_255_mid", "Dscale_256_mid", "Dscale_257_mid"],
+  "W_blocks": [20, 30, 32, 34, 35, 36, 38, 40],
+  "branch_diagnostic_updates": [1, 2, 5, 10, 25, 50],
+  "branch_diagnostics_each_block_end": true,
+  "relation_scale_mode": "original_no_shared_RMS",
+  "CMA_risk_guard": {"G_BA_gain": 0.03, "raw_BA_floor": -0.005, "G_AUC_floor": -0.0025},
+  "CMA_microbatches": 320,
+  "comparison": "historical_reference_only_not_matched_architecture_ablation",
+  "automatic_controls": false, "automatic_seed29": false,
+  "pretrained": false, "external_images": false, "full8000_refit": false,
+  "EMA": false, "SWA": false, "D4": false, "automatic_upload": false
+}

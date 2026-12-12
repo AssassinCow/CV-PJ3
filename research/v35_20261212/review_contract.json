@@ -1,0 +1,70 @@
+{
+  "training_contract_sha256": "89357161d92d0aa741cd3feb72ba1898b1e5546fc5413b622b7b51b5e67f7ca2",
+  "review_source_sha256": "4c7e4b6e5c81198e5813b76a4eb8d58862ba243af0295effd245610bedcc9826",
+  "archived_baseline_contract_sha256": "3f8ba84c9d99296fcfee80cdd169fa52a9a2c775a24fb2fb4335b667d95480d8",
+  "review_inputs": {
+    "scripts\\v34_review.py": "b6f912b3b044fbd0687b5c3096a4736389e158b0bf1a543957ae83fe3ebfebe5",
+    "scripts\\v33_review.py": "aec6537f768cdff11c09941af8e0b610d441d8338e6417f5c0ac0e51f3b3e9f0",
+    "scripts\\v33_run.py": "cc7f1b8be8d8f60427f34eabddd2955a4b7f3e485ce150275d5ebd9478c49ff3",
+    "scripts\\robust_single_v19\\data.py": "a7356b455e52be255eefece4c743284057754a3be4b5578a1f1bb9428c7a30cd",
+    "scripts\\history_control_v22\\data.py": "b833bcd428fecd5d4e0a68336c8b1980c004222846705547e1ff050b366b26ba",
+    "research\\complementary_residual_v23_20261207\\roles\\test1000.csv": "b9701c80be4e29e5a7f376b7b61cf2b6a1b8e5c38d1c44915d8be8f7a15e4139",
+    "data\\versions\\ai_detection_20261125\\sample_submission.csv": "d93b03eb5946dc298b711340559911633ef36d8932b9b152aaa794f6fd05b934"
+  },
+  "controls": {
+    "A": "R",
+    "B": "A"
+  },
+  "threshold": 0.5,
+  "window": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "all_block_conditions": [
+    "P0_RAW",
+    "P3_MID384"
+  ],
+  "other_blocks": [
+    32,
+    34,
+    36,
+    38,
+    40
+  ],
+  "select_conditions": [
+    "P0_RAW",
+    "P1_J75",
+    "P2_PRE384",
+    "P3_MID384",
+    "U4",
+    "U6"
+  ],
+  "cal_conditions": [
+    "P0_RAW",
+    "P1_J75",
+    "P2_PRE384",
+    "P3_MID384",
+    "U4",
+    "U6",
+    "G2",
+    "Dscale_320_resize",
+    "Dscale_320_mid"
+  ],
+  "development_policy": {
+    "window_TPR_gain": 0.02,
+    "AUC_floor": -0.002,
+    "P0_BA_floor": -0.01,
+    "clean_real_recall_floor": -0.02,
+    "FPR": 0.1,
+    "bootstrap_draws": 5000
+  },
+  "created": "2026-12-12T15:14:51.341638+08:00"
+}

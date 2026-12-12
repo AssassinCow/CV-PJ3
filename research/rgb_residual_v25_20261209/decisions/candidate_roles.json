@@ -1,0 +1,13 @@
+{
+  "roles": {
+    "RAW_BCE": 35,
+    "RAW_ACC": 35,
+    "PRESSURE": 36,
+    "ENDPOINT": 40
+  },
+  "all_40_blocks_reviewed": true,
+  "early_pressure_candidate_warning": false,
+  "test_used": false,
+  "predict_AI_balance_used": false,
+  "time_frozen": "2026-12-09T16:15:07.044736+08:00"
+}

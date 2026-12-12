@@ -43,6 +43,8 @@ node_modules/
 !/research/**/synthesis/*.csv
 !/research/**/decisions/*.json
 !/research/**/decisions/**/*.json
+!/research/cross_scale_v28_20261210/feedback_0775/reported_feedback.json
+!/research/v35_20261212/review_contract.json
 !/research/history_control_v22_20261206/historical_feedback_registry.csv
 !/research/history_control_v22_20261206/paired_tail_comparison.csv
 !/research/history_control_v22_20261206/retrospective_panel_audit.csv

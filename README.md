@@ -18,6 +18,8 @@
 
 ## 阅读顺序
 
+[F_S 架构扩展](docs/FS_ARCHITECTURE.md)记录 V28 跨尺度主干、V35 双尺度入口、组合结构自检和各自的成绩状态。
+
 1. [实验导航](experiments/README.md)：研究问题、保留模型、关键对照与255条运行索引。
 2. [复现指南](docs/REPRODUCIBILITY.md)：环境、冻结配置、历史训练入口和推理。
 3. [数据说明](data/README.md)：当前数据revision与旧版本的区别。

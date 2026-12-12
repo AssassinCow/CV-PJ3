@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "scripts/v34_train.py": "a38fc236e2cd6470747e785f16557a5921b4e7a87a073b1604b2b7059187f968",
+    "实验规划/PJ3_v34_FS双分辨率与容量对照_具体实验方案_20261212.md": "0b6638aae601ef0b2b5dc67b20060dd29c55c02162f5d548e166ae445136f2d8",
+    "AGENTS.md": "a9b179de62cd624b4c1e7a997d1347ceed536cc2a08343ecf362e69c43b7575f",
+    "scripts/architecture_methods_models_v1.py": "340b6ea3000c0850cfd4043d16a11068bbfe6763abed167accb060daa72c93a2",
+    "scripts/cross_scale_v28/data.py": "78b5efd4c6430876e1c47c03583b0e7a49bbf6fa93af83e91f2509c4c18e632a",
+    "scripts/cross_scale_v28/common.py": "37027759c7f906f361b7b5d7e7d0f868fded46b84bd96d9fabfd11eeef6776c6",
+    "scripts/hypotheses_v16/runner.py": "594d0ccdb0532442ce3debd43f181af74505ae587eca42355585492be4dbda0f",
+    "scripts/hypotheses_v16/common.py": "c2afa56cc36b4e912c78e1c99b599c13c40be2030ed50e0c001b9c3a85957d11",
+    "scripts/domain_v15/common.py": "5c7d2b459ef11a699aeee02b19d0618a0bfeae258c0d35bfc5f249ca8aca82d0",
+    "scripts/history_control_v22/data.py": "b833bcd428fecd5d4e0a68336c8b1980c004222846705547e1ff050b366b26ba",
+    "runs/V22_M_OLD_s17/config.json": "81ffd7fd1de40c2d892a8cc2dcf721cf6783923941e00e902b2b44a22341bc85",
+    "research/complementary_residual_v23_20261207/roles/fit6800.csv": "00b122119600f4064c87e8153608d475e7d763f73a52b91036ecd7d1bd6e6f96",
+    "research/complementary_residual_v23_20261207/roles/select600.csv": "fd048864563125e4913a1ebbd6dffb8b292142f10e133f2eb6dc17024be39812",
+    "research/complementary_residual_v23_20261207/roles/cal600.csv": "224f52bf7471e3eeb1e974bb9c92c90ef9ed26c8827e9a7de978ce07c57b5271",
+    "research/complementary_residual_v23_20261207/roles/test1000.csv": "b9701c80be4e29e5a7f376b7b61cf2b6a1b8e5c38d1c44915d8be8f7a15e4139"
+  },
+  "seed": 17,
+  "microbatch": 8,
+  "variants": [
+    "FS32",
+    "DUAL32",
+    "FS48"
+  ],
+  "updates_per_variant": 7000,
+  "preflight_sha256": "316d0ad71b02f24a11d1506acde69cf7dde9e8f77f7d211e5271e4585da09b17"
+}
