@@ -1,4 +1,7 @@
 __pycache__/
+/build/
+/dist/
+*.egg-info/
 *.py[cod]
 .venv*/
 .env
@@ -31,6 +34,7 @@ node_modules/
 *.bbl
 *.synctex.gz
 *.pdf
+!/report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret_v21讲稿.pdf
 *.xlsx
 *.inspect.ndjson
 

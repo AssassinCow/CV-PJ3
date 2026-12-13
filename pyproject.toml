@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mscr-ferret"
+version = "0.1.0"
+description = "A lightweight multi-scale residual detector for AI-generated images"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy>=1.24", "Pillow>=9.1"]
+
+[project.urls]
+Repository = "https://github.com/AssassinCow/CV-PJ3"
+
+[project.scripts]
+mscr-predict = "mscr_ferret.cli:main"
+
+[tool.setuptools]
+packages = ["mscr_ferret"]
+py-modules = ["scripts.architecture_methods_models_v1", "scripts.cross_scale_v28.models"]
+include-package-data = false

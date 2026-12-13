@@ -1,7 +1,7 @@
 # 历史证据
 
-冻结源码路径、合同哈希和Pre引证要求部分原目录保持不变。阅读从`experiments/README.md`与`results/main_results.csv`进入，不按日期遍历所有实验。
+最终汇报使用的架构对照和消融见[结果说明](../docs/RESULTS.md)，对应实验入口见[实验索引](../experiments/README.md)。本目录保留各次实验当时的协议、反馈和选点记录。
 
 重要报告、roles、合同、汇总与外部反馈保留本地。大缓存和非锚点检查点移到`E:/tmp/PJ3_repository_archive_20261207_195329/payload/`，清单与恢复见`docs/ARCHIVE.md`。
 
-`antigravity_review_20261207/pre_deliverables/`仍保存Pre故事板、审计与阶段3、4材料。私人完整对话不默认进入Git。在线PPT位置见其中阶段状态和交接文档。
+2026-12-07 的 F_S 预答辩材料保存在 `antigravity_review_20261207/pre_deliverables/`，包括当时的[关键指标底账](antigravity_review_20261207/pre_deliverables/evidence/关键指标底账.csv)和[主张与证据映射](antigravity_review_20261207/pre_deliverables/evidence/主张与证据映射.csv)。MSCR-Ferret 终稿及讲稿见[报告入口](../report/当前版本说明.md)。

@@ -4,7 +4,7 @@
 
 使用既有Ferret-S骨干及中值残差，来源为[xigua7105/FerretNet](https://github.com/xigua7105/FerretNet)。固定适配为`scripts/architecture_methods_models_v1.py`，来源快照与等价性记录位于`research/web_lookup_20261125/sources/`和`research/architecture_methods_v1_20261126/`。
 
-中值窗口中心在归一化空间置常数0，再对9个元素取中值，不能改称普通8邻域中值。F_S的任务适配包括处理分布、微批类别组织、训练合同与匹配对照，不将骨干标为原创。
+中值窗口中心在归一化空间置常数 0，再对九个元素取中值。终稿第 4–5 页沿用该骨干，加入 512² 全图、对称混合压缩和真假交错微批。第 6–7 页的项目设计为多尺度残差入口（MS）与跨尺度关系卷积（CR），详见[架构说明](FS_ARCHITECTURE.md)。
 
 ## NPR与FreqNet
 

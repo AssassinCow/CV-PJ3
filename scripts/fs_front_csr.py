@@ -3,18 +3,8 @@
 import torch
 
 from scripts.architecture_methods_models_v1 import Ferret
-from scripts.cross_scale_v28.models import CSRConv, build_model as build_csr
-from scripts.v35_train import FrontDualFerret
-
-
-def build_model(seed=17) -> FrontDualFerret:
-    """Build random weights for normalized NCHW RGB input and one logit per image."""
-    with torch.random.fork_rng(devices=[]):
-        torch.random.default_generator.manual_seed(seed)
-        model = FrontDualFerret()
-        # V28 preserves the same seeded Ferret feature weights.
-        model.feature = build_csr(seed).feature
-    return model
+from scripts.cross_scale_v28.models import CSRConv
+from mscr_ferret.model import FrontDualFerret, build_model
 
 
 @torch.inference_mode()

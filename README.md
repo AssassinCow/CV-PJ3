@@ -1,83 +1,54 @@
-# PJ3：处理历史偏移下的紧凑残差图像检测
+# MSCR-Ferret
 
-计算机视觉课程的AI生成图像二分类实验仓库。所有模型从零训练，不使用预训练权重或外部训练图像。
+用于 AI 生成图像检测的轻量 PyTorch 模型。真假图像的压缩和缩放历史不同，模型可能借此判断类别。MSCR-Ferret 在两类样本上使用相同的处理配额，在 512² 输入和 256² 输入上分别提取中值残差，并在四个主干块中比较不同感受野的响应。模型从零训练。
 
-当前保留的单模型是 **F_S：中心置0的3×3中值残差、Ferret-S紧凑主干与两类对称M处理**。普通b40权重含126,289个部署参数，历史已报比赛Accuracy为0.773。这是当前候选记录，尚非跨种子总体最优结论。
+终稿报告的单模型准确率为 **0.800**，同表 F_S 基线为 **0.768**。MSCR-Ferret 含 **147,809** 个可学习参数。架构和参数可在 CPU 上验证；对应 0.800 的权重和比赛提交文件尚缺。[架构对照与消融](docs/RESULTS.md) · [PPT 与讲稿](report/当前版本说明.md)
 
-## 主要结果
+## 安装
 
-| 阶段或对照 | 模型 | 部署参数 | 历史所报Accuracy |
-|---|---|---:|---:|
-| 输入与处理起点 | FI1，第31轮 | 1,437,761 | 0.669 |
-| 强参照 | B0，普通b40 | 1,437,761 | 0.766 |
-| 当前单模型 | F_S，普通b40 | 126,289 | **0.773** |
-| 同主干前端对照 | A_NM，普通b40 | 126,289 | 0.740 |
-| 同参双残差探针 | C_DUP / C_COMP | 126,721 | 均0.759 |
-
-成绩来自已保存的历史反馈，本次整理未重新读取排行榜。跨阶段训练规模、结构和配方不同，分差不作为单模块因果贡献。双模型0.791仅列补充结果。详见[结果解释](docs/RESULTS.md)及[完整底账](results/main_results.csv)。
-
-## 阅读顺序
-
-[F_S 架构扩展](docs/FS_ARCHITECTURE.md)记录 V28 跨尺度主干、V35 双尺度入口、组合结构自检和各自的成绩状态。
-
-1. [实验导航](experiments/README.md)：研究问题、保留模型、关键对照与255条运行索引。
-2. [复现指南](docs/REPRODUCIBILITY.md)：环境、冻结配置、历史训练入口和推理。
-3. [数据说明](data/README.md)：当前数据revision与旧版本的区别。
-4. [来源与贡献边界](docs/THIRD_PARTY.md)：复用架构与适配说明。
-5. [归档与恢复](docs/ARCHIVE.md)：过时文件位置与恢复方法。
-
-## 快速检查
-
-在仓库根目录执行，不会启动训练或下载数据：
+需要 Python 3.10 或更高版本，以及支持该 Python 版本的 PyTorch。
 
 ```bash
-python tools/check_repository.py --public
-python tools/check_repository.py --local
-python tools/check_repository.py --model
-python tools/predict.py --help
+git clone https://github.com/AssassinCow/CV-PJ3.git
+cd CV-PJ3
+python -m venv .venv
 ```
 
-`--public`检查Git克隆所需源码和轻量证据；`--local`还核对本机保留资产；`--model`仅在CPU严格加载F_S和核对参数，不进行图片推理。
-
-## 环境与推理
-
-先按硬件选择相容的PyTorch/CUDA，再安装依赖。依赖版本与限制详见复现指南，未自动安装或替换本机环境。
+激活环境，PowerShell 使用 `.\.venv\Scripts\Activate.ps1`，Linux 和 macOS 使用 `source .venv/bin/activate`。随后在仓库根目录安装：
 
 ```bash
-python -m pip install -r requirements.txt
-python -m pip install -r requirements-experiments.txt
-python tools/predict.py --checkpoint runs/V16_F_S_s17/checkpoints/raw/block040.pt --input /path/to/images --output outputs/predictions.csv --device cpu
+python -m pip install .
+mscr-predict --help
 ```
 
-推理固定FP32、512×512 RGB和阈值0.5，输出ID、logit、概率与预测，不覆盖既有文件。任意目录输出不是已核验比赛提交，官方导出还需匹配模板ID。数据和权重不进入Git。
+## 使用
 
-## 目录
+以下示例用随机初始化的模型做一次前向，无需数据集或检查点。输入为已经按 RGB 均值、标准差归一化的张量，输出为每张图一个 logit。
 
-```text
-configs/       冻结配置与最终F_S快照
-src/           公共训练、数据与模型实现
-scripts/       保留原路径的阶段实验源码
-tools/         仓库检查、F_S推理与可恢复归档
-experiments/   分阶段导航、运行索引和轻量历史元数据
-results/       结果、主张、来源和公开证据清单
-docs/          复现、解释、来源、归档与历史说明
-checkpoints/   检查点身份索引，不存Git权重
-splits/        冻结划分
-research/      路径兼容的历史证据，仅公开轻量子集
-data/          本地数据与说明，不提交图像和缓存
-runs/          本地保留关键运行，不提交Git
-report/        论文模板与报告材料
+```python
+import torch
+from mscr_ferret import build_model
+
+model = build_model().eval()
+with torch.inference_mode():
+    logits = model(torch.zeros(1, 3, 512, 512))
+print(logits.shape)  # torch.Size([1, 1])
 ```
 
-冻结脚本存在跨阶段调用与源码哈希，因此未机械重命名。阅读入口集中至docs、experiments和results，其他原轨迹可从E盘归档恢复。
+有对应普通权重时，可从任意目录运行下列命令。输入目录应包含原生 512×512 RGB 图像。预测 CSV 包含图像名、logit、AI 概率和按 0.5 阈值判定的类别，0 为真实、1 为 AI。
 
-## 实验边界
+```bash
+mscr-predict --model mscr --checkpoint /path/to/mscr_raw.pt --input /path/to/images --output predictions.csv --device cpu
+```
 
-- 标签0真实、1为AI。测试图与推断标签不进入训练，不按测试预测数量调阈值。
-- F_S使用6,800图、7,000次更新，40个block不等于40个完整epoch。
-- M每类16张为6 raw、4 direct、3 pre、3 mid，raw仍占37.5%。
-- 2026-12-02后只用普通权重；早期EMA历史保留，不追溯宣称全部历史实验无EMA。
-- 贡献定位为任务适配与匹配实证，不宣称发明Ferret或NPR。
-- 尚未指定再分发许可证，第三方授权边界见来源说明。
+## 仓库导航
 
-本轮未执行Git提交、远程发布或比赛上传。
+| 想了解的内容 | 入口 |
+|---|---|
+| 安装包源码与命令行实现 | [mscr_ferret](mscr_ferret) · [打包配置](pyproject.toml) |
+| 数据版本、划分与训练配方 | [数据说明](data/README.md) · [复现指南](docs/REPRODUCIBILITY.md) |
+| MS 入口与 CR 主干的实现 | [架构说明](docs/FS_ARCHITECTURE.md) |
+| 报告中的数字及对应证据 | [终稿成绩表](results/report_results.csv) · [逐页结果说明](docs/RESULTS.md) |
+| 修改代码、在本地运行 CI 检查 | [贡献指南](CONTRIBUTING.md) · [GitHub Actions 配置](.github/workflows/validate.yml) |
+| 上游实现与使用条件 | [第三方来源](docs/THIRD_PARTY.md) |
+| 已移出的日志和早期实验入口 | [归档说明](docs/ARCHIVE.md) |

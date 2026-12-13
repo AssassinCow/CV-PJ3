@@ -1,0 +1,26 @@
+{
+  "candidates": {
+    "A4_JPEG_ONLY": {
+      "variant": "A4_JPEG_ONLY",
+      "block": 40,
+      "state": "raw",
+      "checkpoint_sha256": "0e017d50be28f1a5fea6fc2ea61dda7431b413f24ed4ea97f9ff0cdaa12a4dd1",
+      "center_crop": null
+    },
+    "A5_RANDOM_MICRO": {
+      "variant": "A5_RANDOM_MICRO",
+      "block": 40,
+      "state": "raw",
+      "checkpoint_sha256": "a11d988ddb5fa4ca2cfa90c5540fc556811fe4dc4504a531ab89c422b0f9be9f",
+      "center_crop": null
+    },
+    "A6_CENTER224": {
+      "variant": "A6_CENTER224",
+      "block": 40,
+      "state": "raw",
+      "checkpoint_sha256": "2239257868264943dbf2f135dd0c9d8094307122dffea2e78977aa1b7b0660a6",
+      "center_crop": 224
+    }
+  },
+  "rule": "fixed b40"
+}
