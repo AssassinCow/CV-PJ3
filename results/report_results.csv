@@ -2,11 +2,11 @@ model_id,slides,comparison,metric,value,delta_pp_vs_report_fs,parameter_count,sc
 ALL_REAL,2-3,task_reference,test_accuracy,0.500,,0,final_report,report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx
 NEW1_DEV,2,raw_baseline,dev_accuracy,0.9983333333333333,,1437761,historical_dev_metric,research/antigravity_review_20261207/pre_deliverables/evidence/开发与诊断指标底账.csv
 NEW1_BOUND,2,raw_baseline,conditional_test_accuracy_ceiling,0.531,,1437761,conditional_bound,research/antigravity_review_20261207/pre_deliverables/evidence/开发与诊断指标底账.csv
-B0,3,backbone_reference,test_accuracy,0.766,,1437761,final_report_and_historical_record,research/history_control_v22_20261206/historical_feedback_registry.csv
-FS,3-10,architecture,test_accuracy,0.768,0,126289,final_report,report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx
-CR,3;7;9-10,architecture,test_accuracy,0.786,+1.8,141649,final_report,report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx
-MS,3;6;9-10,architecture,test_accuracy,0.790,+2.2,132449,final_report,report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx
-MSCR,3;9-10,architecture,test_accuracy,0.800,+3.2,147809,final_report,report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx
+B0,,backbone_reference,test_accuracy,0.766,,1437761,historical_record,research/history_control_v22_20261206/historical_feedback_registry.csv
+FS,3-4;6-10,architecture,test_accuracy,0.768,0,126289,reported_submission,results/submissions/fs_0.768.csv
+CR,3;7;9,architecture,test_accuracy,0.786,+1.8,141649,reported_submission,results/submissions/fs_cr_0.786.csv
+MS,3;6;9,architecture,test_accuracy,0.790,+2.2,132449,reported_submission,results/submissions/fs_ms_0.790.csv
+MSCR,3;9-10,architecture,test_accuracy,0.800,+3.2,147809,reported_submission,results/submissions/mscr_ferret_0.800.csv
 NO_RAW,8,training_ablation,test_accuracy,0.753,-1.5,126289,final_report_and_historical_record,research/antigravity_review_20261207/pre_deliverables/evidence/关键指标底账.csv
 NPR,4;8,training_ablation,test_accuracy,0.740,-2.8,126289,final_report_and_historical_record,research/history_control_v22_20261206/historical_feedback_registry.csv
 RECT,4;8,training_ablation,test_accuracy,0.708,-6.0,126289,final_report_and_historical_record,research/antigravity_review_20261207/pre_deliverables/evidence/关键指标底账.csv

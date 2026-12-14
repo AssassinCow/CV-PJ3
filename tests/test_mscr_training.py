@@ -34,6 +34,16 @@ class TrainingTests(unittest.TestCase):
                            (6999, 6.476149554789964e-05)]:
             self.assertAlmostEqual(entry.learning_rate(step, cfg), rate, places=14)
 
+    def test_split_membership(self):
+        roles = entry.read_roles()
+        def values(rows, key):
+            return {row[key] for row in rows}
+
+        for key in ('image_id', 'group_id', 'pixel_sha256'):
+            fit, select, cal = (values(roles[name], key) for name in ('fit6800', 'select600', 'cal600'))
+            self.assertTrue(fit.isdisjoint(select | cal), key)
+            self.assertTrue(select.isdisjoint(cal), key)
+
     def test_resume_and_selection(self):
         # Two tiny synthetic steps on a toy classifier exercise optimizer, dropout and resume.
         def toy():

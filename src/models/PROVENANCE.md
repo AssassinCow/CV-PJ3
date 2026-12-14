@@ -1,5 +1,9 @@
 # Detector implementation provenance
 
+This note covers the four historical controls in [src.models](__init__.py).
+For the submitted MSCR-Ferret architecture and the three training ablations, see
+[model sources](../../docs/THIRD_PARTY.md) and [submission records](../../results/submissions/README.md).
+
 All four model factories initialize weights randomly. No pretrained model,
 teacher, diffusion checkpoint, CLIP encoder, or external feature cache is used.
 The output is one binary-classification logit per image, shaped `[B, 1]`.
@@ -13,8 +17,8 @@ The training code must define the correspondence between label 1 and AI images.
 | FreqNet | https://github.com/chuangchuangtan/FreqNet-DeepfakeDetection/tree/2c6bd020cda1c0001e7a7d30ebd2dd5c55b5a8b6 | `509149c9862dedd644bb4ae9848cc0809f97fdc82bd20f2574153947b3f8b411` |
 
 NPR source: `networks/resnet.py`. FreqNet source: `networks/freqnet.py`.
-Verbatim source snapshots are retained as nonimported `.txt` files in `upstream/`
-for independent numerical comparison. The source hashes above refer to the
+Git revision `946dc82` contains the reference snapshots under
+`src/models/upstream/` for independent numerical comparison. The source hashes above refer to the
 downloaded HTTP response bytes; a local snapshot hash is reported by verification.
 Sources were checked on 2026-11-19. No license file was found at the conventional
 `LICENSE`, `LICENSE.md`, or `LICENSE.txt` paths at these revisions; no license
@@ -70,12 +74,8 @@ an unmodified command-line default are different protocols. Any shared AdamW,
 cosine schedule, altered augmentation, or shortened pilot used in this project
 must be recorded as an experimental choice rather than an official recipe.
 
-Run the CPU verification from the project root:
-
-```powershell
-& 'C:\Users\LZX\anaconda3\python.exe' -m src.models.verify_models --output src/models/verification_results.json
-```
-
-This verification establishes implementation consistency and differentiability,
-not competition performance. Validation results and selected checkpoints are
-produced by the training pipeline separately.
+The historical CPU verifier and its results are available in Git revision
+`946dc82`. Inspect the saved report from the project root with
+`git show 946dc82:src/models/verification_results.json`. It documents
+implementation checks for the historical controls. For the current
+MSCR-Ferret checks, see the [reproduction guide](../../docs/REPRODUCIBILITY.md).

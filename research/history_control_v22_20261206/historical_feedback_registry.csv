@@ -1,5 +1,6 @@
 ﻿name,reported_score,score_source,score_independently_fetched,run,block,family,branch,comparison_family,training_images,same_single_factor_cohort_claimed,include_correlation,checkpoint,checkpoint_sha256,status,evaluation_batch_size
-FS40,0.773,user-provided historical feedback,False,runs/V16_F_S_s17,40,ferret,native,median_BN,6800,False,True,runs/V16_F_S_s17/checkpoints/raw/block040.pt,1b3bc09a1ea3ff3262a4ad9fef8ee97da8823aa69e2a9fb8343fb0cd1e9a339a,available,8
+FS,0.768,results/submissions/fs_0.768.csv,False,,,ferret,,,,False,False,,,user_reported_submission,
+FS40,,Withdrawn by user. See FS submission in results/main_results.csv.,False,runs/V16_F_S_s17,40,ferret,native,median_BN,6800,False,False,runs/V16_F_S_s17/checkpoints/raw/block040.pt,1b3bc09a1ea3ff3262a4ad9fef8ee97da8823aa69e2a9fb8343fb0cd1e9a339a,score_withdrawn,8
 B0_40,0.766,user-provided historical feedback,False,runs/P68_B0_s17,40,npr,native,NPR_GN,6800,False,True,runs/P68_B0_s17/checkpoints/raw/epoch040.pt,09c16d2cb3d7521d7b9c5904674fd1c24318aacab706ac75686889fc045d9e97,available,8
 P3_34,0.766,user-provided historical feedback,False,runs/V11_P3_s17,34,p3,native,NPR_GN,6800,False,True,runs/V11_P3_s17/checkpoints/raw/epoch034.pt,8e7dec9688dc50d19eaf22b122ce3d67031a33cbb4b1494b5661b2a32762be10,available,8
 P00_40,0.752,user-provided historical feedback,False,runs/V19_P00_s17,40,v19,native,paired_BN,6800,False,True,runs/V19_P00_s17/checkpoints/raw/block040.pt,a99893e00072ff1ec9228b34beafae0c6c3ee5bae0ba5584ef9a7f6f72a269ae,available,8

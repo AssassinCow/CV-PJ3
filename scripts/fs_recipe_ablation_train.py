@@ -171,8 +171,10 @@ def preflight():
         del optimizer,model
         torch.cuda.empty_cache()
     reference = parent.checkpoint('FS32',40)
-    old_result = c.rows(ROOT/'results/main_results.csv')
-    fs = next(x for x in old_result if x['model_id']=='FS40')
+    registry = c.rows(ROOT/'research/history_control_v22_20261206/historical_feedback_registry.csv')
+    fs = next(x for x in registry if x['name']=='FS40')
+    submitted, = [r for r in c.rows(ROOT/'results/main_results.csv') if r['model_id']=='FS']
+
     original_path = ROOT/fs['checkpoint']
     c.require(c.sha(original_path) == fs['checkpoint_sha256'],'Archived original anchor differs')
     found = torch.load(reference,map_location='cpu',weights_only=True)['model']
@@ -186,8 +188,9 @@ def preflight():
               'shuffle_A5':'RandomSampler within unchanged effective batch',
               'baseline':{'matched_checkpoint':reference.relative_to(ROOT).as_posix(),
                           'matched_checkpoint_sha256':c.sha(reference),
-                          'historical_external_accuracy':float(fs['reported_external_accuracy']),
-                          'manual_reported_reference':.768,'manual_checkpoint_available':False},
+                          'historical_external_accuracy':None,
+                          'manual_reported_reference':float(submitted['reported_external_accuracy']),
+                          'manual_checkpoint_available':False},
               'preflight_sha256':c.sha(STUDY/'preflight.json')}
     c.save(CONTRACT,result)
     event('preflight_passed')

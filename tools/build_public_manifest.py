@@ -3,7 +3,6 @@ import csv
 import hashlib
 import json
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 
@@ -23,13 +22,10 @@ def main():
     parser.add_argument('--include', nargs='+', default=[], metavar='PATH',
                         help='Include these Git-visible, repo-relative paths before staging.')
     arguments = parser.parse_args()
-    final = ROOT / 'configs/final'
-    final.mkdir(parents=True, exist_ok=True)
-    original = ROOT / 'runs/V16_F_S_s17/config.json'
-    if original.exists():
-        shutil.copy2(original, final / 'fs_s17.json')
-    elif not (final / 'fs_s17.json').exists():
+    # The publication manifest must never replace a configuration used by training.
+    if not (ROOT / 'configs/final/fs_s17.json').is_file():
         raise RuntimeError('The final F_S configuration is missing')
+
     tracked = git_files('--cached') - git_files('--deleted')
     untracked = git_files('--others', '--exclude-standard')
     manifest_path = ROOT / 'results/public_manifest.csv'

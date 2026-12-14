@@ -1,23 +1,18 @@
-# 数据版本与目录
+# 数据版本与提交模板
 
-当前实验使用[比赛](https://www.kaggle.com/competitions/ai-generated-image-detection)对应的[数据仓库](https://huggingface.co/datasets/emiliiia/ai_detection)，固定revision为`815319ff253dce73b08e4e7c19f5e857127bf0df`。
+[比赛](https://www.kaggle.com/competitions/ai-generated-image-detection)使用的[数据版本](https://huggingface.co/datasets/emiliiia/ai_detection/tree/815319ff253dce73b08e4e7c19f5e857127bf0df)与[冻结配置](../configs/final/fs_s17.json)一致，revision 为 `815319ff253dce73b08e4e7c19f5e857127bf0df`。本地数据根目录为 `data/versions/ai_detection_20261125/`。图像均为 512×512 RGB PNG，训练集 8,000 张，真假各 4,000 张，测试集 1,000 张。
 
-当前解码数据位于`data/versions/ai_detection_20261125/dataset/`，训练8000张、真假各4000张，测试1000张，全部512×512 RGB PNG。标签0为真实，1为AI。测试标签不在仓库中。
+| 相对数据根目录的路径 | 内容 |
+|---|---|
+| `dataset/train/` | 训练图像，直接按固定清单中的 `image_id` 读取 |
+| `dataset/test/` | 无标签测试图像，仅用于推理 |
+| `train_labels.csv` | 训练标签，0 为真实，1 为 AI |
+| `sample_submission.csv` | 当前提交模板，标签为占位值 |
 
-```text
-data/
-  README.md
-  versions/ai_detection_20261125/
-    dataset/           当前本地解码图像
-    cache/train_rgb.npy 当前训练RGB缓存
-    train_labels.csv
-    sample_submission.csv
-```
+[固定划分](../research/complementary_residual_v23_20261207/roles)将训练集分为 6,800 张拟合图、600 张选点图和 600 张复核图。后两部分合计 1,200 张。训练使用原始 PNG，无需本地 `cache/train_rgb.npy`。图像、缓存和下载包不随 Git 分发。训练不使用外部图像、测试图像或测试推断标签。
 
-图像、缓存和下载包不提交Git。训练划分与角色文件在`splits/`和对应实验的roles目录。样本ID、类别与顺序属于冻结协议，不能为了整百数量重新划分。
+## 提交格式
 
-旧`data/dataset/`与重复压缩包已移至E盘专用归档。当前图像已经解码，下载包迁出不影响本地读取；早期实验需要旧数据时按[归档指南](../docs/ARCHIVE.md)恢复。不得混用旧`image_*.jpg`提交和当前`eval_0001.png`等模板ID。
+[已收录的七份提交](../results/submissions/README.md)都使用 `image_id,label` 两列。按当前模板的顺序从 `eval_0001.png` 到 `eval_1000.png`，每张图恰好一行。可用[公开测试清单](../research/complementary_residual_v23_20261207/roles/test1000.csv)核对 ID，其 `-1` 也是占位值。提交时请填入模型预测的 0 或 1，详见[推理与提交](../docs/REPRODUCIBILITY.md#推理与提交)。
 
-统一PNG后缀不等于历史JPEG与缩放痕迹已消失。旧版原始数据说明保存在[历史原文](../docs/history/DATA_README_original.md)，只用于审计，不作为当前下载入口。
-
-本轮整理没有下载、重编码、删除或训练测试图片。模型不使用测试图、测试推断标签、伪标签或外部训练图像。
+本地 `data/` 顶层的旧版模板和说明使用 `image_*.jpg`，与本次提交的 ID 不兼容。旧版格式与缩放历史仅用于[数据诊断](../docs/RESULTS.md)，可查[数据审计](../research/competition_update_20261125/dataset_audit.json)和[新旧测试图像对应关系](../research/competition_update_20261125/test_lineage.json)。

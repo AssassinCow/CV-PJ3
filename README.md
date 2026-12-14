@@ -2,7 +2,18 @@
 
 用于 AI 生成图像检测的轻量 PyTorch 模型。真假图像的压缩和缩放历史不同，模型可能借此判断类别。MSCR-Ferret 在两类样本上使用相同的处理配额，在 512² 输入和 256² 输入上分别提取中值残差，并在四个主干块中比较不同感受野的响应。模型从零训练。
 
-MSCR-Ferret 含 **147,809** 个可学习参数，可在 CPU 上核验结构、参数量与零初始化等价性。PPT 第 9 页的四组单模型成绩（`0.768 / 0.786 / 0.790 / 0.800`）尚缺少对应的单模型权重与比赛提交回执，仓库提供完整的从零训练与推理代码以便复现；PPT 第 8 页第 4–6 组训练配方消融附有已核对的提交 CSV。[提交文件与实验材料](results/submissions/README.md) · [架构对照与消融](docs/RESULTS.md) · [PPT 与讲稿](report/当前版本说明.md)
+## 提交结果
+
+[课程汇报终稿](report/当前版本说明.md)第 9 页报告的单模型测试准确率为 **0.800**。MSCR-Ferret 有 **147,809** 个可学习参数，较 F_S 增加 21,520 个，准确率提高 **3.2 个百分点**。
+
+| 架构 | F_S | F_S + CR | F_S + MS | MSCR-Ferret |
+|---|---:|---:|---:|---:|
+| 测试准确率 | 0.768 | 0.786 | 0.790 | **0.800** |
+| 比赛提交 | [F_S](results/submissions/fs_0.768.csv) | [CR](results/submissions/fs_cr_0.786.csv) | [MS](results/submissions/fs_ms_0.790.csv) | [MSCR](results/submissions/mscr_ferret_0.800.csv) |
+
+第 8 页第 4–6 组消融采用重选后的提交。仓库收录了 [A4 去缩放链（0.753）](results/submissions/ablations/a4_jpeg_only_0.753.csv)、[A5 打乱微批（0.744）](results/submissions/ablations/a5_random_batch_0.744.csv) 和 [A6 改用 224 裁切（0.727）](results/submissions/ablations/a6_crop224_0.727.csv)。[提交说明](results/submissions/README.md)列出了每份文件的检查点、预测数量和成绩来源。
+
+第 9 页四种架构的提交文件已全部收录。[主结果表](results/main_results.csv)按原文件名中的成绩与终稿对应。四项成绩均以提交者报告为准，权重与比赛回执尚未逐项核实。详见[结果与证据](docs/RESULTS.md)。
 
 ## 安装
 
@@ -43,11 +54,11 @@ mscr-predict --model mscr --checkpoint /path/to/mscr_raw.pt --input /path/to/ima
 
 ## 从零训练
 
-在仓库根目录按[数据说明](data/README.md)准备训练图像。第一条命令仅做预检，第二条会新建训练目录，启动 7,000 步训练。训练入口使用本仓库的固定划分和配置，详见[复现指南](docs/REPRODUCIBILITY.md)。
+在仓库根目录按[数据说明](data/README.md)准备训练图像。第一条命令仅做预检，第二条会新建训练目录，启动 7,000 步训练。若示例目录已存在，请为 `--run` 指定新路径。训练入口使用本仓库的固定划分和配置，详见[复现指南](docs/REPRODUCIBILITY.md)。
 
 ```bash
 python -m scripts.train_mscr --check-only --device cpu
-python -m scripts.train_mscr --train --device cuda --workers 2
+python -m scripts.train_mscr --train --device cuda --workers 2 --run runs/MSCR_s17_repro
 ```
 
 ## 仓库导航
@@ -57,7 +68,7 @@ python -m scripts.train_mscr --train --device cuda --workers 2
 | 安装包源码与命令行实现 | [mscr_ferret](mscr_ferret) · [打包配置](pyproject.toml) |
 | 数据版本、划分与训练配方 | [数据说明](data/README.md) · [复现指南](docs/REPRODUCIBILITY.md) |
 | MS 入口与 CR 主干的实现 | [架构说明](docs/FS_ARCHITECTURE.md) |
-| 报告中的数字及对应证据 | [终稿成绩表](results/report_results.csv) · [逐页结果说明](docs/RESULTS.md) |
+| 报告中的数字及对应证据 | [成绩与来源表](results/report_results.csv) · [逐页结果说明](docs/RESULTS.md) |
 | 修改代码、在本地运行 CI 检查 | [贡献指南](CONTRIBUTING.md) · [GitHub Actions 配置](.github/workflows/validate.yml) |
 | 上游实现与使用条件 | [第三方来源](docs/THIRD_PARTY.md) |
 | 已移出的历史实验归档说明 | [归档说明](docs/ARCHIVE.md) |
