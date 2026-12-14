@@ -1,7 +1,13 @@
 # 本地归档与恢复
 
-2026-12-13，V36/V37 的训练与复核脚本、计划、四组运行、结果和日志已移到仓库同级的 `../PJ3_final_archive_20261213/`。同一归档收录 2026-12-07 的运行目录索引、元数据副本和一次性迁移工具。40 个迁移单元共 4,467 个文件、2,121,875,273 字节，全部通过迁移前后 SHA256 核对。
+## 2026-12-14　与 PPT 终稿无关的历史实验归档
 
-在该归档根目录查看 `units.json`（单元列表）、`files.csv`（相对路径、大小、SHA256）和 `completion.json`（核对结果）。例如，V37 两份 b35 的榜单反馈在 `payload/research/v37_batch_20261213/比赛成绩记录.md`。恢复时按 `files.csv` 找到所需原路径，把 `payload/` 下对应单元复制回仓库的同名空缺位置，并用清单核对文件哈希。
+为保持公开仓库聚焦于最终 10 页课程汇报（`MSCR-Ferret`），所有与 PPT 报告无关的历史探索脚本、配置、规划文档、中间研究目录、旧运行目录（`runs/` 中除 `V16_F_S_s17` 基线锚点外）、`.maintenance/` 以及与 PPT 单模型无关的历史提交（V17/V26）均已移至仓库同级目录 `../PJ3_unrelated_archive_20261214/`。
 
-更早的 2026-12-07 归档在 `E:/tmp/PJ3_repository_archive_20261207_195329/`。该归档使用 `cleanup_plan.json` 与 `file_receipts.jsonl`；仓库中的 `tools/archive_repository.ps1` 支持用 `-Action Restore -RelativePath` 恢复指定单元。
+- 归档清单位于 `../PJ3_unrelated_archive_20261214/moved_units.csv`，原始目录结构保留在 `payload/` 下；如需恢复任意文件或目录，按原相对路径复制回仓库即可。
+- 仓库内保留完整的 `data/` 数据集、PPT 终稿与讲稿、`mscr_ferret` 安装包、核心训练/推理/消融代码、固定划分与 PPT P1–P8 对应证据。
+
+## 更早的历史归档
+
+- **2026-12-13**：V36/V37 的训练与复核脚本、计划、四组运行、结果和日志归档于 `../PJ3_final_archive_20261213/`（40 个迁移单元，含 `units.json`、`files.csv`、`completion.json`）。
+- **2026-12-07**：早期归档位于 `E:/tmp/PJ3_repository_archive_20261207_195329/`（含 `cleanup_plan.json` 与 `file_receipts.jsonl`）。

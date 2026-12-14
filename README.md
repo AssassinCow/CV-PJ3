@@ -2,7 +2,7 @@
 
 用于 AI 生成图像检测的轻量 PyTorch 模型。真假图像的压缩和缩放历史不同，模型可能借此判断类别。MSCR-Ferret 在两类样本上使用相同的处理配额，在 512² 输入和 256² 输入上分别提取中值残差，并在四个主干块中比较不同感受野的响应。模型从零训练。
 
-终稿报告的单模型准确率为 **0.800**，同表 F_S 基线为 **0.768**。MSCR-Ferret 含 **147,809** 个可学习参数。架构和参数可在 CPU 上验证；对应 0.800 的权重和比赛提交文件尚缺。[架构对照与消融](docs/RESULTS.md) · [PPT 与讲稿](report/当前版本说明.md)
+MSCR-Ferret 含 **147,809** 个可学习参数，可在 CPU 上核验结构、参数量与零初始化等价性。PPT 第 9 页的四组单模型成绩（`0.768 / 0.786 / 0.790 / 0.800`）尚缺少对应的单模型权重与比赛提交回执，仓库提供完整的从零训练与推理代码以便复现；PPT 第 8 页第 4–6 组训练配方消融附有已核对的提交 CSV。[提交文件与实验材料](results/submissions/README.md) · [架构对照与消融](docs/RESULTS.md) · [PPT 与讲稿](report/当前版本说明.md)
 
 ## 安装
 
@@ -41,6 +41,15 @@ print(logits.shape)  # torch.Size([1, 1])
 mscr-predict --model mscr --checkpoint /path/to/mscr_raw.pt --input /path/to/images --output predictions.csv --device cpu
 ```
 
+## 从零训练
+
+在仓库根目录按[数据说明](data/README.md)准备训练图像。第一条命令仅做预检，第二条会新建训练目录，启动 7,000 步训练。训练入口使用本仓库的固定划分和配置，详见[复现指南](docs/REPRODUCIBILITY.md)。
+
+```bash
+python -m scripts.train_mscr --check-only --device cpu
+python -m scripts.train_mscr --train --device cuda --workers 2
+```
+
 ## 仓库导航
 
 | 想了解的内容 | 入口 |
@@ -51,4 +60,4 @@ mscr-predict --model mscr --checkpoint /path/to/mscr_raw.pt --input /path/to/ima
 | 报告中的数字及对应证据 | [终稿成绩表](results/report_results.csv) · [逐页结果说明](docs/RESULTS.md) |
 | 修改代码、在本地运行 CI 检查 | [贡献指南](CONTRIBUTING.md) · [GitHub Actions 配置](.github/workflows/validate.yml) |
 | 上游实现与使用条件 | [第三方来源](docs/THIRD_PARTY.md) |
-| 已移出的日志和早期实验入口 | [归档说明](docs/ARCHIVE.md) |
+| 已移出的历史实验归档说明 | [归档说明](docs/ARCHIVE.md) |

@@ -8,8 +8,10 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FINAL_SLIDES = 'report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret_v20.pptx'
-FINAL_SCRIPT = 'report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret_v21讲稿.pdf'
+FINAL_SLIDES = 'report/final/PJ3_AI生成图像检测_10分钟Pre_MSCR_Ferret.pptx'
+FINAL_SCRIPT = 'report/final/PJ3_MSCR-Ferret_10分钟答辩讲稿.pdf'
+FS_ANCHOR_CKPT = 'runs/V16_F_S_s17/checkpoints/raw/block040.pt'
+FS_ANCHOR_SHA256 = '1b3bc09a1ea3ff3262a4ad9fef8ee97da8823aa69e2a9fb8343fb0cd1e9a339a'
 
 
 def read_rows(path):
@@ -22,11 +24,6 @@ def file_digest(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
-def resolve_source(relative):
-    aliases = json.loads((ROOT / 'results/source_path_aliases.json').read_text(encoding='utf-8'))
-    return ROOT / aliases.get(relative.replace('\\', '/'), relative.replace('\\', '/'))
-
-
 def require(condition, message):
     if not condition:
         raise RuntimeError(message)
@@ -37,6 +34,52 @@ def check_public_asset(relative, size):
     require(size < limit_mib * 1024 ** 2, 'Large file entered publication manifest: ' + relative)
     require(Path(relative).suffix.lower() not in ('.pt', '.pth', '.npy', '.npz', '.zip', '.jpg', '.jpeg', '.png'),
             'Binary training or image asset entered publication manifest: ' + relative)
+
+
+def check_submissions(published=None, by_model=None):
+    index = 'results/submissions/index.csv'
+    entries = read_rows(ROOT / index)
+    expected = {
+        'A4': ('0.753', 'b21_raw', 'ablation', 'JPEG_ONLY'),
+        'A5': ('0.744', 'b39_raw', 'ablation', 'RANDOM_MICRO'),
+        'A6': ('0.727', 'b34_cma', 'ablation', 'CROP224'),
+    }
+    require(len(entries) == len(expected) and {r['id'] for r in entries} == set(expected),
+            'Unexpected submission identities')
+    template = 'research/complementary_residual_v23_20261207/roles/test1000.csv'
+    ids = [r['image_id'] for r in read_rows(ROOT / template)]
+    require(len(set(ids)) == len(ids) == 1000, 'Invalid test ID list')
+    if published is not None:
+        require({index, template, 'results/submissions/README.md'}.issubset(published), 'Submission metadata missing')
+    for item in entries:
+        key, path = item['id'], item['file']
+        score, block, scope, report_key = expected[key]
+        require((item['reported_accuracy'], item['checkpoint'], item['scope']) == (score, block, scope),
+                'Wrong submission attribution: ' + key)
+        filename = Path(path)
+        require(filename.parent.as_posix() == 'results/submissions/ablations' and
+                filename.name.endswith('_' + score + '.csv'),
+                'Wrong submission name or folder: ' + key)
+        require(file_digest(ROOT / path) == item['sha256'], 'Changed submission bytes: ' + key)
+        rows = read_rows(ROOT / path)
+        require([r['image_id'] for r in rows] == ids and
+                all(list(r) == ['image_id', 'label'] and r['label'] in ('0', '1') for r in rows),
+                'Wrong IDs, order, schema or labels: ' + key)
+        count = sum(int(r['label']) for r in rows)
+        require((int(item['ai']), int(item['real'])) == (count, len(ids) - count), 'Wrong counts: ' + key)
+        if published is not None:
+            require(path in published, 'CSV not included in publication: ' + path)
+            row = by_model[report_key]
+            require(row['value'] == score and row['evidence_path'] == path and
+                    row['score_source'] == 'reported_submission', 'Wrong ablation: ' + key)
+        else:
+            require(file_digest(ROOT / item['original']) == item['sha256'], 'Original mismatch: ' + key)
+            source = ROOT / item['record']
+            record, = [r for r in read_rows(source) if r['消融编号'] == key]
+            actual = record['SHA256'], record['比赛准确率'], record['检查点']
+            require((actual[0], float(actual[1]), actual[2]) == (item['sha256'], float(score), block),
+                    'Historical feedback mismatch: ' + key)
+    return len(entries)
 
 
 def public_check():
@@ -63,36 +106,30 @@ def public_check():
     for row in results:
         require(row['evidence_path'] in published, 'Missing published result source: ' + row['model_id'])
     require(by_model['NEW1_BOUND']['metric'] == 'conditional_test_accuracy_ceiling', 'NEW1 ceiling mislabeled')
+    verified = check_submissions(published, by_model)
     original, = read_rows(ROOT / 'results/main_results.csv')
     require(original['model_id'] == 'FS40' and original['checkpoint_sha256'], 'Missing historical anchor')
     for relative in (FINAL_SLIDES, FINAL_SCRIPT, 'results/report_results.csv', 'scripts/fs_front_csr.py', 'scripts/v35_train.py',
-                     'src/models/ferret_ms.py', 'scripts/cross_scale_v28/models.py', 'tools/predict.py', 'docs/ARCHIVE.md',
+                     'scripts/train_mscr.py', 'scripts/mscr_data.py', 'src/models/ferret_ms.py', 'scripts/cross_scale_v28/models.py', 'tools/predict.py', 'docs/ARCHIVE.md',
                      'docs/REPRODUCIBILITY.md', 'docs/RESULTS.md', 'docs/THIRD_PARTY.md', 'data/README.md',
                      'configs/final/fs_s17.json', '.github/workflows/validate.yml'):
         require(relative in published, 'Missing public repository entry: ' + relative)
-    return {'public_files': len(manifest), 'public_bytes': sum(int(record['bytes']) for record in manifest),
+    return {'submission_files': verified, 'public_files': len(manifest), 'public_bytes': sum(int(record['bytes']) for record in manifest),
             'report_results': len(results), 'report_architectures': list(expected)}
 
 
 def local_check():
-    sources = read_rows(ROOT / 'results/source_manifest.csv')
-    for record in sources:
-        path = resolve_source(record['path'])
-        require(path.is_file(), 'Missing local evidence: ' + record['path'])
-        require(file_digest(path) == record['sha256'], 'Original evidence bytes changed: ' + record['path'])
-    registry = json.loads((ROOT / 'checkpoints/registry.json').read_text(encoding='utf-8'))
-    for record in registry['models']:
-        path = ROOT / record['checkpoint'].replace('\\', '/')
-        require(path.is_file(), 'Missing checkpoint: ' + record['model_id'])
-        require(file_digest(path) == record['checkpoint_sha256'], 'Checkpoint hash changed: ' + record['model_id'])
-    return {'original_sources': len(sources), 'checkpoint_hashes': len(registry['models']), 'source_aliases': ['README.md']}
+    ckpt = ROOT / FS_ANCHOR_CKPT
+    require(ckpt.is_file(), 'Missing F_S anchor checkpoint: ' + FS_ANCHOR_CKPT)
+    require(file_digest(ckpt) == FS_ANCHOR_SHA256, 'F_S anchor checkpoint hash changed')
+    return {'submission_records': check_submissions(), 'fs_anchor_checkpoint': True}
 
 
 def model_check():
     sys.path.insert(0, str(ROOT))
     import torch
     from scripts.architecture_methods_models_v1 import Ferret
-    checkpoint = torch.load(ROOT / 'runs/V16_F_S_s17/checkpoints/raw/block040.pt', map_location='cpu', weights_only=True)
+    checkpoint = torch.load(ROOT / FS_ANCHOR_CKPT, map_location='cpu', weights_only=True)
     require(checkpoint.get('kind') == 'raw', 'Expected ordinary checkpoint')
     model = Ferret(dim=32)
     model.load_state_dict(checkpoint['model'], strict=True)
@@ -115,7 +152,7 @@ def mscr_check():
 def main():
     parser = argparse.ArgumentParser(description='Validate public repository metadata or local frozen evidence without training.')
     parser.add_argument('--public', action='store_true', help='Check tracked source and lightweight result files.')
-    parser.add_argument('--local', action='store_true', help='Also hash local original evidence and checkpoint files.')
+    parser.add_argument('--local', action='store_true', help='Also hash local ablation originals and F_S anchor checkpoint.')
     parser.add_argument('--model', action='store_true', help='Strictly load F_S on CPU without image inference.')
     parser.add_argument('--mscr', action='store_true', help='Construct the report architecture on CPU without weights or images.')
     arguments = parser.parse_args()
